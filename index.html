@@ -252,7 +252,8 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .warn>.ic{color:#BDBDBD}
 
 /* 홈 */
-.home{padding-top:8px}
+.me{padding-top:8px}
+.sech{font-size:22px;margin:22px 0 4px;letter-spacing:-.03em}
 .hgreet{margin:8px 0 16px}
 .hgreet h1{font-size:26px;line-height:1.32;margin-top:6px;letter-spacing:-.035em}
 .today{position:relative;border-radius:22px;padding:22px 20px 20px;overflow:hidden;margin-bottom:12px}
@@ -625,7 +626,8 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
   .phead{margin:24px 0 8px}.phead h1{font-size:40px}
   .pgrid{grid-template-columns:1fr 1.15fr;align-items:start}
   .hgrid{grid-template-columns:1.2fr 1fr;align-items:start}
-  .home{padding-top:20px}
+  .me{padding-top:20px}
+  .sech{font-size:28px;margin-top:30px}
   .hgreet{margin:16px 0 22px}.hgreet h1{font-size:38px}
   .today{padding:28px 28px 24px}.today h2{font-size:28px}.today .stg{width:230px;right:-10px;top:4px}
   .g3{grid-template-columns:repeat(3,1fr);gap:20px}.g4{grid-template-columns:repeat(4,1fr);gap:20px}
@@ -1206,7 +1208,7 @@ const streakPill=()=>`<span class="pill amb-t">${ic('flame',15)}${streak()}일</
 function tile(m){const st=status(m.id);return `<span class="mt ${TONES[(m.no+2)%4]}"><b>${esc(m.sym)}</b>${st?`<s class="dot ${st}" title="${STL[st]}"></s>`:''}</span>`}
 
 /* ---------- 첫 화면: 처음 온 사람은 소개, 기록이 있으면 홈 ---------- */
-R.home=()=>{const v=$('#v-home');if(!hasProgress()){v.innerHTML=landing();document.body.classList.add('onland');return}v.innerHTML=appHome()};
+R.home=()=>{$('#v-home').innerHTML=landing();document.body.classList.add('onland')};
 R.about=()=>{$('#v-about').innerHTML=landing();document.body.classList.add('onland')};
 
 function landing(){
@@ -1288,8 +1290,7 @@ function appHome(){
   const last=(S.hist||[]).slice(-1)[0];
   const tcard=S.diag&&last?`<section class="card tsum"><div class="row sb"><p class="cap">지난 레벨 테스트</p><span class="muted small">세트 ${last.set} · ${md(last.at)}</span></div><div class="big disp num">${last.tot}<small>점</small></div><p class="muted small">소리 구분 ${last.p[0]}/${last.p[1]} · 박자 ${last.b[0]}/${last.b[1]} · 강세 ${last.s[0]}/${last.s[1]}</p><div class="row g8 mt12"><a class="btn soft grow" href="#result">리포트 보기</a><a class="btn ink grow" href="#test">다시 하기</a></div></section>`
    :`<a class="card tpromo yel" href="#test">${ART('kid','kid')}<span><p class="cap dk">Level Test · 무료</p><b class="disp">5분이면 내 귀 상태를<br>알 수 있어요</b><span class="more">시작하기<span class="circ ink sm">${ic('ne',13)}</span></span></span></a>`;
-  return `<div class="wrap home">
-  <div class="hgreet"><p class="cap">${greet}</p><h1 class="disp">${nx?`오늘은<br><mark>${esc(titleOf(nx))}</mark>`:'모든 스킬을<br><mark>완성</mark>했어요'}</h1></div>
+  return `<div class="hgreet"><p class="cap">Me · ${greet}</p><h1 class="disp">${nx?`오늘은 <mark>${esc(titleOf(nx))}</mark>`:'열린 스킬을 모두 <mark>완성</mark>했어요'}</h1></div>
   <div class="hgrid"><div class="col">
    ${nx?`<section class="today dark">${ART('stage','stg')}<div class="tx"><p class="cap amb">Today · 15 min</p><h2 class="disp">${cd(nx)} · ${esc(titleOf(nx))}</h2><p>${k.g.name} · ${trName(k)} · ${x}점</p><div class="pbar dk"><i style="width:${x}%"></i></div></div><a class="btn amb full" href="${hrefOf(nx)}">${ic('play',14)}${x?'이어서 하기':'시작하기'}</a></section>`:`<section class="today dark"><div class="tx"><p class="cap amb">Today</p><h2 class="disp">열린 스킬을 모두 완성했어요</h2><p>다음 단계는 준비 중이에요. 보충 훈련으로 귀를 계속 깨워 두세요.</p></div><a class="btn amb full" href="#train">보충 훈련</a></section>`}
    <section class="card list"><div class="row sb lh"><h3>오늘의 훈련</h3><span class="muted small">오늘 ${n}문제 / 목표 ${GOAL}</span></div>
@@ -1300,8 +1301,7 @@ function appHome(){
    <div class="col">
    <section class="card week"><div class="row sb lh"><h3>이번 주</h3><span class="muted small">${stk}일 연속</span></div><div class="wdays">${week}</div><div class="pbar mt12"><i style="width:${Math.min(100,n/GOAL*100)}%"></i></div><p class="muted small mt8">오늘 ${n}문제 · 하루 목표 ${GOAL}문제</p></section>
    ${tcard}
-   <a class="card about" href="#about"><span><b>englishsori 소개 · 요금</b><small>멤버십은 곧 열려요</small></span>${ic('right',18)}</a>
-  </div></div></div>`;
+  </div></div>`;
 }
 
 /* ---------- 레벨 테스트 ---------- */
@@ -1516,7 +1516,8 @@ R.log=()=>{
   const rows=MODS.map(m=>{const s=(S.mods[m.id]||{s:[]}).s;const t=s.reduce((a,x)=>a+x[1],0),ok=s.reduce((a,x)=>a+x[2],0);const best=s.length?Math.max(...s.map(x=>Math.round(x[2]/x[1]*100))):null;
     return `<tr><td><b>${esc(m.name)}</b></td><td class="n">${s.length}</td><td class="n">${t}</td><td class="n">${s.length?Math.round(ok/t*100)+'%':'–'}</td><td class="n">${lastPct(m.id)!==null?lastPct(m.id)+'%':'–'}</td><td class="n">${best!==null?best+'%':'–'}</td></tr>`}).join('');
   const stat=(l,v,u)=>`<div class="stat"><small>${l}</small><b class="disp num">${v}<span>${u}</span></b></div>`;
-  $('#v-log').innerHTML=`<div class="wrap">${phead('Me','내 기록','')}
+  $('#v-log').innerHTML=`<div class="wrap me">${appHome()}
+  <h2 class="sech disp">내 기록</h2>
   <div class="stats">${stat('연속 학습',streak(),'일')}${stat('오늘',todayN(),'문제')}${stat('지금까지',tot,'문제')}${stat('익힌 스킬',prof,'개')}</div>
   <div class="pgrid"><div class="col">
   <section class="card"><div class="row sb"><h2 class="h3">최근 14일</h2><span class="muted small">목표 ${GOAL}문제</span></div><div class="days">${days.map(([d,v],k)=>`<div class="${v?'has':''}${k===13?' td':''}" style="height:${v/mx*100}%" title="${v}문제"><small>${d.getDate()}</small></div>`).join('')}</div><p class="note mt28">막대 높이 = 그날 푼 문제 수</p></section>
