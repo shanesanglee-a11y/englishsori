@@ -10,20 +10,19 @@
 <meta property="og:title" content="잉글리쉬소리 · 소리부터 파닉스로 제대로">
 <meta property="og:description" content="미국 아이들이 영어를 배우는 순서 그대로. 5분 레벨 테스트로 내 귀가 헷갈리는 소리부터 찾아보세요.">
 <meta property="og:url" content="https://englishsori.com/">
-<meta property="og:image" content="https://englishsori.com/img/hero.jpg">
+<meta property="og:image" content="https://englishsori.com/images/sori/og.jpg">
 <meta property="og:locale" content="ko_KR">
-<meta name="theme-color" content="#F3F3F3">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%231E1E1E%22/%3E%3Ctext x=%2228%22 y=%2244%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2232%22 fill=%22white%22 text-anchor=%22middle%22%3Ee%3C/text%3E%3Ccircle cx=%2246%22 cy=%2242%22 r=%225%22 fill=%22%23F8C15C%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Andika:wght@400;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero-m.jpg" media="(max-width:760px)">
-<link rel="preload" as="image" href="img/hero.jpg" media="(min-width:761px)">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Sans+KR:wght@400;500;700;900&family=Nanum+Pen+Script&family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/ed.css">
 <style>
-/* englishsori — osty 디자인: 회색 바탕 · 흰 카드 · 먹색 + 앰버 */
-:root{--bg:#F3F3F3;--card:#fff;--ink:#1E1E1E;--body:#4A4A4A;--mute:#8E8E8E;--line:#EDEDED;--soft:#F3F3F3;--soft2:#F7F7F7;
---amb:#F8C15C;--amb-d:#9A6B06;--amb-t:#FFF1D2;--mark:#FBD98F;--yel:#F7D36B;--teal:#8FCADB;--lil:#BBAEF2;--crm:#E9E1D3;--dark:#141414;
---disp:'Poppins','Noto Sans KR',sans-serif;--sans:'Inter','Noto Sans KR',sans-serif;--lt:'Andika','Poppins',sans-serif;--hh:60px}
+/* 잉글리쉬소리 — 에듀런스 디자인 (에듀런스 화면은 css/ed.css, 아래는 훈련 화면) */
+:root{--bg:#f1f6f7;--card:#fff;--ink:#191e24;--body:#4c5157;--mute:#7d8185;--line:#e8ebef;--soft:#f1f3f5;--soft2:#f7f9fa;
+--amb:#f89321;--amb-d:#b35d00;--amb-t:#fff3e6;--mark:#ffd9b0;--yel:#ffe3c2;--teal:#c3efee;--lil:#dcd5fb;--crm:#fde1e6;--dark:#191e24;
+--disp:'DM Sans','Noto Sans KR',sans-serif;--sans:'DM Sans','Noto Sans KR',sans-serif;--lt:'Andika','DM Sans',sans-serif;--hh:60px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
@@ -37,17 +36,17 @@ h1,h2,h3,h4,p{margin:0}
 .cap{font-family:var(--disp);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .cap.amb{color:var(--amb)}.cap.dk{color:rgba(0,0,0,.55)}
 .lt{font-family:var(--lt)}
-.num{font-feature-settings:'tnum' 1}
+.num:where(:not(.ed *)){font-feature-settings:'tnum' 1}
 mark{background:linear-gradient(transparent 62%,var(--mark) 62%);color:inherit;padding:0 1px}
-.muted{color:var(--mute)}.small{font-size:13px}
+.muted{color:var(--mute)}.small:where(:not(.ed *)){font-size:13px}
 .note{font-size:13px;color:var(--mute);margin:14px 0;line-height:1.6}
 .note a{color:var(--ink);font-weight:600}
 .load{padding:48px 0;text-align:center;color:var(--mute)}
-.ctr{text-align:center}.row{display:flex;align-items:center}.sb{justify-content:space-between}.g6{gap:6px}.g8{gap:8px}
+.ctr{text-align:center}.row:where(:not(.ed *)){display:flex;align-items:center}.sb{justify-content:space-between}.g6{gap:6px}.g8{gap:8px}
 .mt8{margin-top:8px}.mt12{margin-top:12px}.mt20{margin-top:20px}.mt28{margin-top:28px}
 .grow{flex:1}.full{width:100%}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.ic{flex:none;display:block}
+.ic:where(:not(.ed *)){flex:none;display:block}
 .yel{background:var(--yel)}.teal{background:var(--teal)}.lil{background:var(--lil)}.crm{background:var(--crm)}
 
 /* 버튼 · 칩 */
@@ -55,26 +54,26 @@ mark{background:linear-gradient(transparent 62%,var(--mark) 62%);color:inherit;p
 .btn:active{transform:scale(.97)}
 .btn.ink{background:var(--ink);color:#fff}.btn.amb{background:var(--amb);color:var(--ink)}.btn.wh{background:#fff}.btn.soft{background:var(--soft)}
 .btn.link{background:none;text-decoration:underline;text-underline-offset:3px;color:var(--body);font-weight:500;height:40px}
-.btn.xl{height:56px;padding:0 26px;font-size:16px;border-radius:16px}.btn.sm{height:38px;padding:0 14px;font-size:13.5px;border-radius:12px}
+.btn.xl{height:56px;padding:0 26px;font-size:16px;border-radius:16px}.btn.sm:where(:not(.ed *)){height:38px;padding:0 14px;font-size:13.5px;border-radius:12px}
 .btn[disabled]{opacity:.45;cursor:default;transform:none}
 .circ{width:40px;height:40px;border-radius:50%;border:0;display:inline-flex;align-items:center;justify-content:center;flex:none;background:var(--soft);color:var(--ink);text-decoration:none}
-.circ.wh{background:#fff}.circ.ink{background:var(--ink);color:#fff}.circ.amb{background:var(--amb)}.circ.soft{background:var(--soft)}.circ.sm{width:28px;height:28px}
+.circ.wh{background:#fff}.circ.ink{background:var(--ink);color:#fff}.circ.amb{background:var(--amb)}.circ.soft{background:var(--soft)}.circ.sm:where(:not(.ed *)){width:28px;height:28px}
 .pill{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 12px;border-radius:999px;font:600 13px var(--disp);white-space:nowrap;background:#fff}
 .pill.amb{background:var(--amb)}.pill.amb-t{background:var(--amb-t);color:var(--amb-d)}.pill.wh{background:#fff}.pill.ink{background:var(--ink);color:#fff}
 .pill.xs{height:20px;padding:0 8px;font-size:11px;margin-left:6px;vertical-align:2px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .chip{height:38px;padding:0 15px;border-radius:999px;border:0;background:#fff;font:600 14px var(--disp);display:inline-flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none;color:var(--ink)}
-.chip.on{background:var(--ink);color:#fff}.chip.off{color:#B5B5B5;cursor:default}
+.chip.on:where(:not(.ed *)){background:var(--ink);color:#fff}.chip.off{color:#B5B5B5;cursor:default}
 .card .chip,.expl .chip,.why .chip,.fb .chip{background:var(--soft)}
-.card .chip.on{background:var(--ink)}
+.card .chip.on:where(:not(.ed *)){background:var(--ink)}
 .fb .chip{background:#fff}
 .seg{display:inline-flex;background:#fff;border-radius:999px;padding:4px;gap:2px}
 .seg button{height:38px;padding:0 16px;border-radius:999px;border:0;background:none;font:600 14px var(--disp);display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .seg button small{font-size:11.5px;color:var(--mute);font-weight:600}
-.seg button.on{background:var(--ink);color:#fff}.seg button.on small{color:rgba(255,255,255,.6)}
+.seg button.on:where(:not(.ed *)){background:var(--ink);color:#fff}.seg button.on small:where(:not(.ed *)){color:rgba(255,255,255,.6)}
 .seg.wide{display:flex;width:100%;margin:6px 0 18px}.seg.wide button{flex:1;justify-content:center;padding:0 8px}
 .ib{width:38px;height:38px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;flex:none}
-.ib.big{width:64px;height:64px;border-radius:18px}
+.ib.big:where(:not(.ed *)){width:64px;height:64px;border-radius:18px}
 .card{background:#fff;border-radius:20px;padding:18px;margin-bottom:12px;display:block;text-decoration:none;color:inherit}
 .h3{font:700 17px/1.3 var(--disp);letter-spacing:-.02em}
 .h3 small{font:500 13px var(--sans);color:var(--mute);margin-left:8px;letter-spacing:0}
@@ -96,8 +95,8 @@ body.focus .top{display:none}
 .tact .dsk{display:none}
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;display:flex;justify-content:space-around;padding:10px 4px calc(10px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.05)}
 .tabbar a{display:flex;flex-direction:column;align-items:center;gap:4px;font:600 10.5px var(--disp);color:#9A9A9A;text-decoration:none;position:relative;min-width:52px;padding:2px 0 6px}
-.tabbar a.on{color:var(--ink)}
-.tabbar a.on:after{content:'';position:absolute;bottom:-2px;width:5px;height:5px;border-radius:50%;background:var(--amb)}
+.tabbar a.on:where(:not(.ed *)){color:var(--ink)}
+.tabbar a.on:where(:not(.ed *)):after{content:'';position:absolute;bottom:-2px;width:5px;height:5px;border-radius:50%;background:var(--amb)}
 body.focus .tabbar,body.swon .tabbar{display:none}
 
 /* 페이지 머리 */
@@ -116,13 +115,13 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .lt2{flex:1;min-width:0;display:flex;flex-direction:column}
 .lt2 b{font-weight:600;font-size:15px}
 .lt2 small{font-size:13px;color:var(--mute);margin-top:1px}
-.li>.ic{color:#BDBDBD}
+.li>.ic:where(:not(.ed *)){color:#BDBDBD}
 .mt{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex:none;position:relative}
 .mt b{font:700 13.5px var(--disp);letter-spacing:-.02em}
-.mt.sm{width:40px;height:40px}
+.mt.sm:where(:not(.ed *)){width:40px;height:40px}
 .dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none;text-decoration:none}
 .mt .dot{position:absolute;right:-2px;top:-2px;border:2px solid #fff;width:12px;height:12px}
-.dot.r{background:var(--ink)}.dot.y{background:var(--amb)}.dot.g{background:#fff;box-shadow:inset 0 0 0 2px #CFCFCF}
+.dot.r:where(:not(.ed *)){background:var(--ink)}.dot.y:where(:not(.ed *)){background:var(--amb)}.dot.g:where(:not(.ed *)){background:#fff;box-shadow:inset 0 0 0 2px #CFCFCF}
 .legend{display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--mute)}
 .legend .dot{margin-left:6px}
 .pc{text-align:right;display:flex;flex-direction:column;flex:none}
@@ -140,36 +139,36 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .bbar .btn.link{height:40px;font-size:14px}
 
 /* 문제 */
-.ask{text-align:center;font:700 22px/1.35 var(--disp);letter-spacing:-.03em;margin:14px 0 6px}
+.ask:where(:not(.ed *)){text-align:center;font:700 22px/1.35 var(--disp);letter-spacing:-.03em;margin:14px 0 6px}
 .qw{display:block;font-size:36px;letter-spacing:0;margin-bottom:4px}
 .pz{display:flex;justify-content:center;margin:16px 0 8px}
 .play{width:124px;height:124px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 14px rgba(30,30,30,.06);transition:transform .12s}
 .play:active{transform:scale(.95)}
-.play.on{animation:pulse .5s ease-out}
+.play.on:where(:not(.ed *)){animation:pulse .5s ease-out}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(248,193,92,.6)}100%{box-shadow:0 0 0 22px rgba(248,193,92,0)}}
-.play.sm{width:46px;height:46px;box-shadow:none}
+.play.sm:where(:not(.ed *)){width:46px;height:46px;box-shadow:none}
 .voice{text-align:center;color:var(--mute);font-size:13px;margin-bottom:18px}
 .voice .rev{font-size:24px;color:var(--ink);font-weight:700}
 .opts{display:grid;gap:12px}
 .opts.col{grid-template-columns:1fr}
 .opt{position:relative;background:#fff;border:2px solid transparent;border-radius:18px;min-height:72px;padding:12px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:transform .1s,border-color .15s}
 .opt:active{transform:scale(.98)}
-.opt .w{font:700 30px/1.15 var(--disp);letter-spacing:-.02em}
-.opts.col .opt .w{font-family:var(--disp)}
-.opt .w mark{background:linear-gradient(transparent 60%,var(--mark) 60%)}
+.opt .w:where(:not(.ed *)){font:700 30px/1.15 var(--disp);letter-spacing:-.02em}
+.opts.col .opt .w:where(:not(.ed *)){font-family:var(--disp)}
+.opt .w mark:where(:not(.ed *)){background:linear-gradient(transparent 60%,var(--mark) 60%)}
 .opt .m{font-size:12.5px;color:var(--mute)}
 .opt.sel{border-color:var(--ink)}
 .opt.ok{border-color:var(--ink)}
 .opt.ok:after,.ao.ok:after{content:'';position:absolute;right:12px;top:50%;margin-top:-14px;width:28px;height:28px;border-radius:50%;background:var(--amb) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5' fill='none' stroke='%231E1E1E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
-.opt.no{border-color:#D6D6D6;opacity:.6}
-.opt.no:after,.ao.no:after{content:'';position:absolute;right:12px;top:50%;margin-top:-14px;width:28px;height:28px;border-radius:50%;background:#D9D9D9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7 7 17' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.opt.no:where(:not(.ed *)){border-color:#D6D6D6;opacity:.6}
+.opt.no:where(:not(.ed *)):after,.ao.no:where(:not(.ed *)):after{content:'';position:absolute;right:12px;top:50%;margin-top:-14px;width:28px;height:28px;border-radius:50%;background:#D9D9D9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7l10 10M17 7 7 17' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
 .opts.grid{grid-template-columns:repeat(5,1fr);gap:8px}
 .opts.grid .opt,.opts.nopts .opt{min-height:0;aspect-ratio:1/1.05;padding:6px}
-.opts.grid .opt .w{font-size:32px}
-.opts.grid .opt.ok:after,.opts.grid .opt.no:after,.opts.chunks .opt.ok:after,.opts.chunks .opt.no:after,.nopts .opt.ok:after,.nopts .opt.no:after{top:6px;right:6px;margin:0;width:20px;height:20px;background-size:12px}
+.opts.grid .opt .w:where(:not(.ed *)){font-size:32px}
+.opts.grid .opt.ok:after,.opts.grid .opt.no:where(:not(.ed *)):after,.opts.chunks .opt.ok:after,.opts.chunks .opt.no:where(:not(.ed *)):after,.nopts .opt.ok:after,.nopts .opt.no:where(:not(.ed *)):after{top:6px;right:6px;margin:0;width:20px;height:20px;background-size:12px}
 .opts.chunks{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
 .opts.chunks .opt{flex:1 1 0;min-width:70px;max-width:150px;padding:18px 8px 14px}
-.opts.chunks .opt .w{font-family:var(--lt);font-size:26px}
+.opts.chunks .opt .w:where(:not(.ed *)){font-family:var(--lt);font-size:26px}
 .opts.chunks .opt i{display:block;width:46%;height:10px;border-radius:5px;background:#E6E6E6;margin-top:10px}
 .opts.chunks .opt.ok i{background:var(--amb)}
 .keys{text-align:center;color:#B0B0B0;font-size:12px;margin-top:18px}
@@ -185,7 +184,7 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .why{background:#fff;border-radius:18px;padding:4px 18px;margin-top:20px}
 .why summary{list-style:none;display:flex;align-items:center;gap:8px;font:600 15px var(--disp);padding:12px 0;cursor:pointer}
 .why summary::-webkit-details-marker{display:none}
-.why summary .ic{color:#E2A21E}
+.why summary .ic:where(:not(.ed *)){color:#E2A21E}
 .why p{font-size:14px;color:var(--body);margin:0 0 14px;line-height:1.65}
 .mouths{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
 .mo{margin:0;background:var(--soft2);border-radius:14px;padding:12px;font-size:13px;color:var(--body);line-height:1.5}
@@ -208,7 +207,7 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .tcard .pill{position:absolute;left:16px;top:14px;font-size:12px;height:28px}
 .tcard .kid{width:104px;margin-bottom:14px}
 .h1{font-size:26px;line-height:1.3}
-.sub{color:var(--body);font-size:14.5px;margin-top:8px}
+.sub:where(:not(.ed *)){color:var(--body);font-size:14.5px;margin-top:8px}
 .rows{padding:6px 18px;margin-top:20px}
 .ir{display:flex;gap:12px;align-items:center;padding:12px 0}
 .ir+.ir{border-top:1px solid #F0F0F0}
@@ -225,18 +224,18 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .tcard .tch{position:absolute;right:14px;bottom:10px;width:70px}
 .cmpline p{font-size:14.5px;margin-top:6px}
 .up{color:#B9840E;font-weight:700}.dn{color:var(--mute);font-weight:700}
-.sc{font-size:26px}.sc small{font-size:14px;color:var(--mute)}
+.sc:where(:not(.ed *)){font-size:26px}.sc small:where(:not(.ed *)){font-size:14px;color:var(--mute)}
 .segs{display:grid;grid-template-columns:repeat(9,1fr);gap:5px;margin-top:12px}
-.segs i{height:10px;border-radius:4px;background:#E6E6E6}.segs i.on{background:var(--ink)}
+.segs i{height:10px;border-radius:4px;background:#E6E6E6}.segs i.on:where(:not(.ed *)){background:var(--ink)}
 .rt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
 .rtb{border:0;background:var(--soft2);border-radius:14px;padding:12px;text-align:left;display:flex;flex-direction:column;gap:2px}
 .rtb b{font:700 16px var(--disp)}.rtb span{font-size:12.5px;color:var(--body)}
 .rtb em{font-style:normal;align-self:flex-start;margin-top:6px;font:600 11.5px var(--disp);height:22px;padding:0 9px;border-radius:99px;display:inline-flex;align-items:center}
-.rtb.r em{background:var(--ink);color:#fff}.rtb.y em{background:var(--amb)}.rtb.g em{background:#fff;color:var(--body)}
+.rtb.r em:where(:not(.ed *)){background:var(--ink);color:#fff}.rtb.y em:where(:not(.ed *)){background:var(--amb)}.rtb.g em:where(:not(.ed *)){background:#fff;color:var(--body)}
 .tbl{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px;white-space:nowrap}
 .tbl th{text-align:left;font:600 12px var(--disp);color:var(--mute);padding:8px 10px 8px 0}
 .tbl td{padding:10px 10px 10px 0;border-top:1px solid #F0F0F0}
-.tbl .n,.tbl .r{text-align:right}
+.tbl .n:where(:not(.ed *)),.tbl .r:where(:not(.ed *)){text-align:right}
 .tbl td.o{font-weight:700}.tbl td.x{color:#A8A8A8;text-decoration:line-through}
 .tbl a{text-decoration:none}
 .rec{margin-top:6px}
@@ -249,32 +248,32 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .warn{display:flex;align-items:center;gap:12px}
 .warn>span:nth-child(2){flex:1}
 .warn b{display:block;font-size:15px}.warn small{display:block;font-size:13px;color:var(--mute)}
-.warn>.ic{color:#BDBDBD}
+.warn>.ic:where(:not(.ed *)){color:#BDBDBD}
 
 /* 홈 */
 .home{padding-top:8px}
 .hgreet{margin:8px 0 16px}
 .hgreet h1{font-size:26px;line-height:1.32;margin-top:6px;letter-spacing:-.035em}
-.today{position:relative;border-radius:22px;padding:22px 20px 20px;overflow:hidden;margin-bottom:12px}
-.today .stg{position:absolute;right:-18px;top:10px;width:170px;opacity:.98}
-.today .tx{position:relative;max-width:62%}
-.today h2{font-size:22px;margin-top:8px;line-height:1.28}
-.today p{color:rgba(255,255,255,.65);font-size:13px;margin-top:8px}
-.today .btn{margin-top:18px;position:relative;height:52px}
+.today:where(:not(.ed *)){position:relative;border-radius:22px;padding:22px 20px 20px;overflow:hidden;margin-bottom:12px}
+.today .stg:where(:not(.ed *)){position:absolute;right:-18px;top:10px;width:170px;opacity:.98}
+.today .tx:where(:not(.ed *)){position:relative;max-width:62%}
+.today h2:where(:not(.ed *)){font-size:22px;margin-top:8px;line-height:1.28}
+.today p:where(:not(.ed *)){color:rgba(255,255,255,.65);font-size:13px;margin-top:8px}
+.today .btn:where(:not(.ed *)){margin-top:18px;position:relative;height:52px}
 .wdays{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:6px}
 .wd{display:flex;flex-direction:column;align-items:center;gap:6px}
 .wd small{font-size:11.5px;color:var(--mute)}
 .wd i{width:34px;height:34px;border-radius:50%;background:#F0F0F0;display:flex;align-items:center;justify-content:center}
-.wd.on i{background:var(--amb)}.wd.td i{box-shadow:0 0 0 2px var(--ink)}
+.wd.on i:where(:not(.ed *)){background:var(--amb)}.wd.td i{box-shadow:0 0 0 2px var(--ink)}
 .week{padding:14px 18px 16px}.week h3{font:700 16px var(--disp)}
-.tsum .big{font-size:44px;margin:6px 0 2px}.tsum .big small{font-size:18px;color:var(--mute);margin-left:2px}
+.tsum .big:where(:not(.ed *)){font-size:44px;margin:6px 0 2px}.tsum .big small:where(:not(.ed *)){font-size:18px;color:var(--mute);margin-left:2px}
 .tpromo{display:flex;align-items:center;gap:14px;padding:16px 18px;overflow:hidden}
 .tpromo .kid{width:76px;flex:none}
 .tpromo b{display:block;font-size:19px;line-height:1.3;margin-top:6px}
 .more{display:inline-flex;align-items:center;gap:6px;font:700 14px var(--disp);text-decoration:none;margin-top:12px;color:var(--ink)}
 .about{display:flex;align-items:center;justify-content:space-between}
 .about b{display:block;font-size:15px}.about small{display:block;font-size:12.5px;color:var(--mute)}
-.about>.ic{color:#BDBDBD}
+.about>.ic:where(:not(.ed *)){color:#BDBDBD}
 
 /* Learn */
 .grades{flex-wrap:nowrap;overflow-x:auto;margin:10px -20px 14px;padding:0 20px;scrollbar-width:none}
@@ -291,27 +290,27 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .trk h3{display:flex;align-items:center;gap:8px;font:700 17px var(--disp);margin:8px 0 12px}
 .trk h3 small{margin-left:auto;font:500 13px var(--sans);color:var(--mute)}
 .trk .pill{height:26px;font-size:12px}
-.fam{margin-bottom:10px}
-.fam .cap,.catl{margin:12px 0 8px}
+.fam:where(:not(.ed *)){margin-bottom:10px}
+.fam .cap:where(:not(.ed *)),.catl{margin:12px 0 8px}
 .fs{display:flex;flex-direction:column;gap:8px}
 .sk{display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:11px 14px;text-decoration:none;color:inherit}
 .sk .code{min-width:48px;height:36px;padding:0 6px;border-radius:10px;background:var(--soft);font:700 12px var(--disp);display:flex;align-items:center;justify-content:center;flex:none}
-.sk .code.w{background:var(--amb-t);color:var(--amb-d)}.sk .code.p{background:var(--amb)}.sk .code.d{background:var(--ink);color:var(--amb)}
+.sk .code.w:where(:not(.ed *)){background:var(--amb-t);color:var(--amb-d)}.sk .code.p:where(:not(.ed *)){background:var(--amb)}.sk .code.d:where(:not(.ed *)){background:var(--ink);color:var(--amb)}
 .sk .tx{flex:1;min-width:0;display:flex;flex-direction:column}
 .sk .tx b{font-weight:600;font-size:14.5px;line-height:1.35}
 .sk .tx small{font-size:12.5px;color:var(--mute);margin-top:2px}
 .scp{flex:none;height:28px;padding:0 10px;border-radius:99px;background:var(--soft);font:600 12px var(--disp);display:inline-flex;align-items:center;gap:4px;color:var(--body)}
-.scp.w{background:var(--amb-t);color:var(--amb-d)}.scp.p{background:var(--amb);color:var(--ink)}.scp.d{background:var(--ink);color:var(--amb)}
-.sk.soon{opacity:.55}.sk.soon .scp{background:none;color:#B5B5B5}
+.scp.w:where(:not(.ed *)){background:var(--amb-t);color:var(--amb-d)}.scp.p:where(:not(.ed *)){background:var(--amb);color:var(--ink)}.scp.d:where(:not(.ed *)){background:var(--ink);color:var(--amb)}
+.sk.soon:where(:not(.ed *)){opacity:.55}.sk.soon .scp:where(:not(.ed *)){background:none;color:#B5B5B5}
 .isec{background:#fff;border-radius:16px;margin-bottom:8px}
 .isec summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 14px;cursor:pointer}
 .isec summary::-webkit-details-marker{display:none}
 .isec summary .code{min-width:36px;height:36px;border-radius:10px;background:var(--ink);color:#fff;font:700 13px var(--disp);display:flex;align-items:center;justify-content:center}
 .isec summary .tx{flex:1;display:flex;flex-direction:column;min-width:0}
 .isec summary .tx b{font-size:14.5px;font-weight:600}.isec summary .tx small{font-size:12px;color:var(--mute)}
-.isec summary .cnt{font:600 12px var(--disp);color:var(--mute)}
-.isec summary>.ic{color:#BDBDBD;transition:transform .2s}
-.isec[open] summary>.ic{transform:rotate(90deg)}
+.isec summary .cnt:where(:not(.ed *)){font:600 12px var(--disp);color:var(--mute)}
+.isec summary>.ic:where(:not(.ed *)){color:#BDBDBD;transition:transform .2s}
+.isec[open] summary>.ic:where(:not(.ed *)){transform:rotate(90deg)}
 .isec .fs{padding:0 8px 10px}
 .isec .sk{background:var(--soft2)}
 .isoon{padding:4px 8px 6px}
@@ -334,7 +333,7 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .wtog{flex:none;display:inline-flex;align-items:center;gap:7px;height:32px;padding:0 11px 0 6px;border-radius:99px;border:0;background:#fff;font:600 12px var(--disp)}
 .wtog i{width:30px;height:18px;border-radius:99px;background:#DADADA;position:relative}
 .wtog i:after{content:'';position:absolute;left:2px;top:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:left .15s}
-.wtog.on i{background:var(--ink)}.wtog.on i:after{left:14px;background:var(--amb)}
+.wtog.on i:where(:not(.ed *)){background:var(--ink)}.wtog.on i:where(:not(.ed *)):after{left:14px;background:var(--amb)}
 .zone{display:inline-flex;height:24px;padding:0 10px;border-radius:99px;background:var(--amb-t);color:var(--amb-d);font:600 12px var(--disp);align-items:center;margin-top:10px}
 .zone.soft{background:#fff;color:var(--body)}
 .qshow{text-align:center;font-size:84px;font-weight:700;line-height:1;margin:22px 0 8px}
@@ -344,26 +343,26 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .aopts{display:grid;gap:10px;margin-top:16px;grid-template-columns:1fr 1fr}
 .aopts.n3{grid-template-columns:repeat(3,1fr)}
 .ao{position:relative;border:2px solid transparent;background:#fff;border-radius:18px;min-height:122px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;transition:border-color .15s,box-shadow .15s}
-.ao .n{position:absolute;left:10px;top:9px;font:700 12px var(--disp);color:var(--mute)}
+.ao .n:where(:not(.ed *)){position:absolute;left:10px;top:9px;font:700 12px var(--disp);color:var(--mute)}
 .ao .sp{width:44px;height:44px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center}
 .ao .em{font-size:44px;line-height:1}
 .ao .wd{font-size:22px;font-weight:700;min-height:28px;white-space:nowrap}
 .aopts.n3 .ao .wd{font-size:18px}
 .ao.sel{border-color:var(--ink)}
 .ao.playing{box-shadow:0 0 0 4px var(--amb)}
-.ao.ok{border-color:var(--ink)}.ao.no{opacity:.6;border-color:#D6D6D6}
-.ao.ok:after,.ao.no:after{top:10px;right:10px;margin:0;width:24px;height:24px;background-size:13px}
+.ao.ok{border-color:var(--ink)}.ao.no:where(:not(.ed *)){opacity:.6;border-color:#D6D6D6}
+.ao.ok:after,.ao.no:where(:not(.ed *)):after{top:10px;right:10px;margin:0;width:24px;height:24px;background-size:13px}
 .nopts{margin-top:18px;gap:8px;grid-template-columns:repeat(auto-fit,minmax(54px,1fr))}
-.nopts.lt .opt .w{font-family:var(--lt);font-size:40px}
-.nopts .opt .w{font-size:30px}
+.nopts.lt .opt .w:where(:not(.ed *)){font-family:var(--lt);font-size:40px}
+.nopts .opt .w:where(:not(.ed *)){font-size:30px}
 .nopts.yn{grid-template-columns:1fr 1fr}
 .nopts.yn .opt{aspect-ratio:auto;min-height:84px}
-.nopts.yn .opt .w{font-size:18px;font-family:var(--disp)}
+.nopts.yn .opt .w:where(:not(.ed *)){font-size:18px;font-family:var(--disp)}
 .hint{display:flex;align-items:flex-start;gap:8px;background:#fff;border-radius:16px;padding:12px 14px;margin-top:16px;font-size:13.5px;color:var(--body);line-height:1.55}
-.hint .ic{color:#E2A21E;margin-top:1px}
+.hint .ic:where(:not(.ed *)){color:#E2A21E;margin-top:1px}
 .expl{background:#fff;border-radius:20px;padding:16px 18px;margin-top:18px}
-.expl .hd{display:flex;align-items:center;gap:10px}
-.expl .hd b{font:700 18px var(--disp)}
+.expl .hd:where(:not(.ed *)){display:flex;align-items:center;gap:10px}
+.expl .hd b:where(:not(.ed *)){font:700 18px var(--disp)}
 .dpts{margin-left:auto;height:26px;padding:0 10px;border-radius:99px;font:700 13px var(--disp);display:inline-flex;align-items:center}
 .dpts.up{background:var(--amb)}.dpts.down{background:var(--soft);color:var(--body)}
 .expl .msg{margin-top:12px;font-size:15px;line-height:1.7}
@@ -378,7 +377,7 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .lchips{flex-wrap:nowrap;overflow-x:auto;margin:6px -20px 12px;padding:0 20px;scrollbar-width:none}
 .lchips::-webkit-scrollbar{display:none}
 .lchips .chip{height:36px;font-family:var(--lt);font-size:15px}
-.lchips .chip.p:not(.on){background:var(--amb-t)}.lchips .chip.d:not(.on){background:var(--amb)}
+.lchips .chip.p:not(.on):where(:not(.ed *)){background:var(--amb-t)}.lchips .chip.d:not(.on):where(:not(.ed *)){background:var(--amb)}
 .lhero{position:relative;border-radius:24px;height:230px;overflow:hidden}
 .lhero .pill{position:absolute;left:16px;top:14px;height:28px;font-size:12px}
 .lbig{position:absolute;left:22px;top:44px;font-size:132px;font-weight:700;line-height:1;letter-spacing:-.02em}
@@ -398,15 +397,15 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .tfig small{display:block;text-align:center;font-size:12px;color:var(--mute)}
 .msteps ol{margin:0;padding-left:20px;font-size:14.5px;line-height:1.8}
 .kr{display:flex;gap:8px;align-items:flex-start;background:var(--amb-t);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:13.5px;line-height:1.55}
-.kr .ic{color:#B9840E;margin-top:1px}
+.kr .ic:where(:not(.ed *)){color:#B9840E;margin-top:1px}
 .ws{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.ws .w{border:0;background:#fff;border-radius:18px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:4px}
-.ws .w .em{font-size:42px;line-height:1.1}.ws .w b{font-size:21px}
-.ws .w .pl{font-size:11.5px;color:var(--mute);display:inline-flex;align-items:center;gap:3px}
-.ws .w.off{opacity:.5}
+.ws .w:where(:not(.ed *)){border:0;background:#fff;border-radius:18px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.ws .w .em:where(:not(.ed *)){font-size:42px;line-height:1.1}.ws .w b:where(:not(.ed *)){font-size:21px}
+.ws .w .pl:where(:not(.ed *)){font-size:11.5px;color:var(--mute);display:inline-flex;align-items:center;gap:3px}
+.ws .w.off:where(:not(.ed *)){opacity:.5}
 .cs{display:flex;align-items:center;justify-content:center;gap:18px;margin:6px 0 10px}
 .cs span{font-size:64px;font-weight:700;line-height:1}
-.cs .ic{color:#BDBDBD}
+.cs .ic:where(:not(.ed *)){color:#BDBDBD}
 
 /* Sounds */
 .sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
@@ -426,7 +425,7 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 .libcard .pic,.fcard .pic{position:relative;height:190px;border-radius:18px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .libcard .pic .art{max-height:150px;width:auto}
 .libcard .pic .pill,.fcard .pic .pill{position:absolute;right:12px;top:12px}
-.libcard .pic .soon{position:absolute;left:12px;top:12px;height:26px;padding:0 10px;border-radius:99px;background:var(--ink);color:#fff;font:600 12px var(--disp);display:inline-flex;align-items:center}
+.libcard .pic .soon:where(:not(.ed *)){position:absolute;left:12px;top:12px;height:26px;padding:0 10px;border-radius:99px;background:var(--ink);color:#fff;font:600 12px var(--disp);display:inline-flex;align-items:center}
 .libcard h3,.fcard h3{font-size:20px;padding:16px 12px 0}
 .libcard p,.fcard p{font-size:14px;line-height:1.6;color:var(--body);padding:6px 12px 0}
 .art.w120{width:120px}.art.w92{width:92px}.art.w150{width:150px}.art.w170{width:170px}.art.w190{width:190px}
@@ -451,25 +450,25 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 body.swon{overflow:hidden}
 #v-swipe{position:fixed;inset:0;z-index:50;background:var(--bg)}
 .swtop{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;align-items:center;gap:12px;padding:12px 16px;background:linear-gradient(var(--bg) 60%,rgba(243,243,243,0))}
-.swtop .tt{flex:1;font:700 16px var(--disp)}
-.swtop .sc{font:600 12.5px var(--disp);background:#fff;border-radius:99px;padding:6px 12px;white-space:nowrap}
+.swtop .tt:where(:not(.ed *)){flex:1;font:700 16px var(--disp)}
+.swtop .sc:where(:not(.ed *)){font:600 12.5px var(--disp);background:#fff;border-radius:99px;padding:6px 12px;white-space:nowrap}
 .swf{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .swf::-webkit-scrollbar{display:none}
 .swc{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;max-width:560px;margin:0 auto;padding:70px 20px 30px;position:relative}
 .swc>.cap{text-align:center}
-.swc .ask{margin-top:6px}
+.swc .ask:where(:not(.ed *)){margin-top:6px}
 .swc .pz{margin:10px 0 6px}
 .swc .play{width:112px;height:112px}
 .swc .voice{margin-bottom:14px}
 .swrail{display:flex;justify-content:center;gap:8px;margin-top:10px;flex-wrap:wrap}
 .swrail .chip{height:36px;font-size:13px}
-.swrail .sv.on{background:var(--ink);color:var(--amb)}
+.swrail .sv.on:where(:not(.ed *)){background:var(--ink);color:var(--amb)}
 .swhint{display:flex;align-items:center;justify-content:center;gap:4px;color:var(--mute);font-size:12.5px;margin-top:16px}
-.swc.first .swhint{animation:nudge 1.6s ease-in-out infinite}
+.swc.first .swhint:where(:not(.ed *)){animation:nudge 1.6s ease-in-out infinite}
 @keyframes nudge{50%{transform:translateY(-4px)}}
 .swempty{text-align:center}.swempty h2{font-size:22px}.swempty p{color:var(--body);margin:10px 0 18px}
 .swsheet{position:fixed;left:0;right:0;bottom:0;z-index:6;background:#fff;border-radius:24px 24px 0 0;padding:18px 20px calc(20px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .25s;max-height:78vh;overflow:auto;box-shadow:0 -10px 30px rgba(0,0,0,.08)}
-.swsheet.on{transform:none}
+.swsheet.on:where(:not(.ed *)){transform:none}
 .swsheet .hd2{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .swsheet h3{font:700 17px var(--disp)}
 .swsheet p{font-size:14px;color:var(--body);line-height:1.65;margin-top:8px}
@@ -537,7 +536,7 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
 .steps div{flex:1;background:var(--soft);border-radius:14px;padding:10px 0;text-align:center}
 .steps small{display:block;font-size:12px;color:var(--mute);font-weight:600}
 .steps b{font-size:22px}
-.steps .ic{color:#BDBDBD}
+.steps .ic:where(:not(.ed *)){color:#BDBDBD}
 .lvcard{background:#fff;border-radius:24px;padding:22px}
 .lvh{display:flex;align-items:center;gap:12px}
 .lvh .disp{font-size:23px}
@@ -547,26 +546,26 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
 .lvcard dl{margin:0 0 18px;border-top:1px solid var(--line);padding-top:12px}
 .lvcard dl div{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;padding:4px 0}
 .lvcard dt{color:var(--mute)}.lvcard dd{margin:0;font-weight:700;font-size:15px}
-.lvcard dd.open{color:var(--amb-d)}.lvcard dd.muted{color:#B5B5B5;font-weight:600}
+.lvcard dd.open:where(:not(.ed *)){color:var(--amb-d)}.lvcard dd.muted{color:#B5B5B5;font-weight:600}
 .lvcard .btn{height:44px;font-size:14px}
 .pabar{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:16px 18px;margin-top:16px;text-decoration:none}
 .pabar>span:nth-child(2){flex:1}
 .pabar b{display:block;font-size:15.5px}.pabar small{display:block;font-size:13px;color:var(--mute);margin-top:2px}
 .fcard .pic{height:230px}
 .fcard .pic .art{max-height:190px;width:auto;margin-top:14px}
-.fcard .pic .no{position:absolute;left:16px;top:14px;font:700 15px var(--disp);color:rgba(0,0,0,.55)}
+.fcard .pic .no:where(:not(.ed *)){position:absolute;left:16px;top:14px;font:700 15px var(--disp);color:rgba(0,0,0,.55)}
 .plans{display:grid;gap:16px;max-width:900px;margin:28px auto 0;text-align:left}
 .plan{position:relative;background:#fff;border-radius:24px;padding:28px 26px}
 .plan .tag{position:absolute;right:24px;top:26px}
-.price{display:flex;align-items:baseline;gap:6px}
-.price b{font-size:46px;letter-spacing:-.03em}.price span{color:var(--mute)}
+.price:where(:not(.ed *)){display:flex;align-items:baseline;gap:6px}
+.price b:where(:not(.ed *)){font-size:46px;letter-spacing:-.03em}.price span:where(:not(.ed *)){color:var(--mute)}
 .plan h3{font-size:20px;margin-top:12px}.plan h3 small{font-weight:500;font-size:14px;color:var(--mute)}
 .plan>p{color:var(--body);margin-top:4px}
 .ck{list-style:none;padding:0;margin:20px 0 24px;display:flex;flex-direction:column;gap:11px}
 .ck li{display:flex;align-items:center;gap:10px;font-size:15px}
-.ck .ic{color:#E2A21E}
+.ck .ic:where(:not(.ed *)){color:#E2A21E}
 .plan .btn{height:52px}
-.big{font-size:32px}
+.big:where(:not(.ed *)){font-size:32px}
 .lead{color:var(--body);margin-top:8px}
 .ytb{position:relative;background:var(--dark);border-radius:24px;overflow:hidden;color:#fff;padding:26px 22px 26px 118px;min-height:180px;display:flex;align-items:center}
 .ytb .glow{position:absolute;left:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(248,193,92,.22) 0%,rgba(248,193,92,0) 60%)}
@@ -574,15 +573,15 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
 .ytb .tx{position:relative}
 .ytb h3{font-size:21px;margin-top:8px;line-height:1.3}
 .ytb p{color:rgba(255,255,255,.7);font-size:14px;margin-top:8px;line-height:1.6}
-.faq{display:grid;gap:20px}
-.faq .fl h2{font-size:30px;line-height:1.2;margin-top:8px}
-.faq .fl p{color:var(--body);margin-top:10px;font-size:14.5px}
-.faq details{background:#fff;border-radius:18px;padding:4px 20px;margin-bottom:10px}
-.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;cursor:pointer;font-weight:700;font-size:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary .circ{width:32px;height:32px;transition:transform .2s,background .2s}
-.faq details[open] summary .circ{background:var(--ink);color:#fff;transform:rotate(45deg)}
-.faq details p{font-size:15px;line-height:1.7;color:var(--body);padding-bottom:18px}
+.faq:where(:not(.ed *)){display:grid;gap:20px}
+.faq .fl h2:where(:not(.ed *)){font-size:30px;line-height:1.2;margin-top:8px}
+.faq .fl p:where(:not(.ed *)){color:var(--body);margin-top:10px;font-size:14.5px}
+.faq details:where(:not(.ed *)){background:#fff;border-radius:18px;padding:4px 20px;margin-bottom:10px}
+.faq summary:where(:not(.ed *)){list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;cursor:pointer;font-weight:700;font-size:16px}
+.faq summary:where(:not(.ed *))::-webkit-details-marker{display:none}
+.faq summary .circ:where(:not(.ed *)){width:32px;height:32px;transition:transform .2s,background .2s}
+.faq details[open] summary .circ:where(:not(.ed *)){background:var(--ink);color:#fff;transform:rotate(45deg)}
+.faq details p:where(:not(.ed *)){font-size:15px;line-height:1.7;color:var(--body);padding-bottom:18px}
 .ctab{border-radius:24px;padding:28px 22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
 .ctab .hp{width:92px}
 .ctab h2{font-size:24px;line-height:1.3}
@@ -617,23 +616,23 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
   .brand{font-size:24px}
   .tnav{display:flex;gap:34px}
   .tnav a{font-size:15px;font-weight:500;text-decoration:none;position:relative}
-  .tnav a.on{font-weight:700}
-  .tnav a.on:after{content:'';position:absolute;left:50%;bottom:-10px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--amb)}
+  .tnav a.on:where(:not(.ed *)){font-weight:700}
+  .tnav a.on:where(:not(.ed *)):after{content:'';position:absolute;left:50%;bottom:-10px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--amb)}
   .tact .dsk{display:inline-flex}.tact .mob{display:none}
-  .tact .btn.sm{height:42px;padding:0 18px;font-size:14px}
+  .tact .btn.sm:where(:not(.ed *)){height:42px;padding:0 18px;font-size:14px}
   .wrap{padding:0 32px}
   .phead{margin:24px 0 8px}.phead h1{font-size:40px}
   .pgrid{grid-template-columns:1fr 1.15fr;align-items:start}
   .hgrid{grid-template-columns:1.2fr 1fr;align-items:start}
   .home{padding-top:20px}
   .hgreet{margin:16px 0 22px}.hgreet h1{font-size:38px}
-  .today{padding:28px 28px 24px}.today h2{font-size:28px}.today .stg{width:230px;right:-10px;top:4px}
+  .today:where(:not(.ed *)){padding:28px 28px 24px}.today h2:where(:not(.ed *)){font-size:28px}.today .stg:where(:not(.ed *)){width:230px;right:-10px;top:4px}
   .g3{grid-template-columns:repeat(3,1fr);gap:20px}.g4{grid-template-columns:repeat(4,1fr);gap:20px}
   .sgrid{grid-template-columns:repeat(8,1fr);gap:12px}
   .app{padding-top:28px}
   .lsec{margin-top:96px}
   .shead{margin-bottom:28px}.shead h2{font-size:34px;letter-spacing:-.04em}
-  .big{font-size:44px}
+  .big:where(:not(.ed *)){font-size:44px}
   .hero{height:clamp(760px,calc(56.25vw + 90px),1120px);border-radius:0 0 36px 36px}
   .hero-txt{padding-top:calc(var(--hh) + 84px)}
   .hero h1{font-size:clamp(36px,3.5vw,54px);line-height:1.2}
@@ -658,20 +657,37 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
   .fcard .pic{height:250px}
   .plans{gap:40px}.plan{padding:34px}
   .ytb{min-height:240px;padding:40px 60px 40px 300px}.ytb .guide{width:110px;left:110px;bottom:22px}.ytb h3{font-size:32px}
-  .faq{grid-template-columns:380px 1fr;gap:40px}.faq .fl h2{font-size:40px}
-  .faq details{padding:6px 26px}.faq summary{font-size:18px}
+  .faq:where(:not(.ed *)){grid-template-columns:380px 1fr;gap:40px}.faq .fl h2:where(:not(.ed *)){font-size:40px}
+  .faq details:where(:not(.ed *)){padding:6px 26px}.faq summary:where(:not(.ed *)){font-size:18px}
   .ctab{min-height:260px;padding:40px 80px 40px 120px;gap:48px}.ctab .hp{width:118px}.ctab h2{font-size:36px}
   .foot{margin-top:80px;padding-top:34px}
 }
 
+
+/* ---------- 에듀런스 머리글·바닥글과 훈련 화면 잇기 ---------- */
+.ed-head{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 1px 0 rgba(25,30,36,.06)}
+body.focus .ed-head,body.focus .ed-foot,body.swon .ed-head,body.swon .ed-foot{display:none}
+.ed-page{background:#fff}
+.view>.wrap{padding-top:28px;padding-bottom:70px}
+.btn.amb{color:#fff}
+.tabbar{font-family:var(--disp);line-height:1.2;background:#fff}
+.tabbar a{font-weight:600}
+.tabbar a i.fa{display:block;font-size:19px;line-height:22px;height:22px}
+.tabbar a.on{color:var(--ink)}
+.ed-page,.ed-foot{overflow:hidden}
+#v-result .art,#v-home .art{display:none}
 </style>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#home" aria-label="englishsori 홈">englishsori<i>.</i></a>
-  <nav class="tnav" aria-label="메인 메뉴"><a href="#home">Home</a><a href="#course">Learn</a><a href="#train">Practice</a><a href="#sounds">Sounds</a><a href="#library">Library</a><a href="#log">Me</a></nav>
-  <div class="tact"><span class="pill amb-t" id="hstreak" hidden></span><button class="btn sm wh dsk" data-act="member">멤버십</button><a class="btn sm amb" href="#test"><span class="dsk">무료 레벨 테스트</span><span class="mob">레벨 테스트</span></a></div>
-</header>
+<div class="ed ed-head"><header class="main-header header-style-one">
+  <div class="main-box">
+    <div class="logo-box"><div class="logo"><a class="sori-logo" href="#home" aria-label="잉글리쉬소리 홈"><span class="mk"><i></i><i></i></span><span>잉글리쉬<b>소리</b></span></a></div></div>
+    <div class="nav-outer">
+      <nav class="nav main-menu" aria-label="메인 메뉴"><ul class="navigation"><li><a href="#course">Learn</a></li><li><a href="#test">Level Test</a></li><li><a href="#log">My Progress</a></li><li><a href="#videos">Videos</a></li></ul></nav>
+      <div class="outer-box"><span class="ed-streak" id="hstreak" hidden></span><a class="theme-btn btn-style-one" href="#test"><span class="btn-title">무료 레벨 테스트</span></a></div>
+    </div>
+  </div>
+</header></div>
 <main>
 <section class="view" id="v-home"></section>
 <section class="view" id="v-about" hidden></section>
@@ -686,8 +702,264 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
 <section class="view" id="v-learn" hidden></section>
 <section class="view" id="v-sounds" hidden></section>
 <section class="view" id="v-library" hidden></section>
+<section class="view" id="v-videos" hidden></section>
 </main>
-<nav class="tabbar" aria-label="메인 메뉴"><a href="#home"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7v9.5h-6v-6h-5v6h-6z" fill="currentColor"/></svg>Home</a><a href="#course"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z M9 4v14 M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Learn</a><a href="#train"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>Practice</a><a href="#sounds"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9v6h4l5 4V5l-5 4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Sounds</a><a href="#library"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5V5.5M20 18v3H6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Library</a><a href="#log"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c.8-4 4-6.2 8-6.2s7.2 2.2 8 6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Me</a></nav>
+<div class="ed ed-foot"><footer class="main-footer">
+  <div class="bg-image zoom-two" style="background-image:url(images/background/4.jpg);"></div>
+  <div class="widgets-section">
+    <div class="auto-container">
+      <div class="row">
+        <div class="footer-column col-xl-3 col-lg-12 col-md-6 col-sm-12">
+          <div class="footer-widget about-widget">
+            <div class="logo"><a class="sori-logo light" href="#home" aria-label="잉글리쉬소리 홈"><span class="mk"><i></i><i></i></span><span>잉글리쉬<b>소리</b></span></a></div>
+            <div class="text">미국 초등학생이 배우는 파닉스, 순서 그대로</div>
+            <ul class="social-icon-two"><li><a href="https://youtu.be/gismehXefNY" target="_blank" rel="noopener" aria-label="유튜브"><i class="fab fa-youtube"></i></a></li></ul>
+          </div>
+        </div>
+        <div class="footer-column col-xl-2 col-lg-4 col-md-6 col-sm-12"><div class="footer-widget"><h4 class="widget-title">학습</h4><ul class="user-links"><li><a href="#course-pk">Pre-K</a></li><li><a href="#course-k">유치원</a></li><li><a href="#course-g1">1학년</a></li><li><a href="#course-g2">2학년</a></li></ul></div></div>
+        <div class="footer-column col-xl-2 col-lg-4 col-md-6 col-sm-12"><div class="footer-widget"><h4 class="widget-title">훈련</h4><ul class="user-links"><li><a href="#test">5분 진단</a></li><li><a href="#train">보충 훈련</a></li><li><a href="#swipe">넘기며 훈련</a></li><li><a href="#sounds">영어 소리 43개</a></li><li><a href="#log">내 기록</a></li></ul></div></div>
+        <div class="footer-column col-xl-5 col-lg-4 col-md-6 col-sm-12"><div class="footer-widget contacts-widget"><h4 class="widget-title">무료 레벨 테스트</h4><div class="text">5분 무료 테스트로 당신의 영어 소리 상태를 확인하세요.</div><a class="theme-btn btn-style-one foot-btn" href="#test"><span class="btn-title">무료 레벨 테스트 시작</span></a></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom"><div class="auto-container"><div class="inner-container"><div class="copyright-text">© 잉글리쉬소리 · englishsori.com</div></div></div></div>
+</footer></div>
+<nav class="tabbar ed" aria-label="메인 메뉴"><a href="#home"><i class="fa fa-home"></i>Home</a><a href="#course"><i class="fa fa-book-open"></i>Learn</a><a href="#test"><i class="fa fa-headphones"></i>Test</a><a href="#train"><i class="fa fa-bullseye"></i>Practice</a><a href="#log"><i class="fa fa-chart-bar"></i>Progress</a></nav>
+<template id="t-home">
+<!-- 첫 화면 -->
+<section class="banner-section-two main-slider">
+  <div class="banner-carousel">
+    <div class="slide-item">
+      <div class="bg-image" style="background-image:url(images/main-slider/1.jpg);"></div>
+      <div class="auto-container">
+        <div class="row align-items-center">
+          <div class="content-column col-lg-6 col-md-12">
+            <div class="content-box mt-md-30">
+              <span class="arrow-icon"><img alt="" src="images/main-slider/icon/icon-arrow.png"></span>
+              <div class="star d-none d-sm-block spin-one"><img alt="" src="images/main-slider/icon/icon-star.png"></div>
+              <span class="sub-title">미국 초등학생이 배우는 파닉스, 순서 그대로</span>
+              <h1 class="banner-one__title">한국 성인이 10년을 <br>공부해도 안 들리는 영어, <br>이유는 바로 <span class="style-font">소리!</span></h1>
+              <div class="text">미국 유치원 영어 듣기부터 다시 시작하면 당신도 <br>원어민 영어가 들리고 원어민처럼 말할 수 있습니다. <br><strong>5분 무료 테스트로 당신의 영어 소리 상태를 확인하세요.</strong></div>
+              <a class="theme-btn btn-style-one" href="#test"><span class="btn-title">무료 레벨 테스트 시작</span></a>
+            </div>
+          </div>
+          <div class="image-column col-lg-6 col-md-12">
+            <div class="image">
+              <figure class="image-1 overlay-anim m-0"><img alt="" src="images/main-slider/image-sori.png"></figure>
+              <div class="circle_image"><img alt="" src="images/main-slider/icon/icon-circle-1.png"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bg-anim-image">
+        <div class="book d-none d-xl-block bounce-y"><img alt="" src="images/main-slider/icon/icon-book.png"></div>
+        <div class="left-dots d-none d-xl-block bounce-x"><img alt="" src="images/main-slider/icon/icon-dots.png"></div>
+        <div class="right-dots d-none d-lg-block"><img alt="" src="images/main-slider/icon/icon-dots-2.png"></div>
+        <div class="light d-none d-lg-block bounce-y"><img alt="" src="images/main-slider/icon/icon-bulb.png"></div>
+        <div class="earth d-none d-sm-block spin-one"><img alt="" src="images/main-slider/icon/icon-globe.png"></div>
+      </div>
+    </div>
+  </div>
+  <ul class="banner-social-links"><li><a href="https://youtu.be/gismehXefNY" target="_blank" rel="noopener">유튜브</a></li></ul>
+</section>
+
+<!-- 왜 안 들릴까 -->
+<section class="about-section">
+  <div class="anim-icons"><span class="icon icon-dotted-map"></span></div>
+  <div class="auto-container">
+    <div class="row">
+      <div class="content-column col-lg-6 col-md-12 order-2">
+        <div class="inner-column">
+          <div class="sec-title">
+            <span class="sub-title">왜 안 들릴까요?</span>
+            <h2>우리 머리에는 영어를 넣는 서랍이 없어요</h2>
+            <div class="text">영어는 자음·모음 소리 블록 하나하나로 되어 있어요. 블록이 이어지면 하나하나의 소리가 아니라 전혀 다른 소리가 나요. 그래서 미국 아이들이 처음 배우는 순서대로, 소리 블록부터 다시 넣어야 들리기 시작합니다.</div>
+          </div>
+          <ul class="list-style-one two-column">
+            <li><i class="icon fa fa-check"></i> 소리 블록부터</li>
+            <li><i class="icon fa fa-check"></i> 블록 잇기 훈련</li>
+            <li><i class="icon fa fa-check"></i> 미국 학교 순서</li>
+            <li><i class="icon fa fa-check"></i> 하루 15분</li>
+          </ul>
+          <div class="btn-box"><a class="theme-btn btn-style-one" href="#test"><span class="btn-title">5분 무료 진단</span></a></div>
+        </div>
+      </div>
+      <div class="image-column col-lg-6 col-md-12">
+        <div class="anim-icons"><span class="icon icon-dotted-map-2"></span><span class="icon icon-paper-plan"></span><span class="icon icon-dotted-line"></span></div>
+        <div class="inner-column">
+          <figure class="image-1 overlay-anim"><img alt="" src="images/sori/about-teacher.png" width="460"></figure>
+          <figure class="image-2 overlay-anim"><img alt="" src="images/sori/about-online.jpg" width="275"></figure>
+          <div class="experience bounce-y"><span class="count">43</span> 개의 영어 <br>소리 블록</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 학년 과정 -->
+<section class="courses-section">
+  <div class="auto-container">
+    <div class="anim-icons"><span class="icon icon-e"></span></div>
+    <div class="sec-title">
+      <span class="sub-title">미국 초등학교 과정</span>
+      <h2>미국 아이들이 배우는 <br>순서 그대로 배워요</h2>
+    </div>
+    <div class="carousel-outer">
+      <div class="row">
+        <div class="course-block col-lg-3 col-md-6">
+          <div class="inner-box">
+            <div class="image-box"><figure class="image"><a href="#course-pk"><img alt="" src="images/sori/course-prek.jpg"></a></figure><span class="price">Pre-K</span><div class="value">1단계</div></div>
+            <div class="content-box">
+              <ul class="course-info"><li><i class="fa fa-headphones"></i> 소리 16</li><li><i class="fa fa-book"></i> 글자·읽기 121</li></ul>
+              <h5 class="title"><a href="#course-pk">두 단어가 라임인가요?</a></h5>
+              <div class="other-info"><div class="rating-box"><span class="text ex">cat · hat → 예</span></div><div class="duration"><i class="fa fa-arrow-right"></i> 1단계</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="course-block col-lg-3 col-md-6">
+          <div class="inner-box">
+            <div class="image-box"><figure class="image"><a href="#course-k"><img alt="" src="images/sori/course-k.jpg"></a></figure><span class="price">유치원</span><div class="value">2단계</div></div>
+            <div class="content-box">
+              <ul class="course-info"><li><i class="fa fa-headphones"></i> 소리 12</li><li><i class="fa fa-book"></i> 글자·읽기 209</li></ul>
+              <h5 class="title"><a href="#course-k">첫소리 듣고 단어 고르기</a></h5>
+              <div class="other-info"><div class="rating-box"><span class="text ex">/m/ → map</span></div><div class="duration"><i class="fa fa-arrow-right"></i> 2단계</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="course-block col-lg-3 col-md-6">
+          <div class="inner-box">
+            <div class="image-box"><figure class="image"><a href="#course-g1"><img alt="" src="images/sori/course-1st.jpg"></a></figure><span class="price">1학년</span><div class="value">3단계</div></div>
+            <div class="content-box">
+              <ul class="course-info"><li><i class="fa fa-headphones"></i> 소리 10</li><li><i class="fa fa-book"></i> 글자·읽기 238</li></ul>
+              <h5 class="title"><a href="#course-g1">낱소리 합치기</a></h5>
+              <div class="other-info"><div class="rating-box"><span class="text ex">s · t · o · p → stop</span></div><div class="duration"><i class="fa fa-arrow-right"></i> 3단계</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="course-block col-lg-3 col-md-6">
+          <div class="inner-box">
+            <div class="image-box"><figure class="image"><a href="#course-g2"><img alt="" src="images/sori/course-2nd.jpg"></a></figure><span class="price">2학년</span><div class="value">4단계</div></div>
+            <div class="content-box">
+              <ul class="course-info"><li><i class="fa fa-headphones"></i> 소리 7</li><li><i class="fa fa-book"></i> 글자·읽기 266</li></ul>
+              <h5 class="title"><a href="#course-g2">자음 묶음 가운데 소리 빼기</a></h5>
+              <div class="other-info"><div class="rating-box"><span class="text ex">slip − l → sip</span></div><div class="duration"><i class="fa fa-arrow-right"></i> 4단계</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-text"><div class="content"><strong>소리 훈련 45개 · 글자·읽기 834개</strong> 미국 학년 과정 그대로 <a class="theme-btn btn-style-one small" href="#course"><span class="btn-title">전체 과정 보기</span></a></div></div>
+  </div>
+</section>
+
+<!-- 특징 띠 -->
+<section class="features-section">
+  <div class="auto-container">
+    <div class="row">
+      <div class="feature-block col-lg-3 col-md-6 col-sm-6"><div class="inner-box"><i class="icon flaticon-online-learning"></i><h5 class="title">5분 무료 <br>소리 진단</h5></div></div>
+      <div class="feature-block col-lg-3 col-md-6 col-sm-6"><div class="inner-box"><i class="icon flaticon-elearning"></i><h5 class="title">미국 초등 과정 <br>순서 그대로</h5></div></div>
+      <div class="feature-block col-lg-3 col-md-6 col-sm-6"><div class="inner-box"><i class="icon flaticon-web-2"></i><h5 class="title">하루 15분 <br>소리 훈련</h5></div></div>
+      <div class="feature-block col-lg-3 col-md-6 col-sm-6"><div class="inner-box"><i class="icon flaticon-users"></i><h5 class="title">아이부터 <br>어른까지</h5></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 헷갈리는 소리 -->
+<section class="categories-section-current">
+  <div class="auto-container">
+    <div class="anim-icons"><span class="icon icon-group-1 bounce-y"></span><span class="icon icon-group-2 bounce-y"></span></div>
+    <div class="sec-title text-center">
+      <span class="sub-title">보충 훈련</span>
+      <h2>한국인이 특히 헷갈리는 <br>소리 6쌍을 훈련해요</h2>
+    </div>
+    <div class="row justify-content-center">
+      <div class="category-block-current col-xl-2 col-lg-3 col-md-4 col-6"><div class="inner-box"><div class="icon-box"><i class="icon pair">R·L</i></div><h6 class="title"><a href="#drill-rl">right ≠ light</a></h6></div></div>
+      <div class="category-block-current col-xl-2 col-lg-3 col-md-4 col-6"><div class="inner-box"><div class="icon-box"><i class="icon pair">F·P</i></div><h6 class="title"><a href="#drill-fp">coffee ≠ copy</a></h6></div></div>
+      <div class="category-block-current col-xl-2 col-lg-3 col-md-4 col-6"><div class="inner-box"><div class="icon-box"><i class="icon pair">V·B</i></div><h6 class="title"><a href="#drill-vb">very ≠ berry</a></h6></div></div>
+      <div class="category-block-current col-xl-2 col-lg-3 col-md-4 col-6"><div class="inner-box"><div class="icon-box"><i class="icon pair">TH·S</i></div><h6 class="title"><a href="#drill-ts">think ≠ sink</a></h6></div></div>
+      <div class="category-block-current col-xl-2 col-lg-3 col-md-4 col-6"><div class="inner-box"><div class="icon-box"><i class="icon pair">Ee·I</i></div><h6 class="title"><a href="#drill-ii">sheep ≠ ship</a></h6></div></div>
+      <div class="category-block-current col-xl-2 col-lg-3 col-md-4 col-6"><div class="inner-box"><div class="icon-box"><i class="icon pair">E·A</i></div><h6 class="title"><a href="#drill-ea">bed ≠ bad</a></h6></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5분 진단 -->
+<section class="signup-section">
+  <div class="auto-container">
+    <div class="anim-icons"><span class="icon icon-paper-clip bounce-x"></span></div>
+    <div class="outer-box" style="background-image:url(images/background/3.jpg);">
+      <span class="float-icon icon-pencil-line"></span>
+      <div class="row">
+        <div class="title-column col-lg-6 col-md-12 col-sm-12">
+          <div class="sec-title light">
+            <h2>5분 무료 진단으로 <br>내가 못 듣는 <br>소리 찾기</h2>
+            <div class="text">모두 30문항 · 소리 구분 18 · 박자 6 · 강세 6 <br>이어폰을 쓰면 더 정확해요.</div>
+          </div>
+        </div>
+        <div class="form-column col-lg-6 col-md-12 col-sm-12">
+          <div class="inner-column">
+            <div class="signup-form">
+              <div class="hform">
+                <ul class="diag-list"><li><i class="fa fa-check"></i>진단 중에는 정답을 알려 드리지 않아요</li><li><i class="fa fa-check"></i>끝나면 리포트로 한 번에 보여 드려요</li><li><i class="fa fa-check"></i>세트 A·B·C는 문제가 서로 달라요</li></ul>
+                <div class="form-group"><select class="custom-select" id="hset" aria-label="세트 고르기"><option value="A">세트 A로 시작</option><option value="B">세트 B로 시작</option><option value="C">세트 C로 시작</option></select></div>
+                <div class="form-group"><button class="theme-btn btn-style-one" type="button" data-act="hstart">진단 시작</button></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 아이도 그대로 -->
+<section class="call-to-action" style="background-image:url(images/background/1.jpg);">
+  <div class="anim-icons"><span class="icon icon-calculator zoom-one"></span><span class="icon icon-pin-clip zoom-one"></span><span class="icon icon-dots"></span></div>
+  <div class="auto-container">
+    <div class="row">
+      <div class="title-column col-lg-8 col-md-12">
+        <div class="inner-column">
+          <div class="sec-title light">
+            <span class="style-font">초등 저학년 아이도</span>
+            <h1>미국 초등학교 파닉스 <br>그대로 배워요</h1>
+            <a class="theme-btn btn-style-one" href="#course"><span class="btn-title">학년별 과정 보기</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="image-column col-lg-4 col-md-12"><figure class="image"><img alt="" src="images/sori/cta-kids.png" width="784"></figure></div>
+    </div>
+  </div>
+</section>
+
+<!-- 강세 골라내기 -->
+<section class="about-section-two">
+  <div class="anim-icons"><span class="icon icon-e"></span><span class="icon icon-dots-2 bounce-x"></span></div>
+  <div class="auto-container">
+    <div class="row">
+      <div class="content-column col-lg-6 col-md-12 order-2">
+        <div class="inner-column">
+          <div class="sec-title">
+            <span class="sub-title">강세 골라내기 훈련</span>
+            <h2>하루 10분, 문장에서 센 단어만 골라내요</h2>
+            <div class="text">소리 훈련 15분과 따로 하는 훈련이에요. 영상이나 팟캐스트에서 짧은 문장 하나를 고르고, 세 번 들으며 세게 들리는 단어에 점을 찍어요.</div>
+          </div>
+          <div class="row">
+            <div class="about-block col-lg-6 col-md-6 col-sm-6"><div class="inner-box"><span class="info-text">I want to go to the store</span><div class="info-box"><div class="thumb num">2</div><h5 class="name">센 단어에 점</h5><span class="designation">세 번 듣기</span></div></div></div>
+            <div class="about-block style-two col-lg-6 col-md-6 col-sm-6"><div class="inner-box"><span class="info-text">천천히 → 보통 속도</span><div class="info-box"><div class="thumb num">3</div><h5 class="name">속도 올리기</h5><span class="designation">조금씩</span></div></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="image-column col-lg-6 col-md-12">
+        <div class="inner-column">
+          <div class="icons-box"><span class="icon icon-dotted-map"></span><span class="icon icon-dotted-line"></span><span class="icon icon-papper-plan"></span></div>
+          <figure class="image overlay-anim"><img alt="" src="images/sori/about-student.jpg" width="570"></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</template>
 <div class="modal" id="modal" hidden></div>
 <script>
 {
@@ -1184,74 +1456,6 @@ function tile(m){const st=status(m.id);return `<span class="mt ${TONES[(m.no+2)%
 R.home=()=>{const v=$('#v-home');if(!hasProgress()){v.innerHTML=landing();document.body.classList.add('onland');return}v.innerHTML=appHome()};
 R.about=()=>{$('#v-about').innerHTML=landing();document.body.classList.add('onland')};
 
-function landing(){
-  const bub=(c,t,d)=>`<div class="bub ${c}"><b>${t}</b><p>${d}</p></div>`;
-  const B=[['b1','한국 성인','미국 초등학생이 배우는 파닉스로<br>미국 사람처럼 듣고 말해요'],['b2','처음 영어를 배우는 아이','미국 아이들이 처음 배우는<br>그 순서 그대로 배워요'],['b3','한국의 초등 저학년','미국 초등학교 파닉스 시스템을<br>한국에서 그대로 배워요']];
-  const aud=[[1,'Adults','한국 성인','미국 초등학생이 배우는 파닉스를 처음부터.<br>미국 사람처럼 듣고 말해요.','어른 과정 보기'],[2,'Kids','처음 영어를 배우는 아이','미국 아이들이 영어를 처음 배우는<br>순서 그대로 시작해요.','아이 과정 보기'],[3,'Elementary','한국의 초등 저학년','미국 초등학교 파닉스 시스템을<br>한국에서 그대로 배워요.','학년별 과정 보기']];
-  const lv=[['P','Pre-K','#2BA59F','알파벳 26자의 이름과 소리, 단어의 첫소리 듣기','s a t p i n','sun · ant · pig',1],['K','Kindergarten','#E8702A','짧은 모음 5개, ‘자음+모음+자음’ 짧은 단어 읽기','a e i o u','cat · bed · sit',0],['1','Grade 1','#2F6FD0','두 글자 한 소리 sh ch th, 긴 모음(magic e), 자음 이어 읽기','sh ch th ck','ship · cake · stop',0],['2','Grade 2','#6A4BE6','모음 짝 ai ee oa, r 뒤의 모음, 두 음절 단어','ai ee ar or','rain · car · sunset',0]];
-  const ft=[['01','yel','climb','레벨 테스트','Assessment','30문제, 약 5분. 내 귀가 헷갈리는 소리와 박자·강세를 짚어 주고, 어디부터 훈련할지 알려줘요.'],['02','teal','ship','매일 훈련','Learning','배우기 → 듣고 고르기 → 약한 소리 연습. 스킬마다 0점에서 100점까지 실력이 쌓여요.'],['03','lil','bars','기록 리포트','Analytics','날마다 푼 문제, 스킬 점수, 레벨 테스트 변화를 한 화면에서 봐요.']];
-  const scard=`<div class="scard"><b class="lt">sh</b><img src="img/art/shipmini.svg" alt=""><span class="lt"><mark>sh</mark>ip</span></div>`;
-  const lib=[['yel',ART('aa','w120'),'파닉스란?','What is Phonics','글자와 소리를 잇는 규칙이에요. 단어를 외우지 않고 소리로 읽고 들어요.'],['teal',ART('monitor','w92'),'영상으로 이해하는 파닉스','Video','유튜브 ‘파닉스 연구소’ 영상으로 입 모양과 소리를 함께 봐요.'],['lil',scard,'사운드카드','Soundcards','소리마다 그림 카드와 듣기 버튼. 인쇄해서 벽에 붙여 두세요.'],['lil',ART('sheet','w150'),'워크시트','Worksheets','듣고 동그라미 · 쓰기 · 문장 읽기. 레터 용지로 바로 인쇄해요.'],['crm',ART('book','w170'),'이북','eBooks','배운 소리로만 쓴 짧은 이야기책. 읽어 주기와 단어 짚기.'],['yel',ART('boat','w190'),'간단한 게임','Games','소리 듣고 고르기, sh·ch 가르기. 5분이면 한 판.']];
-  const chk=t=>`<li>${ic('check',17)}${t}</li>`;
-  const plan=(name,price,who,desc,feats,rec)=>`<article class="plan${rec?' rec':''}">${rec?'<span class="pill ink tag">추천</span>':''}<div class="price"><b class="disp num">${price}</b><span>/ 월</span></div><h3>${name} <small>· ${who}</small></h3><p>${desc}</p><ul class="ck">${feats.map(chk).join('')}</ul><button class="btn ${rec?'amb':'soft'} full" data-act="member">${name}으로 시작</button></article>`;
-  const faq=[['영어를 거의 몰라도 시작할 수 있나요?','네. Pre-K 단계, 알파벳 소리부터 차근차근 시작할 수 있어요. 레벨 테스트로 내 귀가 헷갈리는 소리부터 먼저 확인해 보세요.'],['아이와 어른이 같이 써도 되나요?','네. 어른도 아이도 같은 미국 초등 파닉스 순서로 배워요. 지금은 기록이 이 기기의 브라우저에 저장돼서, 기기 하나에 한 사람 기록이 남아요. 가족이 각자 기록하는 가족 플랜은 멤버십과 함께 열려요.'],['하루에 얼마나 해야 하나요?','하루 15분이면 충분해요. 오늘 푼 문제 수와 연속 학습일이 홈 화면에 표시돼요.'],['PC와 휴대폰 둘 다 되나요?','네. 휴대폰, 태블릿, PC 브라우저에서 모두 돼요. 이어폰을 쓰면 소리가 더 잘 들려요. 기록은 기기마다 따로 저장돼요.']];
-  return `<div class="landing">
-<section class="hero">
-  <div class="hero-txt">
-    <p class="cap">유튜브 ‘파닉스 연구소’가 만든 소리 훈련</p>
-    <h1 class="disp">미국 아이들이 영어를 배우는 순서 그대로,<br class="br-d"> 영어를 소리부터 파닉스로 제대로 배우자.</h1>
-    <div class="hero-cta"><a class="btn xl ink" href="#test">5분 레벨 테스트 시작${ic('ne',16)}</a><button class="btn xl wh" data-act="member">멤버십 보기</button></div>
-    <p class="glass gpill">하루 15분 · 레벨 테스트 무료 · 개인 $5.99/월 · 가족 4명 $13.99/월</p>
-  </div>
-  <div class="hero-img"><picture><source media="(max-width:760px)" srcset="img/hero-m.jpg"><img src="img/hero.jpg" alt="englishsori 블록 마을: 강가에서 어른과 아이들이 영어 소리를 배우는 장면" fetchpriority="high"></picture>${B.map(b=>bub(...b)).join('')}</div>
-  <div class="bubs-m">${B.map(b=>`<div class="glass"><b>${b[1]}</b><p>${b[2].replace('<br>',' ')}</p></div>`).join('')}</div>
-</section>
-
-<section class="lsec wrap">
-  <div class="shead"><div><p class="cap">Who it's for</p><h2 class="disp">어른도, 아이도, 한국에서도. 같은 미국 초등 파닉스로</h2></div><p class="sside">가족 플랜 하나로 4명까지 · 각자 수준대로</p></div>
-  <div class="g3">${aud.map(([n,en,t,d,l])=>`<article class="acard"><div class="ph"><img src="img/aud${n}.jpg" alt="" loading="lazy"><span class="pill glass2">${en}</span></div><h3 class="disp">${t}</h3><p>${d}</p><a class="more" href="#course">${l}<span class="circ amb sm">${ic('ne',13)}</span></a></article>`).join('')}</div>
-</section>
-
-<section class="lsec wrap">
-  <article class="class-card"><div class="ph"><img src="img/classroom.jpg" alt="미국 초등학교 교실에서 선생님이 칠판의 Aa, Bb, Cc 소리를 가르치고 아이들이 듣는 모습" loading="lazy"><span class="pill glass2">US Classroom</span></div>
-  <div class="tx"><p class="cap">How American kids learn</p><h2 class="disp">미국 초등학교에서는<br>이렇게 배워요</h2><p>글자마다 <b>소리</b>를 먼저 익히고, 그 소리를 이어서 단어를 읽어요. englishsori는 미국 교실의 이 순서를 그대로 옮겼어요.</p>
-  <div class="steps"><div><small>소리</small><b class="lt">/æ/</b></div>${ic('right',16)}<div><small>글자</small><b class="lt">a</b></div>${ic('right',16)}<div><small>단어</small><b class="lt">apple</b></div></div>
-  <a class="more" href="#course">커리큘럼 보기<span class="circ amb sm">${ic('ne',13)}</span></a></div></article>
-</section>
-
-<section class="lsec wrap">
-  <div class="shead"><div><p class="cap">Curriculum</p><h2 class="disp">한 계단씩, Pre-K부터 Grade 2까지</h2></div><p class="sside">레벨 테스트 결과를 보고 맞는 단계부터 시작해요</p></div>
-  <div class="g4">${lv.map(([b,name,c,desc,snd,ex,open])=>`<article class="lvcard"><div class="lvh"><span class="lvb" style="background:${c}">${b}</span><span class="disp" style="color:${c}">${name}</span></div><p>${desc}</p><dl><div><dt>배우는 소리</dt><dd class="lt" style="color:${c}">${snd}</dd></div><div><dt>대표 단어</dt><dd class="lt">${ex}</dd></div><div><dt>지금</dt><dd class="${open?'open':'muted'}">${open?'열려 있어요':'준비 중'}</dd></div></dl><a class="btn soft full" href="#course">레슨 둘러보기${ic('ne',13)}</a></article>`).join('')}</div>
-  <a class="pabar" href="#course"><span class="lvb ink">PA</span><span><b>소리 감각 훈련 (Phonemic Awareness)</b><small>소리 나누기 · 합치기 · 박자 · 강세 — 모든 단계에 함께 들어가요</small></span><span class="circ soft">${ic('ne',16)}</span></a>
-</section>
-
-<section class="lsec wrap">
-  <div class="shead"><div><p class="cap">How it works</p><h2 class="disp">진단하고, 매일 훈련하고, 기록으로 확인해요</h2></div></div>
-  <div class="g3">${ft.map(([n,bg,a,t,en,d])=>`<article class="fcard"><div class="pic ${bg}">${ART(a)}<span class="no">${n}</span><span class="pill wh">${en}</span></div><h3 class="disp">${t}</h3><p>${d}</p></article>`).join('')}</div>
-</section>
-
-<section class="lsec wrap">
-  <div class="shead"><div><p class="cap">Library</p><h2 class="disp">소리마다 사운드카드 · 워크시트 · 이북 · 게임</h2></div><a class="sside link" href="#library">자료실은 곧 열려요 · 일부 무료, 전체는 멤버십<span class="circ amb sm">${ic('ne',13)}</span></a></div>
-  <div class="g3">${lib.map(([bg,a,t,en,d])=>`<article class="libcard"><div class="pic ${bg}">${a}<span class="pill wh">${en}</span><span class="soon">곧 열려요</span></div><h3 class="disp">${t}</h3><p>${d}</p></article>`).join('')}</div>
-</section>
-
-<section class="lsec wrap ctr" id="pricing">
-  <p class="cap">Pricing</p><h2 class="disp big">요금은 단순하게</h2><p class="lead">레벨 테스트는 가입 없이 무료로 먼저 해 보세요</p>
-  <div class="plans">${plan('개인','$5.99','1명','나 혼자 소리부터 다시',['모든 레슨과 소리 사전','매일 15분 훈련 + 하루 10분 루틴','레벨 테스트 · 수료증'],0)}${plan('가족','$13.99','최대 4명','아이와 부모가 각자 수준대로',['개인 플랜의 모든 것','프로필 4개 · 각자 진도','가족 리포트'],1)}</div>
-  <p class="note">멤버십은 곧 열려요. 지금은 레벨 테스트와 열려 있는 레슨을 무료로 해 볼 수 있어요.</p>
-</section>
-
-<section class="lsec wrap"><div class="ytb"><div class="glow"></div>${ART('guide','guide')}<div class="tx"><p class="cap amb">From YouTube</p><h3 class="disp">유튜브 ‘파닉스 연구소’에서 시작된 훈련</h3><p>영상으로 배운 소리를, 이제 매일 듣고 고르며 내 귀로 익혀요.</p></div></div></section>
-
-<section class="lsec wrap faq" id="faq"><div class="fl"><p class="cap">FAQ</p><h2 class="disp">자주 묻는<br>질문</h2><p>더 궁금한 점은 언제든 물어봐 주세요.</p></div>
-  <div class="fr">${faq.map(([q,a],i)=>`<details${i?'':' open'}><summary><span>${q}</span><span class="circ">${ic('plus',16)}</span></summary><p>${a}</p></details>`).join('')}</div></section>
-
-<section class="lsec wrap"><div class="ctab yel">${ART('headphones','hp')}<h2 class="disp">5분이면, 지금 내 영어 귀<br>수준을 알 수 있어요</h2><a class="btn xl ink" href="#test">레벨 테스트 시작${ic('ne',16)}</a></div></section>
-
-<footer class="foot wrap"><div class="fr1"><a class="brand" href="#about">englishsori<i>.</i></a><nav><a href="#about">소개</a><button data-act="goto" data-t="pricing">요금</button><button data-act="goto" data-t="faq">자주 묻는 질문</button><a href="#test">레벨 테스트</a></nav></div><p>유튜브 ‘파닉스 연구소’ · © 2026 englishsori.com · 기록은 이 기기의 브라우저에만 저장돼요.</p></footer>
-</div>`;
-}
-
 function appHome(){
   const nx=nextSkill(),n=todayN(),stk=streak(),rec=recommend(),hr=new Date().getHours();
   const greet=hr<5?'늦은 시간이에요':hr<11?'좋은 아침이에요':hr<17?'좋은 오후예요':hr<22?'좋은 저녁이에요':'늦은 시간이에요';
@@ -1275,31 +1479,13 @@ function appHome(){
    <div class="col">
    <section class="card week"><div class="row sb lh"><h3>이번 주</h3><span class="muted small">${stk}일 연속</span></div><div class="wdays">${week}</div><div class="pbar mt12"><i style="width:${Math.min(100,n/GOAL*100)}%"></i></div><p class="muted small mt8">오늘 ${n}문제 · 하루 목표 ${GOAL}문제</p></section>
    ${tcard}
-   <a class="card about" href="#about"><span><b>englishsori 소개 · 요금</b><small>멤버십은 곧 열려요</small></span>${ic('right',18)}</a>
+   <a class="card about" href="#about"><span><b>잉글리쉬소리 소개</b><small>미국 초등 파닉스, 순서 그대로</small></span>${ic('right',18)}</a>
   </div></div></div>`;
 }
 
 /* ---------- 레벨 테스트 ---------- */
-R.test=()=>{
-  T=null;if(!selSet||!MAN.diags[selSet])selSet=nextSet();
-  const items=MAN.diags[selSet],cnt=t=>items.filter(x=>x.t===t).length,h=S.hist||[];
-  const seg=SETS.map(k=>{const last=[...h].reverse().find(x=>x.set===k);return `<button class="${k===selSet?'on':''}" data-act="tset" data-s="${k}" aria-pressed="${k===selSet}">세트 ${k}${last?`<small>${last.tot}점</small>`:''}</button>`}).join('');
-  $('#v-test').innerHTML=`<div class="app">
-  <div class="fhead"><a class="circ wh" href="#home" aria-label="뒤로">${ic('back',16)}</a></div>
-  <section class="tcard yel"><span class="pill wh">Level Test · 무료</span>${ART('kid','kid')}</section>
-  <div class="ctr mt20"><h1 class="disp h1">5분이면 내 귀 상태를<br>알 수 있어요</h1><p class="sub">결과를 보고 어디서부터 훈련할지 정해 드려요.</p></div>
-  <section class="card rows">
-   <div class="ir"><span class="ib teal">${ic('spk',18)}</span><span><b>모두 ${items.length}문제 · 약 5분</b><small>소리 구분 ${cnt('pair')} · 박자 ${cnt('beat')} · 강세 ${cnt('stress')}</small></span></div>
-   <div class="ir"><span class="ib lil">${ic('headph',18)}</span><span><b>이어폰을 끼면 더 정확해요</b><small>소리가 안 나면 무음 모드를 끄고 볼륨을 올려 주세요</small></span></div>
-   <div class="ir"><span class="ib crm">${ic('bulb',18)}</span><span><b>정답은 끝나고 한 번에 보여 드려요</b><small>테스트 중에는 맞았는지 알려 드리지 않아요</small></span></div>
-  </section>
-  <div class="setrow"><span class="cap">세트 고르기</span><div class="seg">${seg}</div></div>
-  <p class="note ctr">세트 A·B·C는 문제가 서로 달라요. 다시 볼 때는 다음 세트가 나와서 답을 외워서 맞힐 수 없어요.</p>
-  ${S.diag?`<p class="note ctr">지난 테스트 ${md(S.diag.at)} · <a href="#result">지난 리포트 보기</a></p>`:''}
-  <div class="bbar"><button class="btn wh" data-act="tcheck">${ic('spk',16)}소리 확인</button><button class="btn ink grow" data-act="tstart">시작하기${ic('ne',15)}</button></div>
-  </div>`;
-};
 function tDraw(){
+  document.body.classList.add('focus');
   const it=T.items[T.i],n=T.items.length;
   const head=fhead('#test',T.i/n*100,`${T.i+1} <small>/ ${n}</small>`,`Level Test · 세트 ${T.set} · ${PART[it.t][0]}`);
   if(!T.seen[it.t]){T.seen[it.t]=1;
@@ -1483,49 +1669,187 @@ function swSheet(on,i){
 }
 
 /* ---------- 내 기록 (Me) ---------- */
-R.log=()=>{
-  const days=[];for(let k=13;k>=0;k--){const d=new Date();d.setDate(d.getDate()-k);days.push([d,S.days[dkey(d)]||0])}
-  const mx=Math.max(GOAL,...days.map(x=>x[1]));
-  const tot=Object.values(S.days).reduce((a,b)=>a+b,0);
-  const open=ORDER.filter(c=>BUILT.has(c)),done=open.filter(c=>scoreOf(c)>=100).length,prof=open.filter(c=>scoreOf(c)>=80).length;
-  const rows=MODS.map(m=>{const s=(S.mods[m.id]||{s:[]}).s;const t=s.reduce((a,x)=>a+x[1],0),ok=s.reduce((a,x)=>a+x[2],0);const best=s.length?Math.max(...s.map(x=>Math.round(x[2]/x[1]*100))):null;
-    return `<tr><td><b>${esc(m.name)}</b></td><td class="n">${s.length}</td><td class="n">${t}</td><td class="n">${s.length?Math.round(ok/t*100)+'%':'–'}</td><td class="n">${lastPct(m.id)!==null?lastPct(m.id)+'%':'–'}</td><td class="n">${best!==null?best+'%':'–'}</td></tr>`}).join('');
-  const stat=(l,v,u)=>`<div class="stat"><small>${l}</small><b class="disp num">${v}<span>${u}</span></b></div>`;
-  $('#v-log').innerHTML=`<div class="wrap">${phead('Me','내 기록','')}
-  <div class="stats">${stat('연속 학습',streak(),'일')}${stat('오늘',todayN(),'문제')}${stat('지금까지',tot,'문제')}${stat('익힌 스킬',prof,'개')}</div>
-  <div class="pgrid"><div class="col">
-  <section class="card"><div class="row sb"><h2 class="h3">최근 14일</h2><span class="muted small">목표 ${GOAL}문제</span></div><div class="days">${days.map(([d,v],k)=>`<div class="${v?'has':''}${k===13?' td':''}" style="height:${v/mx*100}%" title="${v}문제"><small>${d.getDate()}</small></div>`).join('')}</div><p class="note mt28">막대 높이 = 그날 푼 문제 수</p></section>
-  ${(S.hist||[]).length?`<section class="card"><h2 class="h3">레벨 테스트 기록</h2><div class="scroll"><table class="tbl"><thead><tr><th>날짜</th><th>세트</th><th class="r">전체</th><th class="r">소리 구분</th><th class="r">박자</th><th class="r">강세</th></tr></thead><tbody>${[...S.hist].reverse().map(x=>`<tr><td>${md(x.at)}</td><td>${x.set}</td><td class="n"><b>${x.tot}점</b></td><td class="n">${x.p[0]}/${x.p[1]}</td><td class="n">${x.b[0]}/${x.b[1]}</td><td class="n">${x.s[0]}/${x.s[1]}</td></tr>`).join('')}</tbody></table></div><a class="btn soft full mt12" href="#result">지난 리포트 보기</a></section>`:`<a class="card warn" href="#test"><span class="ib yel">${ic('target',18)}</span><span><b>아직 레벨 테스트 기록이 없어요</b><small>5분 · 무료</small></span>${ic('right',18)}</a>`}
-  ${ORDER.some(c=>S.skills&&S.skills[c]&&S.skills[c].q)?`<section class="card"><div class="row sb"><h2 class="h3">과정 스킬</h2><span class="muted small">완성 ${done} · 익힘 ${prof}</span></div><div class="scroll"><table class="tbl"><thead><tr><th>스킬</th><th class="r">점수</th><th class="r">푼 문제</th><th class="r">시간</th></tr></thead><tbody>${ORDER.filter(c=>S.skills&&S.skills[c]&&S.skills[c].q).map(c=>{const x=S.skills[c];return `<tr><td><a href="${hrefOf(c)}"><b>${cd(c)}</b> ${esc(titleOf(c))}</a> <span class="muted">· ${SKL[c].g.name}</span></td><td class="n"><b>${x.s}</b></td><td class="n">${x.q}</td><td class="n">${fmtT(x.t)}</td></tr>`}).join('')}</tbody></table></div></section>`:''}
-  </div><div class="col">
-  <section class="card"><h2 class="h3">보충 훈련 (소리별)</h2><div class="scroll"><table class="tbl"><thead><tr><th>훈련</th><th class="r">세트</th><th class="r">문제</th><th class="r">평균</th><th class="r">최근</th><th class="r">최고</th></tr></thead><tbody>${rows}</tbody></table></div></section>
-  <section class="card mem"><p class="cap amb">Membership</p><h2 class="disp">멤버십은 곧 열려요</h2><p>개인 $5.99/월 · 가족 4명 $13.99/월. 지금은 레벨 테스트와 열려 있는 레슨을 무료로 쓸 수 있어요.</p><button class="btn amb full" data-act="member">멤버십 알아보기</button></section>
-  <section class="card"><h2 class="h3">기록 지우기</h2><p class="muted small mt8">기록은 이 기기의 브라우저에만 저장돼요. 지우면 레벨 테스트·훈련·스킬 점수가 모두 사라져요.</p><div class="row g8 mt12" id="rz"><button class="btn soft" data-act="reset1">기록 지우기</button></div></section>
-  </div></div></div>`;
-};
+/* ---------- 에듀런스 화면 공통 ---------- */
+const GCOPY={
+ pk:{age:'만 4~5세',hero:'미국 Pre-K(만 4~5세) 아이들이 학교에서 처음 배우는 영어 소리 과정을 그대로 옮겼어요.',lead:'Pre-K 과정을 마치면 영어 단어를 소리 블록으로 나눠 듣고, 블록을 이어 하나의 단어로 들을 수 있어요.',
+  feat:['두 단어가 라임인지 듣고 구별해요','첫소리가 같은 단어를 골라요','낱말·음절·소리를 합쳐 한 단어로 들어요','끝소리가 같은 단어를 골라요','문장 속 단어와 단어 속 박자를 세요','낱말을 더하고 빼고 바꿔 새 단어를 만들어요','글자 A–Z와 대문자·소문자를 익혀요','짧은 모음 a·e·i·o·u 소리를 들어요','자주 쓰는 단어를 익혀요','색깔·숫자, 위치, 반대말 단어를 배워요']},
+ k:{age:'만 5~6세',hero:'미국 유치원(만 5~6세)에서 배우는 영어 소리 과정이에요. 단어 속 소리를 하나씩 떼고, 붙이고, 바꿔요.',lead:'유치원 과정에서는 단어를 낱소리 3개로 나눠 듣고, 짧은 모음 단어를 소리 내어 읽기 시작해요.',
+  feat:['첫소리가 같은 단어를 모두 골라요','낱소리 3개를 합쳐 한 단어로 들어요','끝소리와 가운데 모음을 찾아요','단어를 낱소리로 나누고 몇 개인지 세요','첫소리를 더하고 빼고, 첫소리·끝소리를 바꿔요','대문자·소문자와 글자-소리 연결을 익혀요','짧은 모음 a·e·i·o·u 단어를 읽어요','자음 이중글자·자음 묶음과 긴 모음 소리를 배워요','읽기 연습 글과 짧은 이야기·정보글을 읽어요','문장, 대문자 쓰기, 명사·동사 기초를 배워요']},
+ g1:{age:'만 6~7세',hero:'미국 1학년(만 6~7세)에서 배우는 영어 소리 과정이에요. 소리 4~5개로 된 단어를 합치고 나누고, 긴 모음 철자를 읽어요.',lead:'1학년 과정에서는 자음 묶음이 들어간 단어를 소리로 나눠 듣고, 묵음 e·모음 팀 같은 긴 모음 철자를 읽어요.',
+  feat:['소리 4~5개를 합쳐 한 단어로 들어요','긴 모음과 짧은 모음을 구별해 들어요','단어를 낱소리와 음절로 나누고 세요','자음 묶음에 소리를 더하고 빼요','끝소리·음절을 빼고, 모음과 소리를 바꿔요','짧은 모음 단어와 자음 이중글자·묶음을 읽어요','묵음 e, 모음 팀, 긴 모음 철자를 읽어요','r 모음과 이중모음 oi·oy·ou·ow를 배워요','2음절 단어와 읽기 연습 글을 읽어요','문장, 명사·대명사, 시제 같은 문법 기초를 배워요']},
+ g2:{age:'만 7~8세',hero:'미국 2학년(만 7~8세)에서 배우는 영어 소리 과정이에요. 자음 묶음 속 소리와 r 모음·이중모음을 듣고, 여러 음절 단어를 다뤄요.',lead:'2학년 과정에서는 여러 음절로 된 긴 단어를 음절로 나눠 듣고 읽어요.',
+  feat:['자음 묶음 가운데 소리를 빼고 더해요','r 모음과 이중모음 소리를 찾아요','여러 음절 단어를 나누고 음절 수를 세요','음절과 자음 묶음 속 소리를 바꿔요','이중·삼중 글자와 묵음 글자를 읽어요','긴 모음·변이 모음, 부드러운 g·c를 읽어요','열린·닫힌 음절과 여러 음절 단어를 읽어요','이야기·정보글에서 중심 생각과 원인·결과를 찾아요','주제 문장과 연결어로 짧은 글을 써요','접두사·접미사, 합성어, 시제로 어휘와 문법을 넓혀요']}};
+const GIMG={pk:'course-prek',k:'course-k',g1:'course-1st',g2:'course-2nd'};
+const EDHERO=(t,p,extra)=>`<section class="cd-hero" style="background-image:url(images/sori/page-title.jpg);"><div class="auto-container"><h1>${t}</h1>${p?`<p>${p}</p>`:''}${extra||''}</div></section>`;
+function gcard(g,i){const ex=g.pa[0]&&g.pa[0][1][0];return `<div class="course-block col-lg-3 col-md-6"><div class="inner-box"><div class="image-box"><figure class="image"><a href="#course-${g.id}"><img alt="" src="images/sori/${GIMG[g.id]||'course-prek'}.jpg" loading="lazy"></a></figure><span class="price">${esc(g.name)}</span><div class="value">${i+1}단계</div></div><div class="content-box"><ul class="course-info"><li><i class="fa fa-headphones"></i> 소리 ${nPa(g)}</li><li><i class="fa fa-book"></i> 글자·읽기 ${nIxl(g)}</li></ul><h5 class="title"><a href="#course-${g.id}">${ex?esc(ex[1]):esc(g.name)}</a></h5><div class="other-info"><div class="rating-box"><span class="text ex">${ex?esc(ex[2]):''}</span></div><div class="duration"><i class="fa fa-arrow-right"></i> ${i+1}단계</div></div></div></div></div>`}
 
-/* ---------- 과정 (Learn) ---------- */
+/* ---------- 첫 화면 (처음 온 사람) ---------- */
+function landing(){return `<div class="ed ed-page">${document.getElementById('t-home').innerHTML}</div>`}
+
+/* ---------- Learn (학년 과정) ---------- */
 let CG=null;
-function skRow(c){const k=SKL[c],x=scoreOf(c);return BUILT.has(c)?`<a class="sk" href="${hrefOf(c)}"><span class="code ${lvCls(x)}">${k.code}</span><span class="tx"><b>${esc(titleOf(c))}</b>${k.e?`<small class="lt">${esc(k.e)}</small>`:k.ko&&k.n!==titleOf(c)?`<small>${esc(k.n)}</small>`:''}</span><span class="scp ${lvCls(x)}" aria-label="점수 ${x}">${x>=100?ic('star',14)+'완성':x?x+'점':'시작'}</span></a>`:`<div class="sk soon"><span class="code">${k.code}</span><span class="tx"><b>${esc(k.n)}</b>${k.e?`<small class="lt">${esc(k.e)}</small>`:''}</span><span class="scp">${ic('lock',13)}</span></div>`}
-function ctile(c){return skRow(c)}
-R.course=()=>{
+function edSk(c){const k=SKL[c],x=scoreOf(c);
+  if(!BUILT.has(c))return `<li class="soon"><i class="fa fa-lock"></i><span class="cd">${esc(k.code)}</span><span class="tt">${esc(k.n)}</span>${k.e?`<span class="eg">${esc(k.e)}</span>`:''}<span class="sc">준비 중</span></li>`;
+  return `<li class="on"><a href="${hrefOf(c)}"><i class="fa fa-play-circle"></i><span class="cd">${esc(k.code)}</span><span class="tt">${esc(titleOf(c))}</span>${k.e?`<span class="eg">${esc(k.e)}</span>`:''}<span class="sc ${lvCls(x)}">${x>=100?'완성':x?x+'점':'시작'}</span></a></li>`}
+function skRow(c){return edSk(c)}
+function ctile(c){return edSk(c)}
+R.course=arg=>{
+  if(arg&&GRADES.find(g=>g.id===arg))CG=arg;
   if(!CG||!GRADES.find(g=>g.id===CG)){const nx0=nextSkill();CG=nx0?SKL[nx0].g.id:GRADES[0].id}
-  const g=GRADES.find(x=>x.id===CG);
+  const gi=GRADES.findIndex(x=>x.id===CG),g=GRADES[gi],C=GCOPY[g.id]||GCOPY.pk;
   const ids=ORDER.filter(c=>SKL[c].g===g),open=ids.filter(c=>BUILT.has(c)),done=open.filter(c=>scoreOf(c)>=100).length,prof=open.filter(c=>scoreOf(c)>=80).length;
   let nx=null;for(const c of open)if(scoreOf(c)<80){nx=c;break}if(!nx)for(const c of open)if(scoreOf(c)<100){nx=c;break}
-  $('#v-course').innerHTML=`<div class="wrap">${phead('Learn','미국 학년 과정','')}
-  <div class="chips grades">${GRADES.map(x=>`<button class="chip${x.id===CG?' on':''}" data-act="gsel" data-g="${x.id}" aria-pressed="${x.id===CG}">${x.name}</button>`).join('')}</div>
-  <div class="pgrid"><div class="col">
-  <section class="gcard dark"><p class="cap amb">${esc(g.name)} · ${esc(g.sub)}</p><h2 class="disp">소리 ${nPa(g)} + 글자·읽기 ${nIxl(g)}</h2><p>${open.length?`열린 스킬 ${open.length}개 · 익힘 ${prof} · 완성 ${done}`:'이 학년은 준비 중이에요. 열리는 대로 여기에 나와요.'}</p><div class="pbar dk"><i style="width:${open.length?prof/open.length*100:0}%"></i></div></section>
-  ${nx?`<a class="nextup" href="${hrefOf(nx)}"><span class="code">${cd(nx)}</span><span class="tx"><small>다음 추천 스킬</small><b>${esc(titleOf(nx))}</b></span><span class="circ ink">${ic('play',14)}</span></a>`:''}
-  <section class="card how"><p>학년마다 두 갈래로 배워요. <b>소리 트랙</b>은 미국 학교에서 매일 하는 음소 인식 훈련 순서(라임 → 첫소리 → 합치기 → 끝소리 → 나누기 → 더하기 → 빼기 → 바꾸기)를 따라 듣는 힘을 키워요. <b>글자·읽기 트랙</b>은 미국 학년별 읽기 과정 순서 그대로예요.</p><p class="muted small mt8">스킬마다 0점에서 시작해요. 맞히면 오르고 틀리면 내려가요. 80점 익힘 · 90점부터 도전 구간 · 100점 완성.</p></section>
-  </div><div class="col">
-  <section class="trk"><h3><span class="pill teal">소리 트랙</span>음소 인식<small>${nPa(g)}개</small></h3>
-   ${g.pa.map(([fam,list])=>`<div class="fam"><p class="cap">${esc(fam)}</p><div class="fs">${list.map(([c])=>skRow(g.id+'.'+c)).join('')}</div></div>`).join('')}</section>
-  <section class="trk"><h3><span class="pill yel">글자·읽기</span>미국 학교 순서 그대로<small>${nIxl(g)}개</small></h3>
-   ${g.ixl.map(([cat,secs])=>`<p class="cap catl">${esc(cat)}</p>${secs.map(s=>{const sids=Array.isArray(s.sk)?s.sk.map((_,i)=>g.id+'.'+s.id+'.'+(i+1)):[],nb=sids.filter(c=>BUILT.has(c)).length,cnt=Array.isArray(s.sk)?s.sk.length:s.sk;
-     return `<details class="isec"${nb?' open':''}><summary><span class="code">${s.id}</span><span class="tx"><b>${esc(s.k)}</b><small>${esc(s.en)}</small></span><span class="cnt">${nb?`${nb}/`:''}${cnt}개</span>${ic('right',16)}</summary><div class="fs">${sids.length?sids.map(skRow).join(''):'<p class="muted small isoon">스킬 목록은 열릴 때 함께 올려요.</p>'}</div></details>`}).join('')}`).join('')}</section>
-  </div></div></div>`;
+  const cats=g.ixl.reduce((a,[,ss])=>a+ss.length,0);
+  const pa=g.pa.map(([fam,list])=>{const cs=list.map(([c])=>g.id+'.'+c),nb=cs.filter(c=>BUILT.has(c)).length;
+    return `<details class="cur-sec"${nb?' open':''}><summary class="cur-hd"><i class="fa fa-angle-right"></i><b>${esc(fam)}</b><span>${nb?`열림 ${nb} · `:''}${list.length}개 훈련</span></summary><ul class="cur-ls">${cs.map(edSk).join('')}</ul></details>`}).join('');
+  const ix=g.ixl.map(([cat,secs])=>{const tot=secs.reduce((a,s)=>a+(Array.isArray(s.sk)?s.sk.length:s.sk),0);let nbAll=0;
+    const inner=secs.map(s=>{const sids=Array.isArray(s.sk)?s.sk.map((_,i)=>g.id+'.'+s.id+'.'+(i+1)):[],nb=sids.filter(c=>BUILT.has(c)).length,cnt=Array.isArray(s.sk)?s.sk.length:s.sk;nbAll+=nb;
+      return `<details class="cur-sub"${nb?' open':''}><summary><span class="sid">${esc(s.id)}</span><b>${esc(s.k)}</b><small>${esc(s.en)}</small><span class="cnt">${nb?nb+'/':''}${cnt}개</span></summary>${sids.length?`<ul class="cur-ls">${sids.map(edSk).join('')}</ul>`:'<p class="cur-none">스킬 목록은 열릴 때 함께 올려요.</p>'}</details>`}).join('');
+    return `<details class="cur-sec"${nbAll?' open':''}><summary class="cur-hd"><i class="fa fa-angle-right"></i><b>${esc(cat)}</b><span>${nbAll?`열림 ${nbAll} · `:''}${secs.length}개 분류 · ${tot}개 훈련</span></summary><div class="cur-subs">${inner}</div></details>`}).join('');
+  const tabs=GRADES.map(x=>`<li${x.id===CG?' class="on"':''}><a href="#course-${x.id}"><b>${esc(x.name)}</b><span>${x.id===CG?esc((GCOPY[x.id]||{}).age||x.sub):`소리 ${nPa(x)} · 글자 ${nIxl(x)}`}</span></a></li>`).join('');
+  const others=GRADES.filter(x=>x!==g).map(x=>`<li><a href="#course-${x.id}"><img src="images/sori/${GIMG[x.id]}.jpg" alt="" loading="lazy"><div><b>${esc(x.name)} 과정</b><span>소리 ${nPa(x)} · 글자·읽기 ${nIxl(x)}</span></div></a></li>`).join('');
+  $('#v-course').innerHTML=`<div class="ed ed-page">${EDHERO(esc(g.name)+' 과정',esc(C.hero),`<ul class="cd-meta"><li><i class="fa fa-headphones"></i> 소리 훈련 ${nPa(g)}개</li><li><i class="fa fa-book"></i> 글자·읽기 ${nIxl(g)}개</li><li><i class="fa fa-user"></i> ${esc(C.age||g.sub)}</li></ul>`)}
+<div class="grade-tabs"><div class="auto-container"><ul>${tabs}</ul></div></div>
+<section class="cd-wrap"><div class="auto-container"><div class="row">
+ <div class="col-lg-8"><div class="cd-main">
+  <div class="cd-panel"><div class="cd-ph"><span class="ic"><i class="fa fa-list-ul"></i></span><h4>과정 소개</h4></div>
+   <div class="cd-text"><p>학년마다 두 갈래로 배워요. 귀로 듣는 소리 트랙과, 글자·읽기 트랙이에요. 소리 트랙은 글자 없이 소리만 듣고 라임을 찾고, 소리를 합치고, 나누고, 바꾸는 훈련이에요. 미국 학교에서 매일 하는 음소 인식 훈련을 그대로 옮겼어요.</p>
+   <img class="cd-img" src="images/sori/course-details.jpg" alt="" loading="lazy">
+   <p>한국 성인은 10년을 공부해도 이 단계를 건너뛰었기 때문에 영어 소리가 블록처럼 이어질 때 다른 소리로 들려요. 미국 아이들과 같은 순서로 소리 블록부터 다시 넣으면, 단어가 이어진 문장도 들리기 시작해요.</p>
+   <p class="cd-note">스킬마다 0점에서 시작해요. 맞히면 오르고 틀리면 내려가요. 80점 익힘 · 90점부터 도전 구간 · 100점 완성.</p></div></div>
+  <div class="cd-panel"><div class="cd-ph"><span class="ic"><i class="fa fa-book-open"></i></span><h4>과정 구성</h4><span class="cd-stat">${open.length?`열린 스킬 ${open.length} · 익힘 ${prof} · 완성 ${done}`:'이 학년은 준비 중이에요'}</span></div>
+   <div class="cur-gr"><h5><i class="fa fa-headphones"></i> 소리 트랙 <em>${nPa(g)}개 훈련</em></h5>${pa}</div>
+   <div class="cur-gr"><h5><i class="fa fa-book"></i> 글자·읽기 <em>${cats}개 분류 · ${nIxl(g)}개 훈련</em></h5>${ix}</div></div>
+  <div class="cd-panel"><div class="cd-ph"><span class="ic"><i class="fa fa-check-square"></i></span><h4>이 과정에서 배우는 것</h4></div>
+   <p class="cd-lead">${esc(C.lead)}</p><ul class="cd-feat">${C.feat.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>
+  <div class="cd-panel last"><div class="cd-ph"><span class="ic"><i class="fa fa-question-circle"></i></span><h4>자주 묻는 질문</h4></div>
+   <div class="faq"><details open><summary class="q"><b>하루에 얼마나 해야 하나요?</b><i class="fa fa-plus"></i></summary><p>하루 15분이면 충분해요. 오늘 푼 문제 수와 연속 학습일이 홈 화면에 표시돼요.</p></details>
+   <details><summary class="q"><b>영어를 거의 몰라도 시작할 수 있나요?</b><i class="fa fa-plus"></i></summary><p>네. Pre-K 단계, 알파벳 소리부터 차근차근 시작할 수 있어요. 레벨 테스트로 내 귀가 헷갈리는 소리부터 먼저 확인해 보세요.</p></details>
+   <details><summary class="q"><b>어떤 목소리로 듣나요?</b><i class="fa fa-plus"></i></summary><p>미국 영어 AI 목소리 여러 명이 번갈아 나와요.</p></details>
+   <details><summary class="q"><b>아이와 어른이 같이 써도 되나요?</b><i class="fa fa-plus"></i></summary><p>네. 어른도 아이도 같은 미국 초등 파닉스 순서로 배워요. 지금은 기록이 이 기기의 브라우저에 저장돼서, 기기 하나에 한 사람 기록이 남아요.</p></details></div></div>
+ </div></div>
+ <div class="col-lg-4"><aside class="cd-side">
+  <div class="sb-card"><a class="sb-vid" href="https://youtu.be/gismehXefNY" target="_blank" rel="noopener"><img src="images/sori/sb-video.jpg" alt="" loading="lazy"><span class="pl"><i class="fa fa-play"></i></span></a>
+   <h3>${S.diag?'레벨 테스트 다시 하기':'5분 무료 레벨 테스트'}</h3><p>모두 30문항 · 내가 못 듣는 소리를 먼저 찾아요</p>
+   <a class="theme-btn btn-style-one sb-btn" href="#test"><span class="btn-title">${S.diag?'레벨 테스트 하기':'무료 레벨 테스트 시작'}</span></a>
+   ${nx?`<a class="sb-link" href="${hrefOf(nx)}">${esc(cd(nx))} ${esc(titleOf(nx))} ${scoreOf(nx)?'이어서 하기':'시작하기'} <i class="fa fa-arrow-right"></i></a>`:''}</div>
+  <div class="sb-box"><h4>이 과정에 들어 있는 것</h4><ul class="sb-inc">
+   <li><i class="fa fa-headphones" style="color:#00c7c4"></i>소리 훈련 ${nPa(g)}개</li><li><i class="fa fa-book" style="color:#7054e6"></i>글자·읽기 ${nIxl(g)}개 (${cats}개 분류)</li>
+   <li><i class="fa fa-clock" style="color:#f89321"></i>하루 15분</li><li><i class="fa fa-microphone" style="color:#ef5c72"></i>미국 영어 AI 목소리</li><li><i class="fa fa-chart-line" style="color:#00c7c4"></i>내 기록에서 진도 확인</li></ul></div>
+  <div class="sb-promo" style="background-image:url(images/background/1.jpg);"><span class="style-font">보충 훈련</span><h3>한국인이 헷갈리는 <br>소리 6쌍</h3><p>R/L · F/P · V/B · TH/S · 긴 이/짧은 이 · 에/애. 박자 세기와 강세 찾기도 있어요.</p><a class="sb-pbtn" href="#train">보충 훈련 보기 <i class="fa fa-arrow-right"></i></a></div>
+  <div class="sb-box"><h4>${gi===0?'다음 학년':'다른 학년'}</h4><ul class="sb-next">${others}</ul></div>
+ </aside></div>
+</div></div></section>
+<section class="courses-section cd-rel"><div class="auto-container"><div class="sec-title"><span class="sub-title">${gi===0?'다음 단계':'다른 학년'}</span><h2>미국 학교 순서대로 이어서 배워요</h2></div>
+ <div class="carousel-outer"><div class="row">${GRADES.map((x,i)=>x===g?'':gcard(x,i).replace('col-lg-3 col-md-6','col-lg-4 col-md-6')).join('')}</div></div></div></section></div>`;
+};
+
+/* ---------- Level Test (시작 전 화면) ---------- */
+R.test=()=>{
+  T=null;document.body.classList.remove('focus');if(!selSet||!MAN.diags[selSet])selSet=nextSet();
+  const h=S.hist||[],cntOf=(k,t)=>MAN.diags[k].filter(x=>x.t===t).length,items=MAN.diags[selSet];
+  const C=MAN.data.contrasts,cols=['#ef5c72','#7054e6','#f89321','#00c7c4','#ef5c72','#7054e6'];
+  const part=(n,t,k,d,icn,c)=>`<div class="col-lg-4"><div class="lt-part"><span class="ic" style="background:${c}"><i class="fa ${icn}"></i></span><div><span class="no">${n}</span><h4>${t} <em>${k}문항</em></h4><p>${d}</p></div></div></div>`;
+  const sets=SETS.map(k=>{const last=[...h].reverse().find(x=>x.set===k),f=MAN.diags[k].find(x=>x.t==='pair'),on=k===selSet;
+    return `<div class="col-lg-4 col-md-6"><div class="lt-set${on?' on':''}">${on?`<span class="rib">${h.length?'다음 차례':'처음이면 여기부터'}</span>`:''}<h4>세트 ${k}</h4><div class="big">${MAN.diags[k].length}<small>문항</small></div><p class="sub">${last?`지난 점수 ${last.tot}점 · ${md(last.at)}`:'약 5분'}</p>
+    <button class="lt-sbtn" data-act="tset" data-s="${k}" aria-pressed="${on}">${on?'선택됨':'이 세트 고르기'}</button>
+    <ul><li><i class="fa fa-check"></i>소리 구분 ${cntOf(k,'pair')}문항</li><li><i class="fa fa-check"></i>박자 ${cntOf(k,'beat')}문항</li><li><i class="fa fa-check"></i>강세 ${cntOf(k,'stress')}문항</li>${f?`<li><i class="fa fa-check"></i>첫 문제 <b>${esc(f.a)}</b> / <b>${esc(f.b)}</b></li>`:''}</ul></div></div>`}).join('');
+  const sw=(ch,k)=>ch.map((c,i)=>i===k?`<b>${esc(c.toUpperCase())}</b>`:esc(c)).join('-');
+  const used=new Set(SETS.flatMap(k=>MAN.diags[k].map(x=>x.w).filter(Boolean)));
+  const bx=MAN.data.beats.filter(b=>!used.has(b[0])).slice(0,4),sx=MAN.data.stress.filter(s=>!used.has(s[0])).slice(0,4);
+  const pairs=C.map((x,i)=>`<div class="col-lg-4 col-md-6"><a class="lt-pair" href="#drill-${x.id}"><span class="sym" style="border-color:${cols[i%6]};color:${cols[i%6]}">${esc(x.sym)}</span><div><h5>${esc(x.name)} <em>${esc(x.short)}</em></h5><p>${esc(x.why||'')}</p></div></a></div>`).join('');
+  const tiles=C.map((x,i)=>`<span class="t ${i<2?'r':i<4?'y':'g'}"><i>${String(x.no).padStart(2,'0')}</i><b>${esc(x.sym)}</b></span>`).join('');
+  const f0=items.find(x=>x.t==='pair')||{a:'right',b:'light'};const [ha,hb]=hl(f0.a,f0.b);
+  $('#v-test').innerHTML=`<div class="ed ed-page">
+<section class="cd-hero lt-hero" style="background-image:url(images/sori/page-title.jpg);"><div class="auto-container">
+ <h1>내 귀는 어떤 소리를 <br>같은 소리로 듣고 있을까?</h1><p>모두 ${items.length}문항, 약 5분 걸려요. 이어폰을 쓰면 더 정확해요.</p>
+ <div class="lt-hbtn"><button class="theme-btn btn-style-one lt-go" data-act="tstart"><span class="btn-title">세트 ${selSet}로 진단 시작</span></button><button class="lt-chk" data-act="tcheck"><i class="fa fa-volume-up"></i> 소리 확인</button></div>
+ ${S.diag?`<p class="lt-last">지난 테스트 ${md(S.diag.at)} · <a href="#result">지난 리포트 보기</a></p>`:''}</div></section>
+<div class="lt-parts"><div class="auto-container"><div class="row">
+ ${part('1부','소리 구분',cntOf(selSet,'pair'),'두 단어 중 들린 단어를 고르세요. 한 번에 안 들리면 빨간 버튼으로 다시 들어도 돼요.','fa-headphones','#ef5c72')}
+ ${part('2부','박자',cntOf(selSet,'beat'),'단어가 몇 박자(음절)로 들리는지 고르세요. 철자로 계산하지 말고, 들리는 대로 손가락으로 세어 보세요.','fa-hand-paper','#7054e6')}
+ ${part('3부','강세',cntOf(selSet,'stress'),'단어에서 가장 세고 길게 들리는 부분을 고르세요.','fa-volume-up','#f89321')}</div></div></div>
+<section class="lt-sets"><div class="auto-container"><div class="sec-title text-center"><span class="sub-title">세트 고르기</span><h2>세트 A·B·C는 문제가 서로 달라요</h2><div class="text">다시 볼 때는 다음 세트가 나와서, 답을 외워서 맞힐 수 없어요.</div></div>
+ <div class="row justify-content-center">${sets}</div>
+ <div class="lt-start"><button class="theme-btn btn-style-one" data-act="tstart"><span class="btn-title">세트 ${selSet}로 진단 시작</span></button></div></div></section>
+<section class="lt-how"><div class="auto-container"><div class="row align-items-center">
+ <div class="col-lg-5"><div class="sec-title"><span class="sub-title">문제 화면</span><h2>소리만 듣고 <br>바로 골라요</h2></div>
+  <ul class="lt-rules"><li><span class="ic" style="background:#ef5c72"><i class="fa fa-play"></i></span><div><b>문제마다 소리가 먼저 나와요</b><p>한 번에 안 들리면 빨간 버튼으로 다시 들어도 돼요.</p></div></li>
+  <li><span class="ic" style="background:#7054e6"><i class="fa fa-eye-slash"></i></span><div><b>진단 중에는 정답을 알려 드리지 않아요</b><p>끝나면 리포트로 한 번에 보여 드려요.</p></div></li>
+  <li><span class="ic" style="background:#00c7c4"><i class="fa fa-keyboard"></i></span><div><b>키보드로도 풀 수 있어요</b><p>숫자로 선택 · 스페이스 다시 듣기</p></div></li></ul>
+  <p class="lt-note"><i class="fa fa-info-circle"></i> 소리가 안 나면 아이폰 옆의 무음 스위치를 끄고 볼륨을 올려 주세요.</p></div>
+ <div class="col-lg-7"><div class="lt-mock" aria-hidden="true">
+  <div class="lt-q main"><div class="dh"><span>1부 · 소리 구분</span><b>1 / ${items.length}</b></div><div class="pg"><i style="width:4%"></i></div><span class="pl"><i class="fa fa-play"></i></span><p class="vc">눌러서 다시 듣기</p><p class="ask">들린 단어는?</p>
+   <div class="mopts"><div class="mopt"><b>${ha}</b><span>${esc(MEAN[f0.a]||'')}</span></div><div class="mopt"><b>${hb}</b><span>${esc(MEAN[f0.b]||'')}</span></div></div></div>
+  <div class="lt-mini">${bx[0]?`<div class="lt-q sm"><div class="dh"><span>2부 · 박자</span></div><p class="w">${esc(bx[0][0])}</p><p class="ask2">몇 박자?</p><div class="nums">${[1,2,3,4,5].map(k=>`<span>${k}</span>`).join('')}</div></div>`:''}
+  ${sx[0]?`<div class="lt-q sm"><div class="dh"><span>3부 · 강세</span></div><p class="ask2">가장 세게 들리는 부분은?</p><div class="nums ch">${sx[0][1].map(c=>`<span>${esc(c)}</span>`).join('')}</div><p class="w2">${esc(sx[0][0])}</p></div>`:''}</div></div></div>
+</div></div></section>
+<section class="lt-pairs"><div class="auto-container"><div class="sec-title text-center"><span class="sub-title">1부 소리 구분</span><h2>한국인이 특히 헷갈리는 <br>소리 ${C.length}쌍에서 ${Math.round(cntOf(selSet,'pair')/C.length)}문항씩 나와요</h2></div><div class="row">${pairs}</div></div></section>
+<section class="lt-report"><div class="auto-container"><div class="row">
+ <div class="col-lg-5"><div class="sec-title"><span class="sub-title">진단 리포트</span><h2>끝나면 리포트로 <br>한 번에 보여 드려요</h2></div>
+  <ol class="lt-rep"><li><b>소리 구분</b><p>${C.length}쌍을 안 들림·헷갈림·잘 들림으로 나눠요. 타일을 누르면 두 소리를 같은 목소리로 비교해 들을 수 있어요.</p></li><li><b>박자</b><p>내 답과 실제 박자, 우리가 읽는 방식을 나란히 보여 드려요.</p></li><li><b>강세</b><p>내가 고른 센 부분과 실제 센 부분을 비교해요.</p></li><li><b>추천 훈련 순서</b><p>약한 것부터 훈련해요. 한 세트는 2~3분이에요.</p></li></ol>
+  <p class="lt-note"><i class="fa fa-redo"></i> 다시 진단하면 지난 진단과 점수를 비교해 보여 드려요.</p></div>
+ <div class="col-lg-7"><div class="lt-rcard"><h5>소리 구분은 이렇게 표시돼요</h5><div class="lt-tiles">${tiles}</div><div class="lt-leg"><span><i class="r"></i>안 들림</span><span><i class="y"></i>헷갈림</span><span><i class="g"></i>잘 들림</span><small>색은 예시예요</small></div><p class="nt">두 개 중 고르는 문제라 찍어도 절반은 맞아요. 그래서 3문제 중 1개 이하면 '아직 같은 소리로 들리는 상태'로 봐요.</p></div>
+  <div class="row"><div class="col-md-7"><div class="lt-rcard"><h5>박자, 이렇게 늘려 듣고 있어요</h5><table class="lt-tbl"><thead><tr><th>단어</th><th>실제</th><th>우리가 읽는 방식</th></tr></thead><tbody>${bx.map(b=>`<tr><td><b>${esc(b[0])}</b></td><td class="n">${b[1]}박자</td><td class="ko">${esc(b[2])} <span>(${b[3]}박자)</span></td></tr>`).join('')}</tbody></table></div></div>
+  <div class="col-md-5"><div class="lt-rcard"><h5>센 부분은 여기예요</h5><table class="lt-tbl"><thead><tr><th>단어</th><th>강세</th></tr></thead><tbody>${sx.map(s=>`<tr><td><b>${esc(s[0])}</b></td><td>${sw(s[1],s[2])}</td></tr>`).join('')}</tbody></table></div></div></div></div>
+</div></div></section></div>`;
+};
+
+/* ---------- My Progress (내 기록) ---------- */
+R.log=()=>{
+  const days=[];for(let k=13;k>=0;k--){const d=new Date();d.setDate(d.getDate()-k);days.push([d,S.days[dkey(d)]||0])}
+  const SC=Math.max(GOAL*4/3,...days.map(x=>x[1]));
+  const tot=Object.values(S.days).reduce((a,b)=>a+b,0),stk=streak(),n=todayN();
+  const open=ORDER.filter(c=>BUILT.has(c)),done=open.filter(c=>scoreOf(c)>=100).length,prof=open.filter(c=>scoreOf(c)>=80).length;
+  const hist=S.hist||[],last=hist[hist.length-1],prev=hist[hist.length-2];
+  const stat=(icn,c,l,v,sub)=>`<div class="col-lg-3 col-md-6 col-6"><div class="mp-stat"><span class="ic" style="background:${c}"><i class="fa ${icn}"></i></span><div><span class="lb">${l}</span><b>${v}</b><em>${sub}</em></div></div></div>`;
+  const bars=days.map(([d,v],k)=>`<div class="b${k===13?' today':''}${v>=GOAL?' hit':''}"><i style="height:${v?Math.max(6,Math.round(Math.min(v,SC)/SC*100)):0}%"></i><em>${v||''}</em><small>${d.getDate()}</small></div>`).join('');
+  const grades=GRADES.map((g,k)=>{const pa=g.pa.flatMap(([,l])=>l.map(([c])=>g.id+'.'+c)),ixo=ORDER.filter(c=>SKL[c].g===g&&SKL[c].tr!=='pa');
+    const pp=pa.filter(c=>scoreOf(c)>=80).length,ip=ixo.filter(c=>scoreOf(c)>=80).length,np=nPa(g),ni=nIxl(g);
+    return `<div class="mp-grade"><div class="nm"><b>${esc(g.name)}</b><span>${esc((GCOPY[g.id]||{}).age||g.sub)}</span></div><div class="bars"><div class="ln"><span>소리 훈련</span><u><i style="width:${Math.round(pp/np*100)}%"></i></u><em>${pp} / ${np}</em></div><div class="ln"><span>글자·읽기</span><u class="p"><i style="width:${Math.round(ip/ni*100)}%"></i></u><em>${ip} / ${ni}</em></div></div><a class="mp-glink" href="#course-${g.id}">과정 보기 <i class="fa fa-angle-right"></i></a></div>`}).join('');
+  const g0=GRADES[0],tl=g0.pa.map(([fam,list])=>`<div class="fam"><span class="fn">${esc(fam)}</span><div class="ts">${list.map(([c])=>{const id=g0.id+'.'+c,x=scoreOf(id),on=BUILT.has(id);
+    return on?`<a class="ct ${lvCls(x)||'z'}" href="${hrefOf(id)}" title="${esc(titleOf(id))} · ${x}점"><b>${c.replace('PA','')}</b><u><i style="width:${x}%"></i></u></a>`:`<span class="ct s" title="준비 중"><b>${c.replace('PA','')}</b><i class="fa fa-lock"></i></span>`}).join('')}</div></div>`).join('');
+  const mcols=['#ef5c72','#7054e6','#f89321','#00c7c4','#ef5c72','#7054e6','#f89321','#00c7c4','#ef5c72'];
+  const rows=MODS.map((m,i)=>{const s=(S.mods[m.id]||{s:[]}).s,t=s.reduce((a,x)=>a+x[1],0),ok=s.reduce((a,x)=>a+x[2],0),best=s.length?Math.max(...s.map(x=>Math.round(x[2]/x[1]*100))):null,lp=lastPct(m.id);
+    return `<tr><td><a href="#drill-${m.id}"><span class="sym" style="background:${mcols[i%9]}">${esc(m.sym)}</span><b>${esc(m.name)}</b><small>${esc(m.short)}</small></a></td><td class="n${s.length?' v':''}">${s.length}</td><td class="n${s.length?' v':''}">${t}</td><td class="n v">${s.length?Math.round(ok/t*100)+'%':'–'}</td><td class="n v">${lp!==null?lp+'%':'–'}</td><td class="n v b">${best!==null?best+'%':'–'}</td></tr>`}).join('');
+  const sks=ORDER.filter(c=>S.skills&&S.skills[c]&&S.skills[c].q);
+  const diagCard=last?(()=>{const sm=summary(),C=MAN.data.contrasts;
+    const tl2=C.map(c=>{const r=sm&&sm.c[c.id];const k=r?r.ok:0,nn=r?r.n:0;return `<span class="t ${nn?(k/nn>=.99?'g':k/nn>=.6?'y':'r'):''}"><b>${esc(c.sym)}</b><i>${nn?k+'/'+nn:'–'}</i></span>`}).join('');
+    const rec=recommend();
+    return `<div class="mp-last"><div class="hd"><span>지난 진단 · 세트 ${esc(last.set)} · ${md(last.at)}</span><a href="#test">다시 진단</a></div>
+    <div class="sc"><b>${last.tot}</b><small>점</small>${prev?`<em><i class="fa fa-arrow-${last.tot>=prev.tot?'up':'down'}"></i> 지난번보다 ${Math.abs(last.tot-prev.tot)}</em>`:''}</div>
+    <ul class="pt"><li><span>소리 구분</span><b>${last.p[0]} / ${last.p[1]}</b></li><li><span>박자</span><b>${last.b[0]} / ${last.b[1]}</b></li><li><span>강세</span><b>${last.s[0]} / ${last.s[1]}</b></li></ul>
+    <div class="tl">${tl2}</div>${rec&&MOD[rec]?`<p class="rc"><i class="fa fa-headphones"></i> 추천 훈련: <a href="#drill-${rec}"><b>${esc(MOD[rec].name)}</b></a>부터</p>`:''}<a class="mp-rep" href="#result">리포트 보기 <i class="fa fa-arrow-right"></i></a></div>`})()
+   :`<div class="mp-diag" style="background-image:url(images/background/3.jpg);"><span class="style-font">아직 진단 전</span><h3>5분 진단을 먼저 하면 <br>약한 소리부터 추천해 드려요</h3><p>모두 30문항 · 소리 구분 18 · 박자 6 · 강세 6</p><a class="theme-btn btn-style-one mp-dbtn" href="#test"><span class="btn-title">5분 진단 시작</span></a></div>`;
+  $('#v-log').innerHTML=`<div class="ed ed-page">${EDHERO('내 기록','이 기기에 저장된 진단·훈련 기록이에요.').replace('cd-hero','cd-hero mp-hero')}
+<div class="mp-stats"><div class="auto-container"><div class="row">
+ ${stat('fa-fire','#ef5c72','연속 학습',`${stk}<small>일</small>`,stk?'오늘도 이어 가요':'오늘부터 시작해요')}
+ ${stat('fa-check-circle','#00c7c4','오늘 푼 문제',`${n}<small> / ${GOAL}</small>`,n>=GOAL?'오늘 목표 달성':`목표까지 ${GOAL-n}문제`)}
+ ${stat('fa-list-ol','#f89321','지금까지',`${tot}<small>문제</small>`,`익힌 스킬 ${prof}개`)}
+ ${stat('fa-headphones','#7054e6','레벨 테스트',`${hist.length}<small>회</small>`,last?`최근 ${last.tot}점`:'아직 안 했어요')}</div></div></div>
+<section class="mp-wrap"><div class="auto-container"><div class="row">
+ <div class="col-lg-8"><div class="mp-mob">${diagCard}</div>
+  <div class="mp-card"><div class="mp-ch"><h4>최근 14일</h4><span class="mp-goal"><i></i>목표 ${GOAL}문제</span></div><div class="mp-days"><span class="gl" style="top:calc((100% - 26px) * ${(1-GOAL/SC).toFixed(3)})"></span>${bars}</div><p class="mp-nt">막대 높이 = 그날 푼 문제 수. 목표를 채운 날은 진한 색이에요.</p></div>
+  <div class="mp-card"><div class="mp-ch"><h4>학년별 진도</h4><span class="mp-sub">80점 이상 익힌 스킬 수</span></div>${grades}</div>
+  <div class="mp-card"><div class="mp-ch"><h4>Pre-K 소리 트랙 스킬</h4><span class="mp-leg"><span><i class="z"></i>시작 전</span><span><i class="w"></i>연습 중</span><span><i class="p"></i>80점 이상</span><span><i class="d"></i>100점 완성</span></span></div><div class="mp-map">${tl}</div></div>
+  ${sks.length?`<div class="mp-card"><div class="mp-ch"><h4>스킬 기록</h4><span class="mp-sub">완성 ${done} · 익힘 ${prof}</span></div><div class="mp-scroll"><table class="mp-tbl"><thead><tr><th>스킬</th><th>점수</th><th>푼 문제</th><th>시간</th></tr></thead><tbody>${sks.map(c=>{const x=S.skills[c];return `<tr><td><a href="${hrefOf(c)}"><b>${esc(cd(c))}</b> ${esc(titleOf(c))} <small>${esc(SKL[c].g.name)}</small></a></td><td class="n v b">${x.s}점</td><td class="n v">${x.q}</td><td class="n v">${fmtT(x.t)}</td></tr>`}).join('')}</tbody></table></div></div>`:''}
+  ${hist.length?`<div class="mp-card"><div class="mp-ch"><h4>레벨 테스트 기록</h4><a class="mp-sub" href="#result">지난 리포트 보기</a></div><div class="mp-scroll"><table class="mp-tbl"><thead><tr><th>날짜</th><th>세트</th><th>전체</th><th>소리 구분</th><th>박자</th><th>강세</th></tr></thead><tbody>${[...hist].reverse().map(x=>`<tr><td>${md(x.at)}</td><td class="n v">${esc(x.set)}</td><td class="n v b">${x.tot}점</td><td class="n v">${x.p[0]}/${x.p[1]}</td><td class="n v">${x.b[0]}/${x.b[1]}</td><td class="n v">${x.s[0]}/${x.s[1]}</td></tr>`).join('')}</tbody></table></div></div>`:''}
+  <div class="mp-card last"><div class="mp-ch"><h4>보충 훈련 (소리별)</h4><a class="mp-sub" href="#train">보충 훈련 보기</a></div><div class="mp-scroll"><table class="mp-tbl"><thead><tr><th>훈련</th><th>세트</th><th>문제</th><th>평균</th><th>최근</th><th>최고</th></tr></thead><tbody>${rows}</tbody></table></div></div>
+ </div>
+ <div class="col-lg-4"><aside class="mp-side"><div class="mp-sd">${diagCard}</div>
+  <div class="sb-box"><h4>바로 가기</h4><ul class="mp-go"><li><a href="#course"><i class="fa fa-book-open" style="color:#00c7c4"></i>Learn · 학년 과정</a></li><li><a href="#train"><i class="fa fa-headphones" style="color:#7054e6"></i>보충 훈련</a></li><li><a href="#swipe"><i class="fa fa-arrows-alt-v" style="color:#f89321"></i>넘기며 듣고 고르기</a></li><li><a href="#sounds"><i class="fa fa-volume-up" style="color:#ef5c72"></i>영어 소리 43개</a></li></ul></div>
+  <div class="sb-box"><h4>기록 지우기</h4><p class="mp-rz">기록은 이 기기의 브라우저에만 저장돼요. 지우면 레벨 테스트·훈련·스킬 점수가 모두 사라져요.</p><div id="rz" class="mp-rzw"><button class="mp-rzb" data-act="reset1">기록 지우기</button></div></div>
+ </aside></div>
+</div></div></section></div>`;
+};
+
+/* ---------- Videos ---------- */
+R.videos=()=>{
+  $('#v-videos').innerHTML=`<div class="ed ed-page">${EDHERO('Videos','유튜브 ‘파닉스 연구소’ 영상으로 입 모양과 소리를 함께 봐요.')}
+<section class="vd-wrap"><div class="auto-container"><div class="row justify-content-center"><div class="col-lg-9">
+ <div class="vd-card"><div class="vd-frame"><iframe src="https://www.youtube-nocookie.com/embed/gismehXefNY" title="파닉스 연구소 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+ <div class="vd-foot"><p>영상을 보고 나서 5분 레벨 테스트로 내 귀가 헷갈리는 소리를 찾아보세요.</p><a class="theme-btn btn-style-one" href="#test"><span class="btn-title">무료 레벨 테스트</span></a></div></div>
+</div></div></div></section></div>`;
 };
 
 /* ---------- 스킬 연습 (0~100점) ---------- */
@@ -1665,7 +1989,8 @@ const ACT={
   swmouth:b=>{if(!SW)return;swSheet(true,+b.closest('.swc').dataset.i)},
   swshut:()=>swSheet(false),
   swmp:b=>{if(!SW)return;const it=SW.items[SW.cur],w=b.dataset.w,vs=MAN.voices.map((_,i)=>i).filter(v=>has(it.c,w,v));if(vs.length)say(it.c,w,vs.includes(it.v)?it.v:vs[0]).catch(()=>{})},
-  reset1:()=>{$('#rz').innerHTML='<span>정말 지울까요?</span><button class="btn" data-act="reset2">지우기</button><button class="btn ghost" data-act="reset0">취소</button>'},
+  reset1:()=>{$('#rz').innerHTML='<span>정말 지울까요?</span><button class="mp-rzb danger" data-act="reset2">지우기</button><button class="mp-rzb" data-act="reset0">취소</button>'},
+  hstart:()=>{const e=$('#hset');selSet=e&&MAN.diags[e.value]?e.value:null;location.hash='#test'},
   reset0:()=>R.log(),
   qtgt:async()=>{if(!Q)return;const my=++SEQ;markP(-1);if(Q.it.seq){for(const w of Q.it.seq){if(my!==SEQ)return;try{await sayWait('prek',w,Q.it.v[w])}catch(e){return}await sleep(450)}return}say('prek',Q.it.t,Q.it.v[Q.it.t]).catch(()=>{})},
   aopt:b=>{if(!Q)return;const i=+b.dataset.i,w=Q.it.opts[i];SEQ++;if(!Q.done)selA(i);markP(i);say('prek',w,Q.it.v[w]).catch(()=>{})},
@@ -1712,7 +2037,7 @@ document.addEventListener('keydown',e=>{
 
 /* ---------- 화면 전환 ---------- */
 /* ---------- 화면 전환 ---------- */
-const VIEWS=['home','about','test','result','train','drill','swipe','log','course','skill','learn','sounds','library'];
+const VIEWS=['home','about','test','result','train','drill','swipe','log','course','skill','learn','sounds','library','videos'];
 const FOCUS=['test','result','drill','swipe','skill','learn'];
 function route(){
   let h=(location.hash||'#home').slice(1),v=h,arg=null;
@@ -1720,6 +2045,7 @@ function route(){
   if(h==='swipe'||h.startsWith('swipe-')){v='swipe';arg=h.slice(6)||'mix'}
   if(h.startsWith('skill-')){v='skill';arg=h.slice(6)}
   if(h.startsWith('learn-')){v='learn';arg=h.slice(6)}
+  if(h.startsWith('course-')){v='course';arg=h.slice(7)}
   if(!VIEWS.includes(v))v='home';
   if(v==='result'&&!S.diag)v='test';
   closeModal();
@@ -1727,13 +2053,13 @@ function route(){
   document.body.dataset.v=v;
   document.body.classList.remove('onland');
   document.body.classList.toggle('focus',FOCUS.includes(v));
-  const nv={drill:'train',swipe:'train',test:'train',result:'train',skill:'course',learn:'course',about:'home'}[v]||v;
+  const nv={drill:'train',swipe:'train',result:'test',skill:'course',learn:'course',about:'home'}[v]||v;
   if(v!=='swipe')swOff();
-  document.querySelectorAll('.tnav a,.tabbar a').forEach(a=>{const on=a.getAttribute('href')==='#'+nv;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  document.querySelectorAll('.navigation a,.tabbar a').forEach(a=>{const on=a.getAttribute('href')==='#'+nv;a.classList.toggle('on',on);if(a.parentNode.tagName==='LI')a.parentNode.classList.toggle('current',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   try{if(cur){cur.stop?cur.stop():cur.pause()}}catch(e){}
   SEQ++;if(TIMER){clearInterval(TIMER);TIMER=null}if(Q&&Q.auto)clearTimeout(Q.auto);document.querySelectorAll('.toast').forEach(t=>t.remove());
   R[v](arg);window.scrollTo(0,0);
-  const hs=$('#hstreak');if(hs){const on=hasProgress()&&!document.body.classList.contains('onland');hs.hidden=!on;hs.innerHTML=ic('flame',14)+streak()+'일'}
+  const hs=$('#hstreak');if(hs){const on=hasProgress()&&!document.body.classList.contains('onland');hs.hidden=!on;hs.innerHTML='<i class="fa fa-fire"></i>'+streak()+'일 연속'}
 }
 fetch('audio/manifest.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{MAN=j;buildMods();updLv();if(MAN.packs.prek&&MAN.data.prek)['PA1','PA2','PA3','PA4','PA5','PA10','PA11','PA12'].forEach(c=>BUILT.add('pk.'+c));if((MAN.data.prek.comp||[]).length>4)['PA7','PA14','PA15','PA16'].forEach(c=>BUILT.add('pk.'+c));Object.keys(LSK).forEach(c=>BUILT.add(c));
   if(S.diag&&!S.hist){S.diag.set=S.diag.set||'A';const he=histEntry(S.diag.items,S.diag.at,S.diag.set);S.hist=he?[he]:[];save()}
