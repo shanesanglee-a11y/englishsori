@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="잉글리쉬소리 englishsori">
 <meta property="og:title" content="잉글리쉬소리 · 소리부터 파닉스로 제대로">
-<meta property="og:description" content="미국 아이들이 영어를 배우는 순서 그대로. 5분 레벨 테스트로 내 귀가 헷갈리는 소리부터 찾아보세요.">
+<meta property="og:description" content="미국 아이들이 영어를 배우는 순서 그대로. 5분 레벨 테스트로 내 뇌의 영어 캐비닛을 확인해 보세요.">
 <meta property="og:url" content="https://englishsori.com/">
 <meta property="og:image" content="https://englishsori.com/img/hero.jpg">
 <meta property="og:locale" content="ko_KR">
@@ -666,6 +666,22 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
   .foot{margin-top:80px;padding-top:34px}
 }
 
+/* 보기 그림 · 프로모션 코드 */
+.ao .sp2{position:absolute;left:10px;bottom:9px;color:#C4C4C4;line-height:0}
+.tem{font-size:30px;line-height:1}
+.qpic{text-align:center;font-size:64px;line-height:1;margin:16px 0 -4px}
+.lockc{text-align:center;padding:30px 22px 22px;margin-top:16px}
+.lockc .ib{margin:0 auto 14px}
+.lockc h1{font-size:24px;margin:8px 0 10px;line-height:1.3}
+.lockc .muted{font-size:14px;line-height:1.65}
+.lockf{display:flex;gap:8px;margin-top:20px}
+.lockf input{flex:1;min-width:0;height:54px;border-radius:14px;border:2px solid #E2E2E2;padding:0 16px;font:600 17px var(--disp);letter-spacing:.06em;text-transform:uppercase;background:#fff;color:var(--ink)}
+.lockf input:focus{outline:none;border-color:var(--ink)}
+.lockf input::placeholder{text-transform:none;letter-spacing:0;color:#B0B0B0;font-weight:500}
+.lockf .btn{height:54px;padding:0 22px}
+.lockmsg{min-height:20px;margin-top:10px;font-size:13.5px;color:var(--body)}
+.lockmsg.on{font-weight:600}
+
 </style>
 </head>
 <body>
@@ -688,6 +704,7 @@ body.focus .toast{bottom:calc(90px + env(safe-area-inset-bottom))}
 <section class="view" id="v-learn" hidden></section>
 <section class="view" id="v-sounds" hidden></section>
 <section class="view" id="v-library" hidden></section>
+<section class="view" id="v-lock" hidden></section>
 </main>
 <nav class="tabbar" aria-label="메인 메뉴"><a href="#home"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7v9.5h-6v-6h-5v6h-6z" fill="currentColor"/></svg>Home</a><a href="#course"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z M9 4v14 M15 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Learn</a><a href="#train"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>Practice</a><a href="#sounds"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 9v6h4l5 4V5l-5 4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Sounds</a><a href="#library"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5V5.5M20 18v3H6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Library</a><a href="#log"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c.8-4 4-6.2 8-6.2s7.2 2.2 8 6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Me</a></nav>
 <div class="modal" id="modal" hidden></div>
@@ -1109,6 +1126,7 @@ const LOOK={b:'dpq',d:'bpq',p:'qbd',q:'pdb',m:'nw',n:'mhu',u:'nv',h:'nb',a:'eo',
 const ALPHA='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 /* ---------- 글자 배우기 I–Z (2026-11) ---------- */
 Object.assign(EMO,{jar:'🫙',zip:'🤐','yo-yo':'🪀'});
+Object.entries({"backpack": "🎒", "bat": "🦇", "bathtub": "🛁", "boy": "👦", "brush": "🖌️", "toothbrush": "🪥", "bug": "🐞", "bun": "🍞", "can": "🥫", "caterpillar": "🐛", "clock": "🕐", "coat": "🧥", "corn": "🌽", "cowboy": "🤠", "cupcake": "🧁", "fog": "🌫️", "foot": "🦶", "football": "🏈", "goldfish": "🐠", "helicopter": "🚁", "hug": "🫂", "kitten": "🐈", "lake": "🏞️", "lip": "👄", "mail": "✉️", "mailbox": "📫", "man": "👨", "mug": "☕", "night": "🌃", "nine": "9️⃣", "pancake": "🥞", "pencil": "✏️", "popcorn": "🍿", "rain": "🌧️", "rat": "🐀", "run": "🏃", "sad": "😢", "sea": "🌊", "seashell": "🐚", "sing": "🎤", "snail": "🐌", "snow": "❄️", "snowman": "⛄", "soup": "🍲", "sunset": "🌇", "sunshine": "🌞", "ten": "🔟", "tooth": "🦷", "white": "⚪", "ship": "🚢", "shine": "✨", "three": "3️⃣"}).forEach(([w,e])=>{if(!EMO[w]&&!Object.values(EMO).includes(e))EMO[w]=e});
 Object.assign(LETTERS,{
  I:{ipa:'ɪ',name:'아이',ko:'이',key:'igloo',words:['igloo','insect','inch'],steps:['입술 힘을 빼고 살짝 옆으로 벌려요.','턱은 아주 조금만 내려요.','짧게 끊어서 내요. 길게 끌지 않아요.'],kr:"한국어 '이'보다 힘을 빼고 짧게 내요. '이'와 '에' 사이 소리예요.",note:"I는 kite처럼 '아이'로 읽힐 때도 있어요. 이 소리는 유치원 과정 '긴 모음'에서 배워요."},
  J:{ipa:'dʒ',name:'제이',ko:'ㅈ',key:'juice',words:['juice','jet','jar'],steps:['입술을 동그랗게 앞으로 살짝 내밀어요.','혀 앞쪽을 윗니 뒤 잇몸에 붙였다가','목을 울리면서 떼요.'],kr:"한국어 'ㅈ'보다 입술을 더 내밀고 목을 울려요."},
@@ -1135,7 +1153,7 @@ Object.assign(TONGUE_SVG,{"I": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBo
 function lookAlike(ch,n,cs){const pool=[...(LOOK[ch]||'')].filter(x=>x!==ch);const rest=shuffle(cs.filter(x=>x!==ch&&!pool.includes(x)));return [...pool,...rest].slice(0,n)}
 const firstL=w=>w[0].toUpperCase();
 const KSAME={C:'K',K:'C'};
-function wordsOf(L){return Object.keys(EMO).filter(w=>firstL(w)===L&&hasAny(w))}
+function wordsOf(L){return Object.keys(EMO).filter(w=>firstL(w)===L&&!/^(sh|ch|th|wh|kn|ph|wr)/.test(w)&&hasAny(w))}
 function genLetter(ls,h){
   const L=rnd(ls),l=L.toLowerCase(),n=h?4:3,types=['case','case2','find','word'];if(ls.length>1)types.push('first','first');if(hasAny('snd:'+L))types.push('sound','sound');
   const ty=rnd(types.filter(t=>t!=='word'&&t!=='first'||wordsOf(L).length));
@@ -1216,12 +1234,12 @@ function landing(){
   const B=[['b1','한국 성인','미국 초등학생이 배우는 파닉스로<br>미국 사람처럼 듣고 말해요'],['b2','처음 영어를 배우는 아이','미국 아이들이 처음 배우는<br>그 순서 그대로 배워요'],['b3','한국의 초등 저학년','미국 초등학교 파닉스 시스템을<br>한국에서 그대로 배워요']];
   const aud=[[1,'Adults','한국 성인','미국 초등학생이 배우는 파닉스를 처음부터.<br>미국 사람처럼 듣고 말해요.','어른 과정 보기'],[2,'Kids','처음 영어를 배우는 아이','미국 아이들이 영어를 처음 배우는<br>순서 그대로 시작해요.','아이 과정 보기'],[3,'Elementary','한국의 초등 저학년','미국 초등학교 파닉스 시스템을<br>한국에서 그대로 배워요.','학년별 과정 보기']];
   const lv=[['P','Pre-K','#2BA59F','알파벳 26자의 이름과 소리, 단어의 첫소리 듣기','s a t p i n','sun · ant · pig',1],['K','Kindergarten','#E8702A','짧은 모음 5개, ‘자음+모음+자음’ 짧은 단어 읽기','a e i o u','cat · bed · sit',0],['1','Grade 1','#2F6FD0','두 글자 한 소리 sh ch th, 긴 모음(magic e), 자음 이어 읽기','sh ch th ck','ship · cake · stop',0],['2','Grade 2','#6A4BE6','모음 짝 ai ee oa, r 뒤의 모음, 두 음절 단어','ai ee ar or','rain · car · sunset',0]];
-  const ft=[['01','yel','climb','레벨 테스트','Assessment','30문제, 약 5분. 내 귀가 헷갈리는 소리와 박자·강세를 짚어 주고, 어디부터 훈련할지 알려줘요.'],['02','teal','ship','매일 훈련','Learning','배우기 → 듣고 고르기 → 약한 소리 연습. 스킬마다 0점에서 100점까지 실력이 쌓여요.'],['03','lil','bars','기록 리포트','Analytics','날마다 푼 문제, 스킬 점수, 레벨 테스트 변화를 한 화면에서 봐요.']];
+  const ft=[['01','yel','climb','레벨 테스트','Assessment','30문제, 약 5분. 내 뇌의 영어 캐비닛을 열어 헷갈리는 소리와 박자·강세를 짚어 주고, 어디부터 훈련할지 알려줘요.'],['02','teal','ship','매일 훈련','Learning','배우기 → 듣고 고르기 → 약한 소리 연습. 스킬마다 0점에서 100점까지 실력이 쌓여요.'],['03','lil','bars','기록 리포트','Analytics','날마다 푼 문제, 스킬 점수, 레벨 테스트 변화를 한 화면에서 봐요.']];
   const scard=`<div class="scard"><b class="lt">sh</b><img src="img/art/shipmini.svg" alt=""><span class="lt"><mark>sh</mark>ip</span></div>`;
   const lib=[['yel',ART('aa','w120'),'파닉스란?','What is Phonics','글자와 소리를 잇는 규칙이에요. 단어를 외우지 않고 소리로 읽고 들어요.'],['teal',ART('monitor','w92'),'영상으로 이해하는 파닉스','Video','유튜브 ‘파닉스 연구소’ 영상으로 입 모양과 소리를 함께 봐요.'],['lil',scard,'사운드카드','Soundcards','소리마다 그림 카드와 듣기 버튼. 인쇄해서 벽에 붙여 두세요.'],['lil',ART('sheet','w150'),'워크시트','Worksheets','듣고 동그라미 · 쓰기 · 문장 읽기. 레터 용지로 바로 인쇄해요.'],['crm',ART('book','w170'),'이북','eBooks','배운 소리로만 쓴 짧은 이야기책. 읽어 주기와 단어 짚기.'],['yel',ART('boat','w190'),'간단한 게임','Games','소리 듣고 고르기, sh·ch 가르기. 5분이면 한 판.']];
   const chk=t=>`<li>${ic('check',17)}${t}</li>`;
   const plan=(name,price,who,desc,feats,rec)=>`<article class="plan${rec?' rec':''}">${rec?'<span class="pill ink tag">추천</span>':''}<div class="price"><b class="disp num">${price}</b><span>/ 월</span></div><h3>${name} <small>· ${who}</small></h3><p>${desc}</p><ul class="ck">${feats.map(chk).join('')}</ul><button class="btn ${rec?'amb':'soft'} full" data-act="member">${name}으로 시작</button></article>`;
-  const faq=[['영어를 거의 몰라도 시작할 수 있나요?','네. Pre-K 단계, 알파벳 소리부터 차근차근 시작할 수 있어요. 레벨 테스트로 내 귀가 헷갈리는 소리부터 먼저 확인해 보세요.'],['아이와 어른이 같이 써도 되나요?','네. 어른도 아이도 같은 미국 초등 파닉스 순서로 배워요. 지금은 기록이 이 기기의 브라우저에 저장돼서, 기기 하나에 한 사람 기록이 남아요. 가족이 각자 기록하는 가족 플랜은 멤버십과 함께 열려요.'],['하루에 얼마나 해야 하나요?','하루 15분이면 충분해요. 오늘 푼 문제 수와 연속 학습일이 홈 화면에 표시돼요.'],['PC와 휴대폰 둘 다 되나요?','네. 휴대폰, 태블릿, PC 브라우저에서 모두 돼요. 이어폰을 쓰면 소리가 더 잘 들려요. 기록은 기기마다 따로 저장돼요.']];
+  const faq=[['영어를 거의 몰라도 시작할 수 있나요?','네. Pre-K 단계, 알파벳 소리부터 차근차근 시작할 수 있어요. 레벨 테스트로 내 뇌의 영어 캐비닛부터 먼저 확인해 보세요.'],['아이와 어른이 같이 써도 되나요?','네. 어른도 아이도 같은 미국 초등 파닉스 순서로 배워요. 지금은 기록이 이 기기의 브라우저에 저장돼서, 기기 하나에 한 사람 기록이 남아요. 가족이 각자 기록하는 가족 플랜은 멤버십과 함께 열려요.'],['하루에 얼마나 해야 하나요?','하루 15분이면 충분해요. 오늘 푼 문제 수와 연속 학습일이 홈 화면에 표시돼요.'],['PC와 휴대폰 둘 다 되나요?','네. 휴대폰, 태블릿, PC 브라우저에서 모두 돼요. 이어폰을 쓰면 소리가 더 잘 들려요. 기록은 기기마다 따로 저장돼요.']];
   return `<div class="landing">
 <section class="hero">
   <div class="hero-txt">
@@ -1268,7 +1286,7 @@ function landing(){
   <p class="note">멤버십은 곧 열려요. 지금은 레벨 테스트와 열려 있는 레슨을 무료로 해 볼 수 있어요.</p>
 </section>
 
-<section class="lsec wrap"><div class="ytb"><div class="glow"></div>${ART('guide','guide')}<div class="tx"><p class="cap amb">From YouTube</p><h3 class="disp">유튜브 ‘파닉스 연구소’에서 시작된 훈련</h3><p>영상으로 배운 소리를, 이제 매일 듣고 고르며 내 귀로 익혀요.</p></div></div></section>
+<section class="lsec wrap"><div class="ytb"><div class="glow"></div>${ART('guide','guide')}<div class="tx"><p class="cap amb">From YouTube</p><h3 class="disp">유튜브 ‘파닉스 연구소’에서 시작된 훈련</h3><p>영상으로 배운 소리를, 이제 매일 듣고 고르며 내 뇌의 영어 캐비닛에 넣어요.</p></div></div></section>
 
 <section class="lsec wrap faq" id="faq"><div class="fl"><p class="cap">FAQ</p><h2 class="disp">자주 묻는<br>질문</h2><p>더 궁금한 점은 언제든 물어봐 주세요.</p></div>
   <div class="fr">${faq.map(([q,a],i)=>`<details${i?'':' open'}><summary><span>${q}</span><span class="circ">${ic('plus',16)}</span></summary><p>${a}</p></details>`).join('')}</div></section>
@@ -1292,7 +1310,7 @@ function appHome(){
    :`<a class="card tpromo yel" href="#test">${ART('kid','kid')}<span><p class="cap dk">Level Test · 무료</p><b class="disp">5분이면 내 뇌의 영어<br>캐비닛을 확인해 볼 수 있어요</b><span class="more">시작하기<span class="circ ink sm">${ic('ne',13)}</span></span></span></a>`;
   return `<div class="hgreet"><p class="cap">Me · ${greet}</p><h1 class="disp">${nx?`오늘은 <mark>${esc(titleOf(nx))}</mark>`:'열린 스킬을 모두 <mark>완성</mark>했어요'}</h1></div>
   <div class="hgrid"><div class="col">
-   ${nx?`<section class="today dark">${ART('stage','stg')}<div class="tx"><p class="cap amb">Today · 15 min</p><h2 class="disp">${cd(nx)} · ${esc(titleOf(nx))}</h2><p>${k.g.name} · ${trName(k)} · ${x}점</p><div class="pbar dk"><i style="width:${x}%"></i></div></div><a class="btn amb full" href="${hrefOf(nx)}">${ic('play',14)}${x?'이어서 하기':'시작하기'}</a></section>`:`<section class="today dark"><div class="tx"><p class="cap amb">Today</p><h2 class="disp">열린 스킬을 모두 완성했어요</h2><p>다음 단계는 준비 중이에요. 보충 훈련으로 귀를 계속 깨워 두세요.</p></div><a class="btn amb full" href="#train">보충 훈련</a></section>`}
+   ${nx?`<section class="today dark">${ART('stage','stg')}<div class="tx"><p class="cap amb">Today · 15 min</p><h2 class="disp">${cd(nx)} · ${esc(titleOf(nx))}</h2><p>${k.g.name} · ${trName(k)} · ${x}점</p><div class="pbar dk"><i style="width:${x}%"></i></div></div><a class="btn amb full" href="${hrefOf(nx)}">${ic('play',14)}${x?'이어서 하기':'시작하기'}</a></section>`:`<section class="today dark"><div class="tx"><p class="cap amb">Today</p><h2 class="disp">열린 스킬을 모두 완성했어요</h2><p>다음 단계는 준비 중이에요. 보충 훈련으로 영어 캐비닛을 계속 채워 두세요.</p></div><a class="btn amb full" href="#train">보충 훈련</a></section>`}
    <section class="card list"><div class="row sb lh"><h3>오늘의 훈련</h3><span class="muted small">오늘 ${n}문제 / 목표 ${GOAL}</span></div>
     ${nx?item('yel','spk','배우기 · '+esc(titleOf(nx)),`${cd(nx)} · ${x}점 · 80점이면 익힘`,hrefOf(nx),'지금'):''}
     ${item('teal','target','넘기며 듣고 고르기','R/L · F/P · V/B · TH/S 섞어서','#swipe')}
@@ -1571,11 +1589,13 @@ function drawQ(){
   const {it,sel,done}=Q,P=it.q||PROMPT[SKC],aud=!!it.opts,sw=S.showWords!==false;let body='';
   if(it.show)body+=`<div class="qshow lt">${esc(it.show)}</div>`;
   if(it.kind==='first')body+=`<div class="qemo">${EMO[it.t]||''}</div>`;
-  if(it.pair)body+=`<div class="aopts n2 pair">${it.pair.map((w,i)=>`<button class="ao" data-act="pplay" data-i="${i}" aria-label="단어 ${i+1} 듣기"><span class="n">${i+1}</span><span class="sp">${ic('spk',22)}</span><span class="wd lt">${done||sw?esc(w):''}</span></button>`).join('')}</div>`;
+  const pic=w=>EMO[w]?`<span class="em">${EMO[w]}</span><span class="sp2">${ic('spk',14)}</span>`:`<span class="sp">${ic('spk',22)}</span>`;
+  if(it.pair)body+=`<div class="aopts n2 pair">${it.pair.map((w,i)=>`<button class="ao" data-act="pplay" data-i="${i}" aria-label="단어 ${i+1} 듣기"><span class="n">${i+1}</span>${pic(w)}<span class="wd lt">${done||sw?esc(w):''}</span></button>`).join('')}</div>`;
   if(it.seq)body+=`<div class="tgt"><button class="play sm" data-act="qtgt" aria-label="문제 듣기">${ic('spk',20)}</button><span>문제 듣기${sw||done?` · <b class="lt">${esc(it.tl)}</b>`:''}</span></div>`;
-  if(aud&&it.t)body+=`<div class="tgt"><button class="play sm" data-act="qtgt" aria-label="첫 단어 듣기">${ic('spk',20)}</button><span>첫 단어${sw||done?` <b class="lt">${esc(it.t)}</b>`:' 듣기'}</span></div>`;
+  if(aud&&it.t)body+=`<div class="tgt"><button class="play sm" data-act="qtgt" aria-label="첫 단어 듣기">${ic('spk',20)}</button>${EMO[it.t]?`<span class="tem">${EMO[it.t]}</span>`:''}<span>첫 단어${sw||done?` <b class="lt">${esc(it.t)}</b>`:' 듣기'}</span></div>`;
+  if(!aud&&!it.pair&&it.t&&it.kind!=='first'&&EMO[it.t])body+=`<div class="qpic">${EMO[it.t]}</div>`;
   if(!aud&&!it.pair&&it.t)body+=`<div class="pz"><button class="play" data-act="qtgt" aria-label="다시 듣기">${SPKB}</button></div><p class="voice">${done?`<span class="rev lt">${esc(SKC==='pk.PA12'?it.split:dispW(it.t))}</span>`:sw&&!it.hide?`<span class="rev lt">${esc(it.t)}</span>`:'눌러서 다시 듣기'}</p>`;
-  if(aud)body+=`<div class="aopts n${it.opts.length}">${it.opts.map((w,i)=>`<button class="ao${sel===i?' sel':''}${done&&w===it.ans?' ok':''}${done&&sel===i&&w!==it.ans?' no':''}" data-act="aopt" data-i="${i}" aria-label="보기 ${i+1} 듣고 고르기"><span class="n">${i+1}</span>${it.kind==='word'?`<span class="em">${EMO[w]||''}</span>`:`<span class="sp">${ic('spk',22)}</span>`}<span class="wd lt">${done||sw?esc(w):''}</span></button>`).join('')}</div>`;
+  if(aud)body+=`<div class="aopts n${it.opts.length}">${it.opts.map((w,i)=>`<button class="ao${sel===i?' sel':''}${done&&w===it.ans?' ok':''}${done&&sel===i&&w!==it.ans?' no':''}" data-act="aopt" data-i="${i}" aria-label="보기 ${i+1} 듣고 고르기"><span class="n">${i+1}</span>${it.kind==='word'?`<span class="em">${EMO[w]||''}</span>`:pic(w)}<span class="wd lt">${done||sw?esc(w):''}</span></button>`).join('')}</div>`;
   else body+=`<div class="opts nopts n${it.nums.length}${it.tiles?' lt':it.labels?' yn':''}">${it.nums.map(n=>`<button class="opt${sel===n?' sel':''}${done&&n===it.ans?' ok':''}${done&&sel===n&&n!==it.ans?' no':''}" data-act="nopt" data-n="${n}"><span class="w">${it.labels?it.labels[n]:n}</span></button>`).join('')}</div>`;
   $('#qcard').innerHTML=`<div class="qhead"><div><h2>${P[0]}</h2><span class="en">${P[1]}</span></div><button class="wtog${sw?' on':''}" data-act="wtog" aria-pressed="${sw}"><i></i>글자 보기</button></div>${Q.hard&&!Q.practice?'<span class="zone">도전 구간</span>':''}${Q.practice?'<span class="zone soft">연습 모드</span>':''}${body}<div id="qfb">${done?expl():`<p class="hint">${ic('bulb',16)}${P[2]}</p><div class="bbar"><button class="btn amb grow" data-act="qsub"${sel===null?' disabled':''}>확인</button></div>`}</div>`;
   const hs=$('#hsc');if(hs){const y=st(SKC);hs.textContent=y.s;const b=document.querySelector('#v-skill .fhead .pbar i');if(b)b.style.width=y.s+'%'}
@@ -1670,6 +1690,27 @@ function closeModal(){const m=$('#modal');if(!m||m.hidden)return;m.hidden=true;m
 document.addEventListener('click',e=>{const m=$('#modal');if(!m||m.hidden)return;if(e.target===m||e.target.closest('[data-close]'))closeModal()});
 addEventListener('scroll',()=>document.body.classList.toggle('scrolled',scrollY>8),{passive:true});
 
+/* ---------- 프로모션 코드: 레벨 테스트는 무료, 나머지는 코드로 열림 (브라우저 안에서만 확인하는 가벼운 잠금) ---------- */
+const PROMO={"0871d5c4eecb8a8cbfa9626f17674ad70f87bed3aad4262a676d4b06e011fdf5": "유튜브", "753c597103057bdd3a22013e472f6edd576c0f18e58305b38163587d23d9a4b9": "카페", "76e6c9a839db3d77fa48f1f763b188e7ee81876a14d34d30c52945a44dd3648c": "지인·가족"};
+const LOCKED=['course','skill','learn','train','drill','swipe','sounds','log'];
+let UNL=null;
+const unlocked=()=>{let h=UNL;try{h=h||localStorage.getItem('esori_code')}catch(e){}return !!(h&&PROMO[h])};
+async function tryCode(raw,go){const n=String(raw||'').toUpperCase().replace(/[\s-]/g,'');if(!n)return false;
+  let hx='';try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(n));hx=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){}
+  if(!PROMO[hx])return false;
+  UNL=hx;try{localStorage.setItem('esori_code',hx)}catch(e){}
+  toast('코드가 확인됐어요. 모든 화면이 열렸어요');if(go&&location.hash!==go)location.hash=go;else route();return true}
+R.lock=()=>{
+  $('#v-lock').innerHTML=`<div class="app">
+  <section class="card lockc"><span class="ib yel big">${ic('lock',26)}</span><p class="cap">Promotion code</p><h1 class="disp">프로모션 코드를 입력해 주세요</h1>
+  <p class="muted">레벨 테스트는 누구나 무료예요. Learn · Practice · Sounds · Me는 프로모션 코드로 열려요. 한 번 넣으면 이 기기에서는 계속 열려 있어요.</p>
+  <form id="lockf" class="lockf" autocomplete="off"><input id="lockin" type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" placeholder="코드 입력" aria-label="프로모션 코드"><button class="btn ink" type="submit">확인</button></form>
+  <p class="lockmsg" id="lockmsg" role="status" aria-live="polite"></p></section>
+  <a class="card warn" href="#test"><span class="ib teal">${ic('target',18)}</span><span><b>무료 레벨 테스트 먼저 해 보기</b><small>30문제 · 약 5분 · 코드 없이 바로</small></span>${ic('right',18)}</a>
+  </div>`;
+};
+document.addEventListener('submit',async e=>{if(!e.target||e.target.id!=='lockf')return;e.preventDefault();const ok=await tryCode($('#lockin').value);if(!ok){const m=$('#lockmsg');m.textContent='코드가 맞지 않아요. 다시 확인해 주세요.';m.classList.add('on');$('#lockin').select()}});
+
 /* ---------- 이벤트 ---------- */
 const ACT={
   tcheck:()=>{const it=MAN.diags[selSet||'A'][0];say('diag',it.w,it.v).catch(()=>{})},
@@ -1748,12 +1789,14 @@ function route(){
   if(h.startsWith('learn-')){v='learn';arg=h.slice(6)}
   if(!VIEWS.includes(v))v='home';
   if(v==='result'&&!S.diag)v='test';
+  if(h.startsWith('code-')){const c=decodeURIComponent(h.slice(5));tryCode(c,'#course').then(ok=>{if(!ok){location.hash='#course';setTimeout(()=>{const m=$('#lockmsg');if(m){m.textContent='링크의 코드가 맞지 않아요. 코드를 직접 넣어 주세요.';m.classList.add('on')}},50)}});return}
+  let want=null;if(LOCKED.includes(v)&&!unlocked()){want=v;v='lock'}
   closeModal();
   document.querySelectorAll('.view').forEach(e=>e.hidden=e.id!=='v-'+v);
   document.body.dataset.v=v;
   document.body.classList.remove('onland');
   document.body.classList.toggle('focus',FOCUS.includes(v));
-  const nv={drill:'train',swipe:'train',test:'train',result:'train',skill:'course',learn:'course',about:'home'}[v]||v;
+  const nv={drill:'train',swipe:'train',test:'train',result:'train',skill:'course',learn:'course',about:'home'}[want||v]||want||v;
   if(v!=='swipe')swOff();
   document.querySelectorAll('.tnav a,.tabbar a').forEach(a=>{const on=a.getAttribute('href')==='#'+nv;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   try{if(cur){cur.stop?cur.stop():cur.pause()}}catch(e){}
