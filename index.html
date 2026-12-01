@@ -88,7 +88,6 @@ mark{background:linear-gradient(transparent 62%,var(--mark) 62%);color:inherit;p
 /* 머리 · 탭바 */
 .top{position:sticky;top:0;z-index:40;height:var(--hh);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 20px;background:rgba(243,243,243,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 body.onland:not(.scrolled) .top{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
-body.focus .top{display:none}
 .brand{font:700 21px var(--disp);letter-spacing:-.04em;text-decoration:none;color:var(--ink)}
 .brand i{font-style:normal;color:var(--amb)}
 .tnav{display:none}
@@ -450,7 +449,7 @@ body.focus .tabbar,body.swon .tabbar{display:none}
 
 /* 넘기기 */
 body.swon{overflow:hidden}
-#v-swipe{position:fixed;inset:0;z-index:50;background:var(--bg)}
+#v-swipe{position:fixed;left:0;right:0;bottom:0;top:var(--hh);z-index:30;background:var(--bg)}
 .swtop{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;align-items:center;gap:12px;padding:12px 16px;background:linear-gradient(var(--bg) 60%,rgba(243,243,243,0))}
 .swtop .tt{flex:1;font:700 16px var(--disp)}
 .swtop .sc{font:600 12.5px var(--disp);background:#fff;border-radius:99px;padding:6px 12px;white-space:nowrap}
