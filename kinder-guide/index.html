@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>미국 킨더·1학년 영어 준비 가이드 · englishsori</title>
+<meta name="description" content="미국 킨더와 1학년이 학년 말까지 배우는 영어 기준, ESL 제도, 집에서 하루 15분 루틴을 한국어로 정리했어요. Common Core·텍사스 TEKS 공식 기준.">
+<meta property="og:title" content="미국 킨더·1학년 영어, 엄마가 먼저 알아야 할 것">
+<meta property="og:description" content="킨더~2학년 영어 고민 글 530개에서 가장 많이 나온 질문을 미국 교육청 공식 기준으로 정리했어요.">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%231E1E1E%22/%3E%3Ctext x=%2228%22 y=%2244%22 font-family=%22Arial%22 font-weight=%22700%22 font-size=%2232%22 fill=%22white%22 text-anchor=%22middle%22%3Ee%3C/text%3E%3Ccircle cx=%2246%22 cy=%2242%22 r=%225%22 fill=%22%23F8C15C%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Andika:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3F3F3; --card:#fff; --ink:#1E1E1E; --body:#4A4A4A; --mute:#8E8E8E; --line:#EDEDED;
+  --soft:#F3F3F3; --soft2:#F7F7F7; --amb:#F8C15C; --amb-d:#9A6B06; --amb-t:#FFF1D2; --mark:#FBD98F;
+  --teal:#8FCADB; --teal-t:#E4F3F7; --lil:#BBAEF2; --lil-t:#EEEAFD; --dark:#141414;
+  --disp:'Poppins','Noto Sans KR',sans-serif; --sans:'Inter','Noto Sans KR',sans-serif; --lt:'Andika','Poppins',sans-serif;
+  --hh:60px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 12px)}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15.5px;line-height:1.75;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+img{max-width:100%}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;height:var(--hh);display:flex;align-items:center;justify-content:space-between;padding:0 18px;background:rgba(243,243,243,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,0,0,.04)}
+.logo{font-family:var(--disp);font-weight:700;font-size:19px;letter-spacing:-.3px;text-decoration:none;color:var(--ink)}
+.logo i{font-style:normal;color:var(--amb)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:var(--disp);font-weight:600;text-decoration:none;border-radius:12px;transition:transform .15s ease, box-shadow .15s ease;cursor:pointer;border:0}
+.btn:active{transform:scale(.98)}
+.btn-amb{background:var(--amb);color:var(--ink);height:38px;padding:0 14px;font-size:13.5px}
+.btn-dark{background:var(--ink);color:#fff;height:54px;padding:0 26px;font-size:16px;border-radius:16px}
+.btn-white{background:#fff;color:var(--ink);height:54px;padding:0 26px;font-size:16px;border-radius:16px}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 96px}
+
+/* hero */
+.hero{padding:44px 6px 26px;text-align:center}
+.eyebrow{font-family:var(--disp);font-weight:600;font-size:12.5px;letter-spacing:1.8px;text-transform:uppercase;color:var(--body)}
+.hero h1{font-family:var(--disp);font-weight:700;font-size:clamp(27px,6.4vw,38px);line-height:1.32;letter-spacing:-.6px;margin:14px 0 14px;color:var(--ink)}
+.hero p.lead{color:var(--body);font-size:16px;max-width:560px;margin:0 auto}
+.hero p.lead b{color:var(--ink);font-weight:600;background:linear-gradient(transparent 62%,var(--mark) 62%)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.chip{background:#fff;border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--body);box-shadow:0 0 0 1px #DADADA inset;font-weight:500}
+
+/* blocks motif */
+.blocks{display:flex;justify-content:center;align-items:flex-end;gap:10px;margin:28px 0 6px}
+.blk{width:58px;height:58px;border-radius:14px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 6px 0 #DCDCDC;font-family:var(--lt);font-weight:700;font-size:28px;line-height:1;color:var(--ink);position:relative}
+.blk small{font-family:var(--sans);font-size:10.5px;font-weight:600;color:var(--mute);margin-top:4px}
+.blk.a{background:var(--amb)}
+.blk.a small{color:var(--amb-d)}
+.arrow{font-family:var(--disp);font-weight:700;color:var(--mute);font-size:22px;align-self:center;margin:0 2px}
+.blk.word{width:auto;padding:0 16px;background:var(--ink);color:#fff;box-shadow:0 6px 0 #000}
+.blk.word small{color:#BDBDBD}
+
+/* cards */
+.card{background:var(--card);border-radius:24px;padding:26px 22px;margin-top:14px}
+.toc{padding:20px 22px}
+.toc ol{list-style:none;counter-reset:t;display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
+.toc li{counter-increment:t}
+.toc a{display:flex;gap:10px;align-items:baseline;text-decoration:none;padding:7px 0;font-weight:500;font-size:14.5px;color:var(--ink);border-bottom:1px solid var(--line)}
+.toc a::before{content:counter(t,decimal-leading-zero);font-family:var(--disp);font-weight:600;font-size:12px;color:var(--amb-d)}
+.toc a:hover{color:var(--amb-d)}
+
+section{margin-top:44px}
+.sec-head{padding:0 6px}
+.sec-head .eyebrow{display:flex;align-items:center;gap:8px}
+.sec-head .eyebrow .n{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:var(--ink);color:#fff;font-size:12px;letter-spacing:0}
+h2{font-family:var(--disp);font-weight:700;font-size:24px;line-height:1.38;letter-spacing:-.4px;margin:10px 0 8px}
+.sec-head p{color:var(--body)}
+h3{font-family:var(--disp);font-weight:700;font-size:17px;line-height:1.45;margin-bottom:6px}
+p+p{margin-top:10px}
+.mute{color:var(--mute)}
+.small{font-size:13.5px}
+.hl{background:linear-gradient(transparent 62%,var(--mark) 62%);font-weight:600;color:var(--ink)}
+.ex{font-family:var(--lt);font-weight:700;color:var(--ink);background:var(--soft2);border-radius:6px;padding:1px 7px;font-size:15px;white-space:nowrap}
+
+/* quote */
+.quote{margin-top:16px;padding:16px 18px;border-radius:18px;background:var(--amb-t);color:var(--ink);font-weight:500;position:relative}
+.quote::before{content:"“";font-family:var(--disp);font-size:40px;line-height:1;color:var(--amb);position:absolute;top:6px;left:14px}
+.quote span{display:block;padding-left:22px}
+.quote em{display:block;font-style:normal;font-size:12.5px;color:var(--amb-d);margin-top:6px;padding-left:22px;font-weight:600}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.stat{background:#fff;border-radius:20px;padding:18px 14px 16px}
+.stat .big{font-family:var(--disp);font-weight:700;font-size:26px;letter-spacing:-.5px;line-height:1.15}
+.stat .big.lt{font-family:var(--lt);font-size:22px}
+.stat .lbl{font-size:13px;color:var(--body);margin-top:8px;line-height:1.55}
+.stat .src{font-size:11.5px;color:var(--mute);margin-top:6px;line-height:1.45}
+.stat.amb{background:var(--amb)}
+.stat.amb .lbl{color:var(--ink)}
+.stat.amb .src{color:var(--amb-d)}
+.note{margin-top:12px;padding:12px 16px;border-radius:14px;background:#fff;font-size:13.5px;color:var(--body);box-shadow:0 0 0 1px var(--line) inset}
+.note b{color:var(--ink)}
+
+/* checklist */
+.ck-group+.ck-group{margin-top:20px}
+.ck-title{display:flex;align-items:center;gap:8px;font-family:var(--disp);font-weight:600;font-size:13px;letter-spacing:.6px;color:var(--body);margin-bottom:6px}
+.tag{display:inline-block;flex:0 0 auto;white-space:nowrap;border-radius:8px;padding:2px 8px;font-size:11.5px;font-weight:600;letter-spacing:.2px}
+.tag.tg-t{background:var(--teal-t);color:#2F6F80}
+.tag.tg-l{background:var(--lil-t);color:#5A4BB0}
+.tag.tg-a{background:var(--amb-t);color:var(--amb-d)}
+.tag.tg-d{background:#EDEDED;color:#4A4A4A}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-top:1px solid var(--line);cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+.ck:first-of-type{border-top:0}
+.box{flex:0 0 24px;height:24px;border-radius:8px;box-shadow:0 0 0 1.5px #CFCFCF inset;display:flex;align-items:center;justify-content:center;margin-top:2px;transition:background .15s ease, box-shadow .15s ease}
+.box svg{opacity:0;transform:scale(.6);transition:all .15s ease}
+.ck.on .box{background:var(--ink);box-shadow:none}
+.ck.on .box svg{opacity:1;transform:scale(1)}
+.ck .txt{flex:1}
+.ck .txt b{font-weight:600;color:var(--ink)}
+.ck .txt small{display:block;color:var(--mute);font-size:13px;margin-top:2px;line-height:1.6}
+.ck.on .txt b{color:var(--ink)}
+.meter{margin-top:18px;background:var(--soft2);border-radius:16px;padding:14px 16px;display:flex;align-items:center;gap:14px}
+.bar{flex:1;height:10px;border-radius:99px;background:#E6E6E6;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--amb);border-radius:99px;transition:width .3s ease}
+.meter .cnt{font-family:var(--disp);font-weight:700;font-size:15px;min-width:52px;text-align:right}
+.meter-msg{font-size:13.5px;color:var(--body);margin-top:10px}
+
+/* bars (data) */
+.dbars{margin-top:6px}
+.drow{display:grid;grid-template-columns:118px 1fr 34px;gap:10px;align-items:center;padding:7px 0;font-size:14px}
+.drow .k{color:var(--ink);font-weight:500}
+.drow .v{font-family:var(--disp);font-weight:600;text-align:right;font-size:13.5px}
+.dtrack{height:12px;background:var(--soft2);border-radius:99px;overflow:hidden}
+.dtrack i{display:block;height:100%;background:var(--ink);border-radius:99px}
+.drow.kr .dtrack i{background:var(--amb)}
+.drow.kr .k::after{content:" ★";color:var(--amb-d);font-size:11px}
+
+/* stuck cards */
+.stuck{display:grid;gap:12px;margin-top:14px}
+.stuck .card{margin-top:0}
+.stuck .num{font-family:var(--disp);font-weight:700;font-size:13px;color:var(--amb-d);letter-spacing:.5px}
+.home{margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--soft2)}
+.home .h{font-family:var(--disp);font-weight:600;font-size:12.5px;letter-spacing:.6px;color:var(--body);margin-bottom:4px}
+.home p{font-size:14.5px;color:var(--ink)}
+.home .ex{background:#fff}
+
+/* rhyme compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 4px}
+.cmp .side{background:var(--soft2);border-radius:18px;padding:14px 12px 12px;text-align:center}
+.cmp .side .cap{font-size:12.5px;color:var(--body);font-weight:600;margin-bottom:10px}
+.tiles{display:flex;flex-direction:column;gap:8px;align-items:center}
+.trow{display:flex;gap:4px}
+.t{width:40px;height:40px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:19px;box-shadow:0 3px 0 #DDDDDD;font-family:var(--sans)}
+.t.lt{font-family:var(--lt);font-size:21px}
+.t.wide{width:58px}
+.t.hit{background:var(--amb);box-shadow:0 3px 0 #D9A23F}
+.t.hit2{background:var(--teal);box-shadow:0 3px 0 #6AA7B8}
+.cmp .side .foot{font-size:12.5px;color:var(--mute);margin-top:10px}
+
+/* ESL */
+.qa{display:grid;gap:10px;margin-top:14px}
+.qa .card{margin-top:0;padding:22px 20px}
+.qa .q{font-family:var(--disp);font-weight:700;font-size:16.5px;display:flex;gap:10px;align-items:flex-start;margin-bottom:6px}
+.qa .q::before{content:"Q";flex:0 0 26px;height:26px;border-radius:8px;background:var(--amb);display:inline-flex;align-items:center;justify-content:center;font-size:13px;margin-top:1px}
+.qa p{color:var(--body);font-size:15px}
+.states{margin-top:14px}
+.st{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 2px;border-top:1px solid var(--line)}
+.st:first-child{border-top:0;padding-top:4px}
+.st .who{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:600;color:var(--ink)}
+.st .test{font-family:var(--disp);font-weight:700;font-size:13px;background:var(--ink);color:#fff;border-radius:8px;padding:2px 9px}
+.st p{font-size:14px;color:var(--body)}
+.warn{margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--amb-t);font-size:14px;color:var(--ink)}
+.warn b{font-weight:700}
+
+/* FAQ */
+details{background:#fff;border-radius:20px;margin-top:10px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-family:var(--disp);font-weight:600;font-size:15.5px;position:relative;line-height:1.5}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:20px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:7px;background:var(--soft2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E1E1E' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/12px no-repeat;transition:transform .2s ease}
+details[open] summary::after{transform:rotate(45deg);background-color:var(--amb)}
+details .ans{padding:0 20px 20px;color:var(--body);font-size:15px}
+details .ans .src{display:block;font-size:12.5px;color:var(--mute);margin-top:8px}
+
+/* routine */
+.routine{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.rt{background:#fff;border-radius:20px;padding:18px 16px}
+.rt .min{font-family:var(--disp);font-weight:700;font-size:13px;display:inline-flex;align-items:center;gap:6px;background:var(--soft2);border-radius:8px;padding:3px 9px}
+.rt .min::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amb)}
+.rt h3{margin-top:12px;font-size:16px}
+.rt p{font-size:14px;color:var(--body)}
+
+/* CTA */
+.cta{margin-top:44px;background:var(--dark);color:#fff;border-radius:28px;padding:34px 24px 28px;text-align:center}
+.cta .eyebrow{color:#BDBDBD}
+.cta h2{color:#fff;margin-top:12px}
+.cta p{color:#CFCFCF;max-width:480px;margin:0 auto}
+.cta .btns{display:flex;flex-direction:column;gap:10px;max-width:340px;margin:22px auto 0}
+.cta .btn-amb{height:54px;font-size:16px;border-radius:16px}
+.cta .btn-ghost{height:50px;border-radius:16px;font-family:var(--disp);font-weight:600;font-size:15px;color:#fff;text-decoration:none;box-shadow:0 0 0 1px #3A3A3A inset;display:flex;align-items:center;justify-content:center}
+.cta .fine{font-size:12.5px;color:#9A9A9A;margin-top:16px}
+
+/* sources */
+.sources{margin-top:30px;padding:22px 22px 20px}
+.sources h3{font-size:15px}
+.sources ol{padding-left:18px;margin-top:8px}
+.sources li{font-size:13px;color:var(--body);line-height:1.6;margin-top:6px}
+.sources a{color:var(--body);text-decoration:underline;text-decoration-color:#CFCFCF;text-underline-offset:3px}
+.sources .data{margin-top:12px;font-size:13px;color:var(--mute)}
+
+footer{text-align:center;color:var(--mute);font-size:12.5px;margin-top:30px}
+footer a{color:var(--body);text-decoration:none;font-weight:600}
+
+@media (max-width:620px){
+  .stats{grid-template-columns:1fr}
+  .stat{display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;padding:16px 18px}
+  .stat .big{grid-row:span 2;min-width:92px}
+  .stat .lbl{margin-top:0}
+  .stat .src{margin-top:2px}
+  .routine{grid-template-columns:1fr}
+  .toc ol{grid-template-columns:1fr}
+  .blk{width:50px;height:50px;font-size:24px}
+  .drow{grid-template-columns:104px 1fr 30px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="/">englishsori<i>.</i></a>
+  <a class="btn btn-amb" href="/#test">레벨 테스트</a>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="eyebrow">Parent Guide · K–1</div>
+    <h1>미국 킨더·1학년 영어,<br>엄마가 먼저 알아야 할 것</h1>
+    <p class="lead">미국 한인 엄마 커뮤니티에 10년 동안(2016~2026) 올라온 <b>킨더~2학년 영어 고민 글 530개</b>를 읽고, 가장 많이 나온 질문을 미국 교육청 공식 기준으로 정리했어요.</p>
+    <div class="blocks" aria-hidden="true">
+      <div class="blk">c<small>/k/</small></div>
+      <div class="blk a">a<small>/æ/</small></div>
+      <div class="blk">t<small>/t/</small></div>
+      <div class="arrow">→</div>
+      <div class="blk word">cat<small>읽기</small></div>
+    </div>
+    <div class="chips">
+      <span class="chip">Common Core · 텍사스 TEKS 기준</span>
+      <span class="chip">2026년 12월 확인</span>
+      <span class="chip">읽는 시간 약 7분</span>
+    </div>
+  </div>
+
+  <nav class="card toc" aria-label="목차">
+    <ol>
+      <li><a href="#s1">킨더는 한국 유치원이 아니에요</a></li>
+      <li><a href="#s2">킨더 학년 말 체크리스트</a></li>
+      <li><a href="#s3">1학년 학년 말 체크리스트</a></li>
+      <li><a href="#s4">한국 아이가 특히 막히는 3곳</a></li>
+      <li><a href="#s5">ESL, 이것만 알면 돼요</a></li>
+      <li><a href="#s6">엄마들이 가장 많이 물은 질문</a></li>
+      <li><a href="#s7">집에서 하루 15분</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section id="s1">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="n">01</span>Kindergarten</div>
+      <h2>킨더는 한국 유치원이 아니에요</h2>
+      <p>미국 킨더(Kindergarten)는 <span class="hl">초등학교의 첫 학년</span>이에요. 1년 동안 글자마다 소리를 배우고, 짧은 단어와 문장을 읽고 쓰기 시작해요. 한국에서 막 온 엄마들이 가장 많이 놀라는 대목이에요.</p>
+    </div>
+    <div class="quote"><span>킨더=한국의 1학년 개념이더라고요.</span><em>킨더 졸업 한 달 전에 한국에서 온 엄마의 글</em></div>
+    <div class="stats">
+      <div class="stat amb">
+        <div class="big">25개+</div>
+        <div class="lbl">킨더 학년 말까지 바로 읽어야 하는 사이트워드</div>
+        <div class="src">텍사스 TEKS 최소 기준</div>
+      </div>
+      <div class="stat">
+        <div class="big lt">cat · bed</div>
+        <div class="lbl">자음+모음+자음(CVC) 짧은 단어를 소리 내어 읽기</div>
+        <div class="src">Common Core · TEKS</div>
+      </div>
+      <div class="stat">
+        <div class="big">레벨 D</div>
+        <div class="lbl">킨더 학년 말 리딩 레벨 목표</div>
+        <div class="src">Fountas &amp; Pinnell 기준 · 학교마다 다름</div>
+      </div>
+    </div>
+    <div class="note"><b>학년 ‘말’ 기준이에요.</b> 킨더에 들어갈 때 이걸 다 알아야 한다는 뜻이 아니라, 1년 동안 여기까지 간다는 뜻이에요.</div>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="n">02</span>Checklist · K</div>
+      <h2>킨더 학년 말 체크리스트</h2>
+      <p>우리 아이가 이미 할 수 있는 것에 체크해 보세요. 체크한 내용은 이 기기에만 남아요.</p>
+    </div>
+    <div class="card" data-list="k">
+      <div class="ck-group">
+        <div class="ck-title"><span class="tag tg-t">소리 감각</span>Phonological Awareness</div>
+        <div class="ck" data-id="k1"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>라임(rhyme)을 알아듣고 직접 만들어요</b><small><span class="ex">cat</span> <span class="ex">hat</span> <span class="ex">bat</span></small></span></div>
+        <div class="ck" data-id="k2"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>단어를 박자(음절)로 나눠요</b><small><span class="ex">ba·na·na</span> → 3박자</small></span></div>
+        <div class="ck" data-id="k3"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>첫소리·가운데 모음·끝소리를 구별해요</b><small><span class="ex">sun</span>의 첫소리는 /s/</small></span></div>
+        <div class="ck" data-id="k4"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>소리를 합치고 나눠요</b><small>/k/ /æ/ /t/ → <span class="ex">cat</span>, 거꾸로 <span class="ex">cat</span> → /k/ /æ/ /t/</small></span></div>
+      </div>
+      <div class="ck-group">
+        <div class="ck-title"><span class="tag tg-a">파닉스</span>Phonics</div>
+        <div class="ck" data-id="k5"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>알파벳 26자의 대표 소리를 알아요</b><small>글자 이름(에이)이 아니라 소리(애)</small></span></div>
+        <div class="ck" data-id="k6"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>짧은 단어를 소리 내어 읽어요</b><small><span class="ex">at</span> <span class="ex">cat</span>에서 <span class="ex">stop</span> <span class="ex">best</span>까지 (VC·CVC·CCVC·CVCC)</small></span></div>
+        <div class="ck" data-id="k7"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>글자 하나를 바꾸면 새 단어가 된다는 걸 알아요</b><small><span class="ex">it</span> → <span class="ex">pit</span> → <span class="ex">tip</span> → <span class="ex">tap</span></small></span></div>
+      </div>
+      <div class="ck-group">
+        <div class="ck-title"><span class="tag tg-l">사이트워드</span>Sight Words</div>
+        <div class="ck" data-id="k8"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>자주 나오는 단어를 보자마자 읽어요 (25개 이상)</b><small><span class="ex">the</span> <span class="ex">of</span> <span class="ex">to</span> <span class="ex">you</span> <span class="ex">she</span> <span class="ex">my</span> <span class="ex">is</span> <span class="ex">are</span> <span class="ex">do</span> <span class="ex">does</span></small></span></div>
+      </div>
+      <div class="ck-group">
+        <div class="ck-title"><span class="tag tg-d">쓰기</span>Writing</div>
+        <div class="ck" data-id="k9"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>대문자·소문자를 모두 바르게 써요</b><small>헷갈리는 b·d, p·q 방향까지</small></span></div>
+        <div class="ck" data-id="k10"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>어른 도움을 받아 짧은 문장을 써요</b><small>첫 글자 대문자, 문장 끝 마침표까지 고치기</small></span></div>
+      </div>
+      <div class="meter"><div class="bar"><i></i></div><div class="cnt">0 / 10</div></div>
+      <div class="meter-msg">체크해 보면 어디부터 도와줄지 보여요.</div>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="n">03</span>Checklist · Grade 1</div>
+      <h2>1학년 학년 말 체크리스트</h2>
+      <p>1학년은 ‘글자 하나에 소리 하나’를 넘어, 두 글자가 한 소리를 내거나 모음이 길어지는 규칙을 배우는 해예요.</p>
+    </div>
+    <div class="card" data-list="g1">
+      <div class="ck" data-id="g1"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>두 글자 한 소리를 읽어요</b><small><span class="ex">sh</span> <span class="ex">ch</span> <span class="ex">th</span> — <span class="ex">ship</span> <span class="ex">chip</span> <span class="ex">this</span></small></span></div>
+      <div class="ck" data-id="g2"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>끝에 e가 붙으면 모음이 길어지는 걸 알아요</b><small><span class="ex">cap</span> → <span class="ex">cape</span>, <span class="ex">kit</span> → <span class="ex">kite</span></small></span></div>
+      <div class="ck" data-id="g3"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>모음 짝을 읽어요</b><small><span class="ex">seed</span> <span class="ex">beach</span> <span class="ex">boat</span> <span class="ex">rain</span></small></span></div>
+      <div class="ck" data-id="g4"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>-s, -es, -ed가 붙은 단어를 읽어요</b><small><span class="ex">jumps</span> <span class="ex">wishes</span> <span class="ex">jumped</span></small></span></div>
+      <div class="ck" data-id="g5"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>사이트워드 100개 이상을 바로 읽어요</b><small>텍사스 TEKS 1학년 최소 기준</small></span></div>
+      <div class="ck" data-id="g6"><span class="box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="txt"><b>학년 수준 책을 끊기지 않고 자연스럽게 읽어요</b><small>1학년 학년 말 리딩 레벨 목표는 J (Fountas &amp; Pinnell)</small></span></div>
+      <div class="meter"><div class="bar"><i></i></div><div class="cnt">0 / 6</div></div>
+      <div class="meter-msg">체크해 보면 어디부터 도와줄지 보여요.</div>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="n">04</span>Where Kids Get Stuck</div>
+      <h2>한국 아이가 특히 막히는 3곳</h2>
+      <p>킨더~2학년 고민 글 530개에서 가장 많이 나온 막힘이에요. 숫자는 본문·댓글에서 그 고민이 나온 글 수예요.</p>
+    </div>
+    <div class="card">
+      <div class="dbars">
+        <div class="drow"><span class="k">알파벳부터 시작</span><span class="dtrack"><i style="width:100%"></i></span><span class="v">68</span></div>
+        <div class="drow"><span class="k">사이트워드</span><span class="dtrack"><i style="width:56%"></i></span><span class="v">38</span></div>
+        <div class="drow kr"><span class="k">친구 사귀기</span><span class="dtrack"><i style="width:28%"></i></span><span class="v">19</span></div>
+        <div class="drow kr"><span class="k">소리 합치기</span><span class="dtrack"><i style="width:24%"></i></span><span class="v">16</span></div>
+        <div class="drow"><span class="k">숙제 봐주기</span><span class="dtrack"><i style="width:19%"></i></span><span class="v">13</span></div>
+        <div class="drow kr"><span class="k">라임 개념</span><span class="dtrack"><i style="width:12%"></i></span><span class="v">8</span></div>
+      </div>
+      <p class="small mute" style="margin-top:10px">★ 표시는 영어가 모국어가 아니라서 한국 아이가 특히 더 막히는 지점이에요. 아래에서 하나씩 설명할게요.</p>
+    </div>
+
+    <div class="stuck">
+      <div class="card">
+        <div class="num">01 · RHYME</div>
+        <h3>라임 숙제를 개념부터 못 알아들어요</h3>
+        <p>한국어는 <b>앞이 같은 말</b>을 찾는 데 익숙해요. 영어 라임은 <b>뒤가 같은 말</b>이에요. 그래서 “라임 찾기 숙제를 아이가 개념조차 모른다”는 글이 반복돼요.</p>
+        <div class="cmp" aria-hidden="true">
+          <div class="side">
+            <div class="cap">한국어: 앞이 같아요</div>
+            <div class="tiles">
+              <div class="trow"><span class="t hit">가</span><span class="t">방</span></div>
+              <div class="trow"><span class="t hit">가</span><span class="t">위</span></div>
+              <div class="trow"><span class="t hit">가</span><span class="t">지</span></div>
+            </div>
+          </div>
+          <div class="side">
+            <div class="cap">영어 라임: 뒤가 같아요</div>
+            <div class="tiles">
+              <div class="trow"><span class="t lt">c</span><span class="t lt wide hit2">at</span></div>
+              <div class="trow"><span class="t lt">h</span><span class="t lt wide hit2">at</span></div>
+              <div class="trow"><span class="t lt">b</span><span class="t lt wide hit2">at</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="home"><div class="h">집에서는</div><p>글자 없이 귀로만 해요. “<span class="ex">cat</span>이랑 끝이 같은 말은?” 하고 번갈아 말해요. 말이 안 되는 단어(<span class="ex">zat</span>)도 정답이에요.</p></div>
+      </div>
+
+      <div class="card">
+        <div class="num">02 · BLENDING</div>
+        <h3>소리는 아는데 단어로 못 읽어요</h3>
+        <p>b, u, s 소리를 하나씩은 아는데 <span class="ex">bus</span>로 이어 읽지 못하는 단계가 있어요. 글자 소리를 아는 것과 <span class="hl">소리를 합치는 것</span>은 따로 연습해야 하는 기술이에요.</p>
+        <div class="home"><div class="h">집에서는</div><p>손가락으로 글자를 짚으며 소리를 길게 늘였다가(<b>bbb-uuu-sss</b>) 점점 빠르게 붙여요. “<b>bus!</b>” 하고 단어가 튀어나오면 성공이에요.</p></div>
+      </div>
+
+      <div class="card">
+        <div class="num">03 · SILENT PERIOD</div>
+        <h3>학교에서 말을 안 해요</h3>
+        <p>영어를 못하는 채로 킨더에 가면 몇 달 동안 거의 말을 안 하는 아이가 많아요. 선배 엄마들은 <b>알파벳보다 먼저, 선생님 지시를 알아듣고 친구와 노는 영어</b>가 필요하다고 입을 모아요.</p>
+        <div class="home"><div class="h">집에서는</div><p>교실에서 매일 쓰는 말부터 연습해요. <span class="ex">Line up.</span> <span class="ex">Can I go to the bathroom?</span> <span class="ex">My turn!</span> <span class="ex">Can I play?</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="n">05</span>ESL · ELL</div>
+      <h2>ESL, 이것만 알면 돼요</h2>
+      <p>학교에 따라 ESL, ELL, EL, ELD, 텍사스에서는 EB(Emergent Bilingual)라고도 불러요. 모두 같은 제도예요.</p>
+    </div>
+    <div class="qa">
+      <div class="card">
+        <div class="q">어떻게 들어가요?</div>
+        <p>입학 서류에 <b>집에서 쓰는 언어</b>를 묻는 질문(Home Language Survey)이 있어요. 영어 외 언어를 적으면 영어 선별 시험을 보고, 결과에 따라 EL로 지정돼요. “한국어를 적었더니 자동으로 ESL에 들어갔다”는 경험담이 많은 이유예요.</p>
+      </div>
+      <div class="card">
+        <div class="q">거부할 수 있어요?</div>
+        <p>네. 미국 교육부·법무부 지침상 <b>부모는 ESL 수업을 거부할 수 있어요.</b> 다만 거부해도 EL 신분은 그대로이고, 매년 보는 영어 능력 시험도 계속 봐요. 학교가 거부를 권해서는 안 돼요.</p>
+      </div>
+      <div class="card">
+        <div class="q">언제 나와요?</div>
+        <p>매년 보는 영어 능력 시험에서 <b>주 기준을 넘어야</b> 나와요. 수업을 거부했더라도 이 시험으로 실력을 증명해야만 EL에서 벗어날 수 있어요.</p>
+      </div>
+      <div class="card">
+        <div class="q">영어만 쓰는데 왜 아직 ELL이에요?</div>
+        <p>일상 대화와 시험이 보는 ‘학교 영어’는 달라요. 시험은 <b>듣기·말하기·읽기·쓰기</b>를 모두 봐요. 그래서 말은 잘해도 쓰기 점수 때문에 못 나오는 경우가 흔해요.</p>
+      </div>
+    </div>
+
+    <div class="card states">
+      <h3>주마다 시험이 달라요</h3>
+      <div class="st">
+        <div class="who">캘리포니아 <span class="test">ELPAC</span></div>
+        <p>ELPAC 종합 4단계에 교사 평가, 부모 상담, 기초 학력 비교를 더해 학군이 판단해요.</p>
+      </div>
+      <div class="st">
+        <div class="who">텍사스 <span class="test">TELPAS</span></div>
+        <p>킨더·1학년은 시험지 대신 교사가 관찰해서 평가해요. 2026–27학년도부터 <b>Pre-K·킨더 아이에게도 매년 ESL을 졸업할 기회를 줘야 하도록</b> 바뀌었어요. 새 기준표는 발표 예정이고, 기준을 넘으면 부모 승인 없이 졸업 처리되고 통지만 와요.</p>
+      </div>
+      <div class="st">
+        <div class="who">뉴저지·일리노이·펜실베이니아 등 대부분의 주 <span class="test">WIDA ACCESS</span></div>
+        <p>같은 시험을 쓰지만 졸업 기준 점수는 주마다 달라요.</p>
+      </div>
+      <div class="st">
+        <div class="who">뉴욕 <span class="test">NYSESLAT → WIDA</span></div>
+        <p>2026년 봄이 마지막 NYSESLAT이고, 2026–27학년도부터 WIDA ACCESS로 바뀌어요.</p>
+      </div>
+    </div>
+    <div class="warn"><b>꼭 확인하세요.</b> 텍사스는 2026–27학년도부터 규정이 바뀌는 중이고, 다른 주도 학군마다 세부 기준이 달라요. 정확한 기준은 학교 ESL 담당자(텍사스는 LPAC)에게 물어보세요.</div>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="n">06</span>FAQ</div>
+      <h2>엄마들이 가장 많이 물은 질문</h2>
+      <p>조회수가 높았던 질문 순서예요. 답은 공식 기준과 선배 엄마들의 경험을 함께 정리했어요.</p>
+    </div>
+
+    <details>
+      <summary>킨더 가기 전에 영어를 어느 정도 해야 하나요?</summary>
+      <div class="ans">
+        <p>위 체크리스트는 학년 ‘말’ 기준이에요. 입학 전에는 <b>알파벳 이름과 소리, 자기 이름 쓰기</b> 정도면 출발선으로 충분하다는 선배 엄마들 의견이 많았어요. 알파벳 쓰기는 킨더를 졸업할 즈음이면 다 한다는 경험담도 있었고요.</p>
+        <p>그보다 많이 나온 조언은 “선생님 말을 알아듣고 따르는 것, 친구와 노는 것이 먼저”라는 거예요. 말이 통해야 학교가 즐겁고, 그래야 읽기도 따라온다는 거죠.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>킨더 가기 전에 튜터를 해야 할까요?</summary>
+      <div class="ans">
+        <p>의견이 갈려요. “몇 달이면 다 따라간다”는 쪽과 “그 몇 달 동안 아이가 힘들다”는 쪽이에요.</p>
+        <p>아이가 내성적이고 영어를 전혀 못한다면, 책상에 앉혀 문법을 가르치기보다 <b>놀면서 영어로 대화하는 방식</b>으로 익숙해지게 돕자는 댓글이 많았어요.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>1학년이 되는데 리딩을 아예 못해요.</summary>
+      <div class="ans">
+        <p>킨더 막바지에 온 아이에게 흔한 일이에요. 경험담에서 자주 나온 말은 <b>“파닉스를 한 번 제대로 떼고 나니 줄줄 읽더라”</b>였어요.</p>
+        <p>순서는 글자 소리 → 소리 합치기 → 소리 규칙대로 읽히는 쉬운 책이에요. 한 번에 길게 하기보다 매일 짧게 하세요.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>리딩 레벨이 반 평균보다 낮아요.</summary>
+      <div class="ans">
+        <p>킨더는 리딩 레벨 차이가 가장 큰 학년이에요. 글을 배우고 온 아이와 아닌 아이가 한 반에 섞여 있기 때문이에요.</p>
+        <p>학교마다 쓰는 레벨 체계(F&amp;P, Lexile, i-Ready 등)도 달라서, 숫자 하나보다 <b>학기마다 오르고 있는지</b>를 담임선생님과 확인하는 게 좋아요.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>영어를 못하니 학년을 낮춰야 할까요?</summary>
+      <div class="ans">
+        <p>미국은 나이(생일 기준)로 학년을 정해서 낮추기가 쉽지 않아요. 선배 엄마들은 대체로 <b>“나이대로 보내고 집에서 보충하라”</b>는 쪽이었어요. 이미 반에서 나이가 많은 편이라면 낮추면 훨씬 어린 아이들과 지내게 된다는 점도 함께 지적됐어요.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>집에서 한국어를 써도 되나요?</summary>
+      <div class="ans">
+        <p>네. 커뮤니티 댓글에서도 ‘집에서는 한국어 유지’를 권하는 쪽이 ‘집에서도 영어’보다 많았어요(65 대 37). 텍사스 교육 기준(TEKS)도 <b>모국어를 전략적으로 활용하는 것이 영어 발달에 중요하다</b>고 적고 있어요.</p>
+        <span class="src">출처: 19 TAC §110.2 (a) Introduction</span>
+      </div>
+    </details>
+
+    <details>
+      <summary>제 발음이 나쁜데 영어책을 읽어줘도 될까요?</summary>
+      <div class="ans">
+        <p><b>“책을 읽어 주라”</b>는 조언은 킨더·초등 게시판 댓글에서만 300번 넘게 나왔어요. 발음이 걱정되면 원어민 오디오북이나 읽어주는 영상을 함께 쓰고, 엄마는 옆에서 그림과 내용을 이야기하는 역할을 맡으면 돼요.</p>
+      </div>
+    </details>
+  </section>
+
+  <!-- 7 -->
+  <section id="s7">
+    <div class="sec-head">
+      <div class="eyebrow"><span class="n">07</span>15 Minutes a Day</div>
+      <h2>집에서 하루 15분</h2>
+      <p>길게 한 번보다 짧게 매일이 이겨요. 이 순서 그대로 따라 해 보세요.</p>
+    </div>
+    <div class="routine">
+      <div class="rt">
+        <span class="min">5분</span>
+        <h3>소리 놀이</h3>
+        <p>글자 없이 귀로만 해요. 끝소리 같은 말 찾기, 첫소리 맞히기, 소리 합치기(<b>c-a-t → cat</b>).</p>
+      </div>
+      <div class="rt">
+        <span class="min">5분</span>
+        <h3>사이트워드</h3>
+        <p>카드 3~5장만 해요. 바로 읽는 카드는 빼고, 새 카드를 한두 장씩 넣어요.</p>
+      </div>
+      <div class="rt">
+        <span class="min">5분</span>
+        <h3>함께 읽기</h3>
+        <p>쉬운 책을 읽어 주거나 아이가 소리 내어 읽어요. 다 읽으면 “누가 나왔어?” 하나만 물어봐요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="eyebrow">Level Test · Free</div>
+    <h2>우리 아이, 어디부터<br>시작하면 될까요?</h2>
+    <p>5분 레벨 테스트로 헷갈리는 소리와 시작할 단계를 알려드려요. 미국 아이들이 배우는 순서 그대로, Pre-K부터 차근차근 시작해요.</p>
+    <div class="btns">
+      <a class="btn btn-amb" href="/#test">5분 레벨 테스트 시작 (무료)</a>
+      <a class="btn-ghost" href="/#pricing">멤버십 보기</a>
+    </div>
+    <p class="fine">지금은 Pre-K 과정이 열려 있고, Kindergarten·Grade 1 과정은 준비 중이에요.</p>
+  </div>
+
+  <!-- Sources -->
+  <div class="card sources">
+    <h3>출처</h3>
+    <ol>
+      <li>Common Core State Standards, Reading: Foundational Skills — <a href="https://www.ksde.gov/Portals/0/CSAS/Content%20Area%20%28A-E%29/Elementary%20K-6/Kindergarten%20ELA%20Standards.pdf" target="_blank" rel="noopener">Kindergarten (RF.K.2, RF.K.3)</a>, <a href="https://www2.cde.ca.gov/cacs/id/web/5579" target="_blank" rel="noopener">Grade 1 (RF.1.3)</a></li>
+      <li>Texas Essential Knowledge and Skills, ELAR — <a href="https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-110-2" target="_blank" rel="noopener">Kindergarten §110.2</a>, <a href="https://www.law.cornell.edu/regulations/texas/19-Tex-Admin-Code-SS-110-3" target="_blank" rel="noopener">Grade 1 §110.3</a></li>
+      <li><a href="https://www.littlemiamischools.com/media/departments/instructionallevelexpectationsforreading.pdf" target="_blank" rel="noopener">Fountas &amp; Pinnell, Instructional Level Expectations for Reading</a></li>
+      <li><a href="https://www.ed.gov/sites/ed/files/about/offices/list/ocr/docs/dcl-factsheet-el-students-201501.pdf" target="_blank" rel="noopener">U.S. Department of Education · Department of Justice, English Learner fact sheet (2015)</a></li>
+      <li><a href="https://nj.gov/education/title3/district/chapter6.shtml" target="_blank" rel="noopener">New Jersey DOE, Multilingual Learners Whose Parents Refuse LIEP Placement</a></li>
+      <li><a href="https://www.cde.ca.gov/sp/ml/parentinfo.asp" target="_blank" rel="noopener">California Department of Education, Resources for Parents of English Learner Students</a></li>
+      <li>Texas Education Agency — <a href="https://tea.texas.gov/taa-letters/changes-emergent-bilingual-identification-and-reclassification-practices" target="_blank" rel="noopener">Changes to EB Identification and Reclassification Practices (2026.7.16)</a>, <a href="https://tea.texas.gov/assessment-and-accountability/telpas" target="_blank" rel="noopener">TELPAS</a></li>
+      <li><a href="https://www.nysed.gov/bilingual-ed/news/wida-consortium-new-york-state-education-department" target="_blank" rel="noopener">NYSED, WIDA Consortium</a> · <a href="https://wida.wisc.edu/assess/access/tests/kindergarten" target="_blank" rel="noopener">WIDA ACCESS</a></li>
+    </ol>
+    <p class="data">주·학군마다 기준이 다를 수 있으니 학교에 꼭 확인하세요.</p>
+  </div>
+
+  <footer>
+    <a href="/">englishsori.</a> · 유튜브 ‘파닉스 연구소’가 만든 소리 훈련
+  </footer>
+</main>
+
+<script>
+(function(){
+  var KEY='es_kguide_v1', state={};
+  try{ state=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){ state={}; }
+  function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+  var msgs={
+    k:[[0,'체크해 보면 어디부터 도와줄지 보여요.'],[1,'좋아요. 체크 안 된 항목부터 하루 15분 루틴에 넣어 보세요.'],[6,'절반을 넘었어요. 남은 항목이 이번 학기 목표예요.'],[10,'킨더 학년 말 기준을 다 채웠어요. 1학년 체크리스트로 넘어가 보세요.']],
+    g1:[[0,'체크해 보면 어디부터 도와줄지 보여요.'],[1,'좋아요. 체크 안 된 항목부터 하나씩 해 보세요.'],[4,'거의 다 왔어요. 남은 항목이 이번 학기 목표예요.'],[6,'1학년 학년 말 기준을 다 채웠어요.']]
+  };
+  document.querySelectorAll('[data-list]').forEach(function(list){
+    var name=list.getAttribute('data-list');
+    var items=list.querySelectorAll('.ck');
+    var bar=list.querySelector('.bar i'), cnt=list.querySelector('.cnt'), msg=list.querySelector('.meter-msg');
+    function update(){
+      var n=0; items.forEach(function(it){ if(it.classList.contains('on')) n++; });
+      bar.style.width=(items.length? (n/items.length*100):0)+'%';
+      cnt.textContent=n+' / '+items.length;
+      var m=msgs[name][0][1]; msgs[name].forEach(function(r){ if(n>=r[0]) m=r[1]; });
+      msg.textContent=m;
+    }
+    items.forEach(function(it){
+      var id=it.getAttribute('data-id');
+      it.setAttribute('role','checkbox'); it.setAttribute('tabindex','0');
+      if(state[id]) it.classList.add('on');
+      it.setAttribute('aria-checked', state[id]?'true':'false');
+      function toggle(){
+        it.classList.toggle('on');
+        var on=it.classList.contains('on');
+        it.setAttribute('aria-checked', on?'true':'false');
+        if(on) state[id]=1; else delete state[id];
+        save(); update();
+      }
+      it.addEventListener('click', toggle);
+      it.addEventListener('keydown', function(e){ if(e.key===' '||e.key==='Enter'){ e.preventDefault(); toggle(); } });
+    });
+    update();
+  });
+})();
+</script>
+</body>
+</html>

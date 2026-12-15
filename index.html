@@ -1801,7 +1801,7 @@ function route(){
   document.querySelectorAll('.tnav a,.tabbar a').forEach(a=>{const on=a.getAttribute('href')==='#'+nv;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   try{if(cur){cur.stop?cur.stop():cur.pause()}}catch(e){}
   SEQ++;if(TIMER){clearInterval(TIMER);TIMER=null}if(Q&&Q.auto)clearTimeout(Q.auto);document.querySelectorAll('.toast').forEach(t=>t.remove());
-  R[v](arg);window.scrollTo(0,0);
+  R[v](arg);window.scrollTo(0,0);if(v==='home'&&h!=='home'){const e=document.getElementById(h);if(e)setTimeout(()=>e.scrollIntoView({block:'start'}),30)}
   const hs=$('#hstreak');if(hs){const on=hasProgress()&&!document.body.classList.contains('onland');hs.hidden=!on;hs.innerHTML=ic('flame',14)+streak()+'일'}
 }
 fetch('audio/manifest.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{MAN=j;buildMods();updLv();if(MAN.packs.prek&&MAN.data.prek)['PA1','PA2','PA3','PA4','PA5','PA10','PA11','PA12'].forEach(c=>BUILT.add('pk.'+c));if((MAN.data.prek.comp||[]).length>4)['PA7','PA14','PA15','PA16'].forEach(c=>BUILT.add('pk.'+c));Object.keys(LSK).forEach(c=>BUILT.add(c));
