@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>잉글리쉬소리 englishsori · 미국 아이들이 배우는 순서 그대로, 소리부터 파닉스</title>
+<script src="/trk.js"></script>
 <meta name="description" content="미국 아이들이 영어를 배우는 순서 그대로, 영어를 소리부터 파닉스로 제대로 배워요. 한국 성인, 처음 영어를 배우는 아이, 한국의 초등 저학년을 위한 미국 초등 파닉스. 5분 레벨 테스트 무료.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="잉글리쉬소리 englishsori">
@@ -898,7 +899,7 @@ function tAnswer(v){
   const it=T.items[T.i];it.ans=it.t==='pair'?v:+v;T.i++;
   if(T.i>=T.items.length){
     const at=Date.now(),items=T.items.map(x=>({t:x.t,c:x.c,a:x.a,b:x.b,w:x.w,v:x.v,ans:x.ans}));
-    S.diag={at,set:T.set,items};const he=histEntry(items,at,T.set);if(he){(S.hist||(S.hist=[])).push(he);if(S.hist.length>30)S.hist=S.hist.slice(-30)}
+    S.diag={at,set:T.set,items};trkTest(items,T.set);const he=histEntry(items,at,T.set);if(he){(S.hist||(S.hist=[])).push(he);if(S.hist.length>30)S.hist=S.hist.slice(-30)}
     selSet=null;
     S.days[dkey(new Date())]=todayN()+T.items.length;save();gainXP(100);location.hash='#result';return}
   tDraw();
@@ -1217,6 +1218,18 @@ function gainXP(n){n=Math.round(n||0);if(n>0){S.xp=(S.xp||0)+n;save()}}
    기존 진단·훈련·과정 로직과 녹음 재생 엔진은 그대로 두고, 화면만 새로 그린다. */
 /* 단어 그림: img/w/단어.svg (Noto 이모지 + 직접 그린 그림, 기기마다 똑같이 보이게) */
 const wp=(w,c)=>EMO[w]?`<img class="wp${c?' '+c:''}" src="img/w/${encodeURIComponent(w)}.svg" alt="" draggable="false">`:'';
+/* 방문·테스트 통계 (trk.js) */
+const trk=(t,d)=>{try{window.esTrk&&window.esTrk(t,d)}catch(e){}};
+function trkTest(items,set){try{const d=MAN.data,sm=summary(items);if(!sm)return;
+  const c={};Object.entries(sm.c).forEach(([k,v])=>{if(v.n)c[k]=[v.ok,v.n]});
+  const p=Object.values(sm.c).reduce((a,x)=>[a[0]+x.ok,a[1]+x.n],[0,0]);
+  const tot=Math.round((p[0]+sm.beat.ok+sm.stress.ok)/((p[1]+sm.beat.n+sm.stress.n)||1)*100);
+  const it=items.map(x=>{let ok=false;
+    if(x.t==='pair')ok=x.ans===x.w;
+    else if(x.t==='beat'){const b=d.beats.find(y=>y[0]===x.w);ok=!!b&&x.ans===b[1]}
+    else{const z=d.stress.find(y=>y[0]===x.w);ok=!!z&&x.ans===z[2]}
+    return {t:x.t,c:x.c||null,w:x.w,ok}});
+  trk('test_done',{set,tot,p,b:[sm.beat.ok,sm.beat.n],s:[sm.stress.ok,sm.stress.n],c,items:it})}catch(e){}}
 const REVIEW_URL='https://www.youtube.com/channel/UCg0AM5KSFblUhlalm2vAwiQ/community';
 const IC={
  home:'<path d="M3.5 11 12 4l8.5 7v9.5h-6v-6h-5v6h-6z" fill="currentColor"/>',
@@ -1329,7 +1342,7 @@ function landing(){
 
 <section class="lsec wrap"><div class="ctab yel">${ART('headphones','hp')}<h2 class="disp">5분이면, 내 뇌의 영어 캐비닛을<br>확인해 볼 수 있어요</h2><a class="btn xl ink" href="#test">레벨 테스트 시작${ic('ne',16)}</a></div></section>
 
-<footer class="foot wrap"><div class="fr1"><a class="brand" href="#about">englishsori<i>.</i></a><nav><a href="#about">소개</a><button data-act="goto" data-t="pricing">요금</button><button data-act="goto" data-t="faq">자주 묻는 질문</button><a href="#test">레벨 테스트</a><a href="/kinder-guide/">킨더 가이드</a></nav></div><p>유튜브 ‘파닉스 연구소’ · © 2026 englishsori.com · 기록은 이 기기의 브라우저에만 저장돼요.</p></footer>
+<footer class="foot wrap"><div class="fr1"><a class="brand" href="#about">englishsori<i>.</i></a><nav><a href="#about">소개</a><button data-act="goto" data-t="pricing">요금</button><button data-act="goto" data-t="faq">자주 묻는 질문</button><a href="#test">레벨 테스트</a><a href="/kinder-guide/">킨더 가이드</a></nav></div><p>유튜브 ‘파닉스 연구소’ · © 2026 englishsori.com · 학습 기록은 이 기기에 저장되고, 방문·테스트 통계는 이름 없이 모아요.</p></footer>
 </div>`;
 }
 
@@ -1581,7 +1594,7 @@ R.log=()=>{
   </div><div class="col">
   <section class="card"><h2 class="h3">보충 훈련 (소리별)</h2><div class="scroll"><table class="tbl"><thead><tr><th>훈련</th><th class="r">세트</th><th class="r">문제</th><th class="r">평균</th><th class="r">최근</th><th class="r">최고</th></tr></thead><tbody>${rows}</tbody></table></div></section>
   <section class="card mem"><p class="cap amb">Membership</p><h2 class="disp">멤버십은 곧 열려요</h2><p>개인 $5.99/월 · 가족 4명 $13.99/월. 지금은 레벨 테스트와 열려 있는 레슨을 무료로 쓸 수 있어요.</p><button class="btn amb full" data-act="member">멤버십 알아보기</button></section>
-  <section class="card"><h2 class="h3">기록 지우기</h2><p class="muted small mt8">기록은 이 기기의 브라우저에만 저장돼요. 지우면 레벨 테스트·훈련·스킬 점수가 모두 사라져요.</p><div class="row g8 mt12" id="rz"><button class="btn soft" data-act="reset1">기록 지우기</button></div></section>
+  <section class="card"><h2 class="h3">기록 지우기</h2><p class="muted small mt8">학습 기록은 이 기기의 브라우저에 저장돼요. 지우면 레벨 테스트·훈련·스킬 점수가 모두 사라져요.</p><p class="muted small mt8">사이트를 더 좋게 만들려고 방문·레벨 테스트 통계를 모아요. 이름이나 이메일 없이 무작위 번호로만 기록해요.</p><div class="row g8 mt12" id="rz"><button class="btn soft" data-act="reset1">기록 지우기</button></div></section>
   </div></div></div>`;
 };
 
@@ -1734,10 +1747,10 @@ const PROMO={"0871d5c4eecb8a8cbfa9626f17674ad70f87bed3aad4262a676d4b06e011fdf5":
 const LOCKED=['course','skill','learn','train','drill','swipe','sounds','log'];
 let UNL=null;
 const unlocked=()=>{let h=UNL;try{h=h||localStorage.getItem('esori_code')}catch(e){}return !!(h&&PROMO[h])};
-async function tryCode(raw,go){const n=String(raw||'').toUpperCase().replace(/[\s-]/g,'');if(!n)return false;
+async function tryCode(raw,go,via){const n=String(raw||'').toUpperCase().replace(/[\s-]/g,'');if(!n)return false;
   let hx='';try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(n));hx=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){}
   if(!PROMO[hx])return false;
-  UNL=hx;try{localStorage.setItem('esori_code',hx)}catch(e){}
+  UNL=hx;try{localStorage.setItem('esori_code',hx)}catch(e){}trk('code',{label:PROMO[hx],via:via||'typed'});
   toast('코드가 확인됐어요. 모든 화면이 열렸어요');if(go&&location.hash!==go)location.hash=go;else route();return true}
 R.lock=()=>{
   $('#v-lock').innerHTML=`<div class="app">
@@ -1754,7 +1767,7 @@ document.addEventListener('submit',async e=>{if(!e.target||e.target.id!=='lockf'
 const ACT={
   tcheck:()=>{const it=MAN.diags[selSet||'A'][0];say('diag',it.w,it.v).catch(()=>{})},
   tset:b=>{selSet=b.dataset.s;R.test()},
-  tstart:()=>{const k=selSet||nextSet();T={items:MAN.diags[k].map(x=>({...x})),set:k,i:0,seen:{}};tDraw()},
+  tstart:()=>{const k=selSet||nextSet();T={items:MAN.diags[k].map(x=>({...x})),set:k,i:0,seen:{}};trk('test_start',{set:k});tDraw()},
   tnext:()=>tDraw(), tplay:()=>tPlay(), tans:b=>tAnswer(b.dataset.v),
   rcmp:b=>{const it=S.diag.items.find(x=>x.t==='pair'&&x.c===b.dataset.c);if(!it)return;const ok=v=>has('diag',it.a,v)&&has('diag',it.b,v);const v=ok(it.v)?it.v:MAN.voices.map((_,i)=>i).find(ok);if(v==null)return;say('diag',it.a,v).then(()=>setTimeout(()=>say('diag',it.b,v).catch(()=>{}),900)).catch(()=>{})},
   retest:()=>{selSet=null;location.hash='#test'},
@@ -1828,8 +1841,9 @@ function route(){
   if(h.startsWith('learn-')){v='learn';arg=h.slice(6)}
   if(!VIEWS.includes(v))v='home';
   if(v==='result'&&!S.diag)v='test';
-  if(h.startsWith('code-')){const c=decodeURIComponent(h.slice(5));tryCode(c,'#course').then(ok=>{if(!ok){location.hash='#course';setTimeout(()=>{const m=$('#lockmsg');if(m){m.textContent='링크의 코드가 맞지 않아요. 코드를 직접 넣어 주세요.';m.classList.add('on')}},50)}});return}
+  if(h.startsWith('code-')){const c=decodeURIComponent(h.slice(5));tryCode(c,'#course','link').then(ok=>{if(!ok){location.hash='#course';setTimeout(()=>{const m=$('#lockmsg');if(m){m.textContent='링크의 코드가 맞지 않아요. 코드를 직접 넣어 주세요.';m.classList.add('on')}},50)}});return}
   let want=null;if(LOCKED.includes(v)&&!unlocked()){want=v;v='lock'}
+  try{window.esView&&window.esView(want?'lock:'+want:v)}catch(e){}
   closeModal();
   document.querySelectorAll('.view').forEach(e=>e.hidden=e.id!=='v-'+v);
   document.body.dataset.v=v;
